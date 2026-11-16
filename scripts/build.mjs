@@ -16,7 +16,7 @@ const html=await readFile(resolve(root,'index.html'),'utf8');
 for(const match of html.matchAll(/(?:src|href)="\.\/([^"?#]+)(?:[?#][^"]*)?"/g))await stat(resolve(root,match[1]));
 await rm(resolve(root,'dist'),{recursive:true,force:true});
 await mkdir(resolve(root,'dist'),{recursive:true});
-for(const file of ['index.html','styles.css','app.js','theme.js','favicon.svg','robots.txt','sitemap.xml','404.html','assets','data']){
+for(const file of ['index.html','styles.css','app.js','theme.js','favicon.svg','robots.txt','sitemap.xml','google9e69b66fd0980f27.html','404.html','assets','data']){
   await cp(resolve(root,file),resolve(root,'dist',file),{recursive:true});
 }
 await writeFile(resolve(root,'dist/.nojekyll'),'');
