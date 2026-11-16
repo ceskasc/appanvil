@@ -7,6 +7,7 @@ on:
 
 permissions:
   contents: read
+  actions: read
   pages: write
   id-token: write
 
@@ -61,8 +62,35 @@ jobs:
       - name: Upload static site
         uses: actions/upload-pages-artifact@v3
         with:
+          name: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
           path: dist
+
+      - name: Wait for Pages artifact metadata
+        uses: actions/github-script@v8
+        env:
+          PAGES_ARTIFACT: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
+        with:
+          script: |
+            for (let attempt = 0; attempt < 12; attempt++) {
+              const { data } = await github.rest.actions.listWorkflowRunArtifacts({
+                ...context.repo,
+                run_id: context.runId,
+                per_page: 100
+              });
+              const artifacts = data.artifacts.filter(artifact =>
+                artifact.name === process.env.PAGES_ARTIFACT && !artifact.expired
+              );
+              if (artifacts.length === 1) {
+                core.info('The Pages artifact is available.');
+                await new Promise(resolve => setTimeout(resolve, 3000));
+                return;
+              }
+              await new Promise(resolve => setTimeout(resolve, 2500));
+            }
+            core.setFailed('The Pages artifact did not become available.');
 
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+        with:
+          artifact_name: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
