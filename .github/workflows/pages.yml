@@ -24,13 +24,44 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install test dependencies
+        run: npm ci --ignore-scripts --no-audit --no-fund
+
+      - name: Validate catalog and generated installers
+        run: npm test
+
+      - name: Build public files
+        run: npm run build
+
+      - name: Install browser test engines
+        run: npx playwright install --with-deps chromium firefox webkit
+
+      - name: Test desktop and mobile flows
+        run: npm run test:browser
+
+      - name: Upload browser evidence
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: appanvil-browser-report
+          path: |
+            playwright-report/
+            test-results/
+          retention-days: 7
+
       - name: Configure Pages
         uses: actions/configure-pages@v5
 
       - name: Upload static site
         uses: actions/upload-pages-artifact@v3
         with:
-          path: "."
+          path: dist
 
       - name: Deploy to GitHub Pages
         id: deployment

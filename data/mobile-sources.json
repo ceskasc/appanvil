@@ -1,0 +1,325 @@
+[
+  {
+    "id": "chrome",
+    "name": "Google Chrome",
+    "publisher": "Google",
+    "android": "https://play.google.com/store/apps/details?id=com.android.chrome",
+    "ios": "https://apps.apple.com/us/app/google-chrome/id535886823",
+    "androidPackage": "com.android.chrome",
+    "iosBundleId": "com.google.chrome.ios",
+    "evidence": {
+      "android": "https://play.google.com/store/apps/details?id=com.android.chrome&hl=en&gl=US",
+      "ios": "https://itunes.apple.com/lookup?id=535886823"
+    },
+    "verifiedTitles": {
+      "android": "Google Chrome - Apps on Google Play",
+      "ios": "Google Chrome"
+    },
+    "verifiedAt": "2026-11-16",
+    "notes": ""
+  },
+  {
+    "id": "firefox",
+    "name": "Firefox Fast & Private Browser",
+    "publisher": "Mozilla",
+    "android": "https://play.google.com/store/apps/details?id=org.mozilla.firefox",
+    "ios": "https://apps.apple.com/us/app/firefox-fast-private-browser/id989804926",
+    "androidPackage": "org.mozilla.firefox",
+    "iosBundleId": "org.mozilla.ios.Firefox",
+    "evidence": {
+      "android": "https://play.google.com/store/apps/details?id=org.mozilla.firefox&hl=en&gl=US",
+      "ios": "https://itunes.apple.com/lookup?id=989804926"
+    },
+    "verifiedTitles": {
+      "android": "Firefox Fast & Private Browser - Apps on Google Play",
+      "ios": "Firefox Fast & Private Browser"
+    },
+    "verifiedAt": "2026-11-16",
+    "notes": ""
+  },
+  {
+    "id": "brave",
+    "name": "Brave Browser & Search Engine",
+    "publisher": "Brave Software",
+    "android": "https://play.google.com/store/apps/details?id=com.brave.browser",
+    "ios": "https://apps.apple.com/us/app/brave-browser-search-engine/id1052879175",
+    "androidPackage": "com.brave.browser",
+    "iosBundleId": "com.brave.ios.browser",
+    "evidence": {
+      "android": "https://play.google.com/store/apps/details?id=com.brave.browser&hl=en&gl=US",
+      "ios": "https://itunes.apple.com/lookup?id=1052879175"
+    },
+    "verifiedTitles": {
+      "android": "Brave Private Web Browser, VPN - Apps on Google Play",
+      "ios": "Brave Browser & Search Engine"
+    },
+    "verifiedAt": "2026-11-16",
+    "notes": ""
+  },
+  {
+    "id": "opera",
+    "name": "Opera Browser with VPN",
+    "publisher": "Opera Norway AS",
+    "android": "https://play.google.com/store/apps/details?id=com.opera.browser",
+    "ios": "https://apps.apple.com/us/app/opera-browser-with-vpn/id1411869974",
+    "androidPackage": "com.opera.browser",
+    "iosBundleId": "com.opera.OperaTouch",
+    "evidence": {
+      "android": "https://play.google.com/store/apps/details?id=com.opera.browser&hl=en&gl=US",
+      "ios": "https://itunes.apple.com/lookup?id=1411869974"
+    },
+    "verifiedTitles": {
+      "android": "Opera: Private Web Browser - Apps on Google Play",
+      "ios": "Opera Browser with VPN"
+    },
+    "verifiedAt": "2026-11-16",
+    "notes": ""
+  },
+  {
+    "id": "anydesk",
+    "name": "AnyDesk Remote Desktop",
+    "publisher": "AnyDesk Software GmbH",
+    "android": "https://play.google.com/store/apps/details?id=com.anydesk.anydeskandroid",
+    "ios": "https://apps.apple.com/us/app/anydesk-remote-desktop/id1176131273",
+    "androidPackage": "com.anydesk.anydeskandroid",
+    "iosBundleId": "com.anydesk.AnyDesk",
+    "evidence": {
+      "android": "https://play.google.com/store/apps/details?id=com.anydesk.anydeskandroid&hl=en&gl=US",
+      "ios": "https://itunes.apple.com/lookup?id=1176131273"
+    },
+    "verifiedTitles": {
+      "android": "AnyDesk Remote Desktop - Apps on Google Play",
+      "ios": "AnyDesk Remote Desktop"
+    },
+    "verifiedAt": "2026-11-16",
+    "notes": ""
+  },
+  {
+    "id": "vlc",
+    "name": "VLC media player",
+    "publisher": "VideoLAN",
+    "android": "https://play.google.com/store/apps/details?id=org.videolan.vlc",
+    "ios": "https://apps.apple.com/us/app/vlc-media-player/id650377962",
+    "androidPackage": "org.videolan.vlc",
+    "iosBundleId": "org.videolan.vlc-ios",
+    "evidence": {
+      "android": "https://play.google.com/store/apps/details?id=org.videolan.vlc&hl=en&gl=US",
+      "ios": "https://itunes.apple.com/lookup?id=650377962"
+    },
+    "verifiedTitles": {
+      "android": "VLC for Android - Apps on Google Play",
+      "ios": "VLC media player"
+    },
+    "verifiedAt": "2026-11-16",
+    "notes": ""
+  },
+  {
+    "id": "spotify",
+    "name": "Spotify: Music and Podcasts",
+    "publisher": "Spotify",
+    "android": "https://play.google.com/store/apps/details?id=com.spotify.music",
+    "ios": "https://apps.apple.com/us/app/spotify-music-and-podcasts/id324684580",
+    "androidPackage": "com.spotify.music",
+    "iosBundleId": "com.spotify.client",
+    "evidence": {
+      "android": "https://play.google.com/store/apps/details?id=com.spotify.music&hl=en&gl=US",
+      "ios": "https://itunes.apple.com/lookup?id=324684580"
+    },
+    "verifiedTitles": {
+      "android": "Spotify: Music and Podcasts - Apps on Google Play",
+      "ios": "Spotify: Music and Podcasts"
+    },
+    "verifiedAt": "2026-11-16",
+    "notes": ""
+  },
+  {
+    "id": "discord",
+    "name": "Discord - Talk, Play, Hang Out",
+    "publisher": "Discord Inc.",
+    "android": "https://play.google.com/store/apps/details?id=com.discord",
+    "ios": "https://apps.apple.com/us/app/discord-talk-play-hang-out/id985746746",
+    "androidPackage": "com.discord",
+    "iosBundleId": "com.hammerandchisel.discord",
+    "evidence": {
+      "android": "https://play.google.com/store/apps/details?id=com.discord&hl=en&gl=US",
+      "ios": "https://itunes.apple.com/lookup?id=985746746"
+    },
+    "verifiedTitles": {
+      "android": "Discord - Talk, Play, Hang Out - Apps on Google Play",
+      "ios": "Discord - Talk, Play, Hang Out"
+    },
+    "verifiedAt": "2026-11-16",
+    "notes": ""
+  },
+  {
+    "id": "telegram",
+    "name": "Telegram Messenger",
+    "publisher": "Telegram FZ-LLC",
+    "android": "https://play.google.com/store/apps/details?id=org.telegram.messenger",
+    "ios": "https://apps.apple.com/us/app/telegram-messenger/id686449807",
+    "androidPackage": "org.telegram.messenger",
+    "iosBundleId": "ph.telegra.Telegraph",
+    "evidence": {
+      "android": "https://play.google.com/store/apps/details?id=org.telegram.messenger&hl=en&gl=US",
+      "ios": "https://itunes.apple.com/lookup?id=686449807"
+    },
+    "verifiedTitles": {
+      "android": "Telegram - Apps on Google Play",
+      "ios": "Telegram Messenger"
+    },
+    "verifiedAt": "2026-11-16",
+    "notes": ""
+  },
+  {
+    "id": "whatsapp",
+    "name": "WhatsApp",
+    "publisher": "WhatsApp Inc.",
+    "android": "https://play.google.com/store/apps/details?id=com.whatsapp",
+    "ios": "https://apps.apple.com/us/app/whatsapp/id310633997",
+    "androidPackage": "com.whatsapp",
+    "iosBundleId": "net.whatsapp.WhatsApp",
+    "evidence": {
+      "android": "https://play.google.com/store/apps/details?id=com.whatsapp&hl=en&gl=US",
+      "ios": "https://itunes.apple.com/lookup?id=310633997"
+    },
+    "verifiedTitles": {
+      "android": "WhatsApp - Apps on Google Play",
+      "ios": "WhatsApp"
+    },
+    "verifiedAt": "2026-11-16",
+    "notes": ""
+  },
+  {
+    "id": "slack",
+    "name": "Slack",
+    "publisher": "Slack Technologies, Inc.",
+    "android": "https://play.google.com/store/apps/details?id=com.Slack",
+    "ios": "https://apps.apple.com/us/app/slack/id618783545",
+    "androidPackage": "com.Slack",
+    "iosBundleId": "com.tinyspeck.chatlyio",
+    "evidence": {
+      "android": "https://play.google.com/store/apps/details?id=com.Slack&hl=en&gl=US",
+      "ios": "https://itunes.apple.com/lookup?id=618783545"
+    },
+    "verifiedTitles": {
+      "android": "Slack - Apps on Google Play",
+      "ios": "Slack"
+    },
+    "verifiedAt": "2026-11-16",
+    "notes": ""
+  },
+  {
+    "id": "zoom",
+    "name": "Zoom Workplace",
+    "publisher": "Zoom Communications, Inc.",
+    "android": "https://play.google.com/store/apps/details?id=us.zoom.videomeetings",
+    "ios": "https://apps.apple.com/us/app/zoom-workplace/id546505307",
+    "androidPackage": "us.zoom.videomeetings",
+    "iosBundleId": "us.zoom.videomeetings",
+    "evidence": {
+      "android": "https://play.google.com/store/apps/details?id=us.zoom.videomeetings&hl=en&gl=US",
+      "ios": "https://itunes.apple.com/lookup?id=546505307"
+    },
+    "verifiedTitles": {
+      "android": "Zoom Workplace - Apps on Google Play",
+      "ios": "Zoom Workplace"
+    },
+    "verifiedAt": "2026-11-16",
+    "notes": ""
+  },
+  {
+    "id": "teams",
+    "name": "Microsoft Teams",
+    "publisher": "Microsoft Corporation",
+    "android": "https://play.google.com/store/apps/details?id=com.microsoft.teams",
+    "ios": "https://apps.apple.com/us/app/microsoft-teams/id1113153706",
+    "androidPackage": "com.microsoft.teams",
+    "iosBundleId": "com.microsoft.skype.teams",
+    "evidence": {
+      "android": "https://play.google.com/store/apps/details?id=com.microsoft.teams&hl=en&gl=US",
+      "ios": "https://itunes.apple.com/lookup?id=1113153706"
+    },
+    "verifiedTitles": {
+      "android": "Microsoft Teams - Apps on Google Play",
+      "ios": "Microsoft Teams"
+    },
+    "verifiedAt": "2026-11-16",
+    "notes": ""
+  },
+  {
+    "id": "obsidian",
+    "name": "Obsidian - Connected Notes",
+    "publisher": "Dynalist Inc.",
+    "android": "https://play.google.com/store/apps/details?id=md.obsidian",
+    "ios": "https://apps.apple.com/us/app/obsidian-connected-notes/id1557175442",
+    "androidPackage": "md.obsidian",
+    "iosBundleId": "md.obsidian",
+    "evidence": {
+      "android": "https://play.google.com/store/apps/details?id=md.obsidian&hl=en&gl=US",
+      "ios": "https://itunes.apple.com/lookup?id=1557175442"
+    },
+    "verifiedTitles": {
+      "android": "Obsidian - Apps on Google Play",
+      "ios": "Obsidian - Connected Notes"
+    },
+    "verifiedAt": "2026-11-16",
+    "notes": ""
+  },
+  {
+    "id": "notion",
+    "name": "Notion: Notes, Tasks, AI",
+    "publisher": "Notion Labs, Incorporated",
+    "android": "https://play.google.com/store/apps/details?id=notion.id",
+    "ios": "https://apps.apple.com/us/app/notion-notes-tasks-ai/id1232780281",
+    "androidPackage": "notion.id",
+    "iosBundleId": "notion.id",
+    "evidence": {
+      "android": "https://play.google.com/store/apps/details?id=notion.id&hl=en&gl=US",
+      "ios": "https://itunes.apple.com/lookup?id=1232780281"
+    },
+    "verifiedTitles": {
+      "android": "Notion: AI Workspace - Apps on Google Play",
+      "ios": "Notion: Notes, Tasks, AI"
+    },
+    "verifiedAt": "2026-11-16",
+    "notes": ""
+  },
+  {
+    "id": "steam",
+    "name": "Steam Mobile",
+    "publisher": "Valve",
+    "android": "https://play.google.com/store/apps/details?id=com.valvesoftware.android.steam.community",
+    "ios": "https://apps.apple.com/us/app/steam-mobile/id495369748",
+    "androidPackage": "com.valvesoftware.android.steam.community",
+    "iosBundleId": "com.valvesoftware.Steam",
+    "evidence": {
+      "android": "https://play.google.com/store/apps/details?id=com.valvesoftware.android.steam.community&hl=en&gl=US",
+      "ios": "https://itunes.apple.com/lookup?id=495369748"
+    },
+    "verifiedTitles": {
+      "android": "Steam - Apps on Google Play",
+      "ios": "Steam Mobile"
+    },
+    "verifiedAt": "2026-11-16",
+    "notes": "Mobile companion for library, store and Steam Guard; does not install desktop games."
+  },
+  {
+    "id": "github-mobile",
+    "name": "GitHub",
+    "publisher": "GitHub",
+    "android": "https://play.google.com/store/apps/details?id=com.github.android",
+    "ios": "https://apps.apple.com/us/app/github/id1477376905",
+    "androidPackage": "com.github.android",
+    "iosBundleId": "com.github.stormbreaker.prod",
+    "evidence": {
+      "android": "https://play.google.com/store/apps/details?id=com.github.android&hl=en&gl=US",
+      "ios": "https://itunes.apple.com/lookup?id=1477376905"
+    },
+    "verifiedTitles": {
+      "android": "GitHub - Apps on Google Play",
+      "ios": "GitHub"
+    },
+    "verifiedAt": "2026-11-16",
+    "notes": ""
+  }
+]

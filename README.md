@@ -1,47 +1,45 @@
-# Appanvil
+# AppAnvil
 
-**Pick your apps. Forge one setup.**
+A minimal application catalog in the Ceskacan portfolio design system. All fonts and original app icons are hosted locally. The interface supports Turkish/English, light/dark themes, keyboard navigation, search, categories and saved desktop selections.
 
-Appanvil is a static, privacy-friendly setup builder inspired by the convenience of Ninite. It lets users choose applications and generates a readable installation script using the native package ecosystem for their operating system.
+## Platforms
 
-## Current MVP
+| Platform | Available applications | Action |
+| --- | ---: | --- |
+| Windows | 32 | Review, copy or download a WinGet PowerShell setup |
+| macOS | 22 | Review, copy or download a Homebrew shell setup |
+| Linux | 13 | Review, copy or download a Flatpak shell setup |
+| Android | 17 | Open the application's verified Google Play listing |
+| iOS / iPadOS | 17 | Open the application's verified App Store listing |
 
-- Windows installer scripts via **winget**
-- macOS installer scripts via **Homebrew**
-- Linux installer scripts via **Flatpak**
-- Responsive app catalog with search and categories
-- No account required
-- No application binaries are proxied or repackaged
-- Generated scripts are created locally in the browser
+Phones default to their own mobile platform. Desktop-only applications are excluded from mobile lists. GitHub Mobile is a separate catalog entry from GitHub Desktop. Steam Mobile is clearly presented as a companion application.
 
-## How it works
+## Setup scripts
 
-1. Pick a platform.
-2. Select supported applications.
-3. Click **Forge installer**.
-4. Inspect or download the generated script.
-5. Run it on the target machine.
+The browser creates readable scripts from an explicit package allowlist in `data/catalog.mjs`. Scripts check that the package manager exists, skip installed applications, continue after an individual installation failure, summarize outcomes and return a failing exit code when necessary. Homebrew formulae and casks are distinguished (Git is a formula). Docker uses the current `docker-desktop` cask. The disabled Homebrew qBittorrent cask is excluded from macOS.
 
-## Architecture
+AppAnvil does not host, proxy, repackage or automatically execute third-party installers. An OS package manager and its required permissions are prerequisites. Actual native installations are not performed by the web test suite.
 
-The current site is deliberately static and deploys directly to GitHub Pages. This keeps the public MVP simple and auditable. A future native Appanvil installer can be added as a signed desktop/bootstrap executable without changing the catalog UX.
+## Source provenance
 
-Deployment is handled by the repository's GitHub Actions Pages workflow on every push to `main`. The public site is served from GitHub Pages.
+- `assets/icon-sources.json`: original vendor/official store artwork, source evidence and file hashes for all 33 applications.
+- `data/mobile-sources.json`: direct store URLs, verified publisher identities, app identifiers and evidence for 17 mobile applications.
+- All application names and logos belong to their respective owners and are displayed to identify those applications. No letter or unrelated icon substitutes are used.
+- DM Sans and Space Grotesk font license files are included in `assets/`.
 
-## Development
+## Development and checks
 
-No build step is required.
+Node 22 or later is required for the build and test commands.
 
-```bash
-python -m http.server 8080
+```sh
+npm ci
+npm run dev
+npm test
+npm run build
 ```
 
-Then open `http://localhost:8080`.
+The dev server uses loopback port 4173 (`PORT` can override it). `npm test` includes a real Bash execution against a controlled fake package manager, without installing applications. `npm run test:browser` runs the configured Chromium, Firefox and WebKit checks, including phone user agents, real script downloads, icon loading, state preservation and responsive widths from 280 to 1440 px.
 
-## Security model
+GitHub Actions validates the catalog, builds a public-only `dist/` directory and runs browser tests before publishing that artifact to GitHub Pages. Test dependencies and development files are excluded from the published site.
 
-Appanvil does not host third-party installers. It generates commands for recognized package managers and leaves the resulting script visible to the user before execution.
-
-## License
-
-Project code © Appanvil. Add an explicit open-source license before accepting external contributions.
+No account or telemetry is used. Selection and display preferences are saved only in the current browser. External store pages open only after a visitor follows a link.

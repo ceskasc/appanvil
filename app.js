@@ -1,307 +1,216 @@
-const APPS = [
-  {name:"Google Chrome", slug:"googlechrome", category:"Browsers", desc:"Fast, familiar browsing with Google services.", winget:"Google.Chrome", brew:"google-chrome"},
-  {name:"Mozilla Firefox", slug:"firefoxbrowser", category:"Browsers", desc:"Independent, privacy-focused open-source browser.", winget:"Mozilla.Firefox", brew:"firefox", flatpak:"org.mozilla.firefox"},
-  {name:"Brave", slug:"brave", category:"Browsers", desc:"Privacy-first browser with built-in blocking.", winget:"Brave.Brave", brew:"brave-browser", flatpak:"com.brave.Browser"},
-  {name:"Opera", slug:"opera", category:"Browsers", desc:"Feature-rich browser with workspace tools.", winget:"Opera.Opera", brew:"opera"},
+import { APPS } from './data/catalog.mjs?v=2';
+import { PLATFORMS, isMobilePlatform, detectPlatform, filterApps, buildScript } from './data/model.mjs?v=2';
 
-  {name:"7-Zip", slug:"7zip", category:"Utilities", desc:"Compact, open-source file archiver.", winget:"7zip.7zip"},
-  {name:"WinRAR", slug:"winrar", category:"Utilities", desc:"Classic archive manager for Windows.", winget:"RARLab.WinRAR"},
-  {name:"Everything", slug:"voidlinux", category:"Utilities", desc:"Instant file-name search for Windows.", winget:"voidtools.Everything"},
-  {name:"PowerToys", slug:"windows", category:"Utilities", desc:"Microsoft's advanced Windows utility suite.", winget:"Microsoft.PowerToys"},
-  {name:"ShareX", slug:"sharex", category:"Utilities", desc:"Powerful screenshot and capture workflow.", winget:"ShareX.ShareX"},
-  {name:"AnyDesk", slug:"anydesk", category:"Utilities", desc:"Lightweight remote desktop access.", winget:"AnyDeskSoftwareGmbH.AnyDesk", brew:"anydesk"},
-
-  {name:"VLC", slug:"vlcmediaplayer", category:"Media", desc:"Plays almost any audio or video format.", winget:"VideoLAN.VLC", brew:"vlc", flatpak:"org.videolan.VLC"},
-  {name:"Spotify", slug:"spotify", category:"Media", desc:"Music and podcast streaming.", winget:"Spotify.Spotify", brew:"spotify", flatpak:"com.spotify.Client"},
-  {name:"Discord", slug:"discord", category:"Communication", desc:"Voice, video and community chat.", winget:"Discord.Discord", brew:"discord", flatpak:"com.discordapp.Discord"},
-  {name:"Telegram", slug:"telegram", category:"Communication", desc:"Fast cloud messaging across devices.", winget:"Telegram.TelegramDesktop", brew:"telegram", flatpak:"org.telegram.desktop"},
-  {name:"WhatsApp", slug:"whatsapp", category:"Communication", desc:"Desktop messaging and calls.", winget:"WhatsApp.WhatsApp", brew:"whatsapp"},
-  {name:"Slack", slug:"slack", category:"Communication", desc:"Team messaging and collaboration.", winget:"SlackTechnologies.Slack", brew:"slack", flatpak:"com.slack.Slack"},
-  {name:"Zoom", slug:"zoom", category:"Communication", desc:"Video meetings and screen sharing.", winget:"Zoom.Zoom", brew:"zoom", flatpak:"us.zoom.Zoom"},
-  {name:"Microsoft Teams", slug:"microsoftteams", category:"Communication", desc:"Meetings, chat and Microsoft 365 teamwork.", winget:"Microsoft.Teams", brew:"microsoft-teams"},
-
-  {name:"Visual Studio Code", slug:"visualstudiocode", category:"Developer", desc:"Extensible code editor from Microsoft.", winget:"Microsoft.VisualStudioCode", brew:"visual-studio-code", flatpak:"com.visualstudio.code"},
-  {name:"Git", slug:"git", category:"Developer", desc:"Distributed version control, the essential CLI.", winget:"Git.Git", brew:"git"},
-  {name:"GitHub Desktop", slug:"github", category:"Developer", desc:"Visual Git workflow for GitHub repositories.", winget:"GitHub.GitHubDesktop", brew:"github"},
-  {name:"Docker Desktop", slug:"docker", category:"Developer", desc:"Containers, Compose and local development.", winget:"Docker.DockerDesktop", brew:"docker"},
-  {name:"JetBrains Toolbox", slug:"jetbrains", category:"Developer", desc:"Manage JetBrains IDEs and updates.", winget:"JetBrains.Toolbox", brew:"jetbrains-toolbox"},
-  {name:"Notepad++", slug:"notepadplusplus", category:"Developer", desc:"Fast Windows text and source editor.", winget:"Notepad++.Notepad++"},
-
-  {name:"Obsidian", slug:"obsidian", category:"Productivity", desc:"Local-first notes connected by links.", winget:"Obsidian.Obsidian", brew:"obsidian", flatpak:"md.obsidian.Obsidian"},
-  {name:"Notion", slug:"notion", category:"Productivity", desc:"Docs, projects, notes and collaborative workspace.", winget:"Notion.Notion", brew:"notion"},
-  {name:"LibreOffice", slug:"libreoffice", category:"Productivity", desc:"Open-source office productivity suite.", winget:"TheDocumentFoundation.LibreOffice", brew:"libreoffice", flatpak:"org.libreoffice.LibreOffice"},
-
-  {name:"Steam", slug:"steam", category:"Gaming", desc:"PC games library, store and community.", winget:"Valve.Steam", brew:"steam", flatpak:"com.valvesoftware.Steam"},
-  {name:"Epic Games", slug:"epicgames", category:"Gaming", desc:"Epic Games Store desktop launcher.", winget:"EpicGames.EpicGamesLauncher"},
-  {name:"GOG Galaxy", slug:"gogdotcom", category:"Gaming", desc:"DRM-free games library and launcher.", winget:"GOG.Galaxy"},
-  {name:"EA app", slug:"ea", category:"Gaming", desc:"Electronic Arts game library and launcher.", winget:"ElectronicArts.EADesktop"},
-
-  {name:"qBittorrent", slug:"qbittorrent", category:"Internet", desc:"Clean open-source BitTorrent client.", winget:"qBittorrent.qBittorrent", brew:"qbittorrent", flatpak:"org.qbittorrent.qBittorrent"}
-];
-
+const COPY = {
+  tr: {
+    skip:'Uygulamalara geç',portfolio:'Portfolyo ↗',eyebrow:'CESKACAN / DİJİTAL ARAÇLAR',title:'Seç. Kur. Başla.',
+    introDesktop:'Uygulamalarını seç. Bilgisayarın için tek bir kurulum dosyası hazırla. Sade, hızlı ve sana göre.',
+    introMobile:'Telefonuna uygun uygulamaları bul. Doğrudan resmî mağazadan aç, kolayca yükle.',
+    catalogTitle:'Uygulama kataloğu',platform:'Platform',search:'Uygulama ara',searchPlaceholder:'Uygulama ara…',
+    quick:'Hızlı seçim:',daily:'Günlük',work:'İş ve üretkenlik',developer:'Geliştirme',emptyTitle:'Bir eşleşme bulamadık.',emptyCopy:'Başka bir isim veya kategori deneyebilirsin.',resetFilters:'Filtreleri temizle',
+    selectionTitle:'Kurulum listen',selectionEmpty:'Uygulamalara dokun, listeni oluşturmaya başla.',prepare:'Kurulumu hazırla',clearSelection:'Seçimi temizle',selectionNote:'Dosyan bu tarayıcıda oluşturulur.',viewSelection:'Seçimlerin',
+    howEyebrow:'KÜÇÜK BİR ARAÇ, DAHA AZ UĞRAŞ.',howTitle:'Hepsi bu kadar.',faqTitle:'Nasıl çalışır, neyi bilmeliyim?',
+    setupTitle:'Kurulumun hazır.',download:'Dosyayı indir ↓',copyCommands:'Komutları kopyala',showScript:'Komutları incele',close:'Kapat',remove:'Listeden kaldır',
+    copySuccess:'Komutlar kopyalandı.',copyFallback:'Otomatik kopyalama kullanılamıyor. Açılan komutları seçip kopyalayabilirsin.',downloadStarted:'Kurulum dosyan indirildi.',presetApplied:'Hazır seçim listene eklendi.',lightTheme:'Açık temaya geç',darkTheme:'Koyu temaya geç',
+    available:'uygulama',selected:'seçildi',categories:'Kategoriler',apps:'Uygulamalar',
+    windowsNote:'Windows için WinGet ile toplu kurulum.',macosNote:'macOS için Homebrew ile toplu kurulum.',linuxNote:'Linux için Flathub uygulamaları.',androidNote:'Android için doğrudan Google Play bağlantıları.',iosNote:'iPhone ve iPad için doğrudan App Store bağlantıları.',
+    dialogIntro:'Seçtiğin uygulamalar, platformunun paket yöneticisiyle sırayla kurulur. Mevcut kurulumlar atlanır; bir hata olursa sonuçta gösterilir.',
+    windowsSteps:['Dosyanı indir veya komutları kopyala.','Windows Terminal’de PowerShell’i aç.','Komutları yapıştır. WinGet seçtiğin uygulamaları kuracak.'],
+    macosSteps:['Homebrew kurulu olduğundan emin ol.','Komutları kopyalayıp Terminal’e yapıştır.','Alternatif: dosyayı indir ve bulunduğu klasörde bash appanvil-macos-setup.sh çalıştır.'],
+    linuxSteps:['Flatpak kurulu olduğundan emin ol.','Komutları kopyalayıp Terminal’e yapıştır.','Alternatif: dosyayı indir ve bulunduğu klasörde bash appanvil-linux-setup.sh çalıştır.'],
+    desktopHow:[['Seç','İşletim sistemine uygun uygulamaları listene ekle.'],['Hazırla','Komutları incele, kopyala veya dosyanı indir.'],['Kur','Terminal’de çalıştır; uygulamaların sırayla kurulsun.']],
+    mobileHow:[['Bul','Telefonuna uygun uygulamalarda ara veya kategori seç.'],['Aç','Uygulamanın resmî mağaza sayfasına git.'],['Yükle','Yüklemeyi Google Play veya App Store’dan tamamla.']],
+    faq:[['Kurulum dosyası ne yapar?','Windows’ta WinGet, macOS’ta Homebrew ve Linux’ta Flatpak komutları oluşturur. Paket yöneticisinin önceden kurulu olması gerekir. Bazı uygulamalar yönetici izni veya yeniden başlatma isteyebilir.'],['Telefonlarda nasıl çalışır?','Android ve iOS’ta uygulamalar kendi resmî mağazalarından yüklenir. Steam Mobile, masaüstü oyunlarını yükleyen bir araç değil; Steam’in mobil yardımcı uygulamasıdır.'],['Verilerim nerede?','Arama, seçimler ve dosya oluşturma bu tarayıcıda çalışır. Seçimlerin ve görünüm tercihin cihazında saklanır. Simgeler yerel olarak sunulur; markalar ilgili hak sahiplerine aittir.']],
+    dialogNote:'Kurulum sürümleri, uygulamaların lisansları ve gerekli izinler paket kaynağına göre belirlenir. AppAnvil uygulama dosyalarını yeniden paketlemez.'
+  },
+  en: {
+    skip:'Skip to apps',portfolio:'Portfolio ↗',eyebrow:'CESKACAN / DIGITAL TOOLS',title:'Pick. Install. Begin.',
+    introDesktop:'Choose your apps. Prepare one setup file for your computer. Simple, quick and entirely yours.',
+    introMobile:'Find apps for your phone. Open their official store pages and install with a tap.',
+    catalogTitle:'Application catalog',platform:'Platform',search:'Search apps',searchPlaceholder:'Search apps…',quick:'Quick picks:',daily:'Everyday',work:'Work & productivity',developer:'Development',emptyTitle:'No matches this time.',emptyCopy:'Try another name or category.',resetFilters:'Clear filters',
+    selectionTitle:'Your setup',selectionEmpty:'Pick an app to start building your list.',prepare:'Prepare setup',clearSelection:'Clear selection',selectionNote:'Your file is created in this browser.',viewSelection:'Your selection',
+    howEyebrow:'A LITTLE TOOL. LESS BUSYWORK.',howTitle:'That’s all it takes.',faqTitle:'How does it work?',setupTitle:'Your setup is ready.',download:'Download file ↓',copyCommands:'Copy commands',showScript:'Inspect commands',close:'Close',remove:'Remove from selection',
+    copySuccess:'Commands copied.',copyFallback:'Automatic copying is unavailable. Select and copy the commands shown below.',downloadStarted:'Your setup file was downloaded.',presetApplied:'Quick picks added to your list.',lightTheme:'Use light theme',darkTheme:'Use dark theme',
+    available:'apps',selected:'selected',categories:'Categories',apps:'Apps',windowsNote:'Batch setup for Windows with WinGet.',macosNote:'Batch setup for macOS with Homebrew.',linuxNote:'Flathub apps for Linux.',androidNote:'Direct Google Play links for Android.',iosNote:'Direct App Store links for iPhone and iPad.',
+    dialogIntro:'Your platform’s package manager installs the selected apps in order. Existing installations are skipped; failures are included in the final summary.',
+    windowsSteps:['Download your file or copy the commands.','Open PowerShell in Windows Terminal.','Paste the commands. WinGet will install your selected apps.'],
+    macosSteps:['Make sure Homebrew is installed.','Copy the commands and paste them into Terminal.','Or download the file and run bash appanvil-macos-setup.sh from its folder.'],
+    linuxSteps:['Make sure Flatpak is installed.','Copy the commands and paste them into Terminal.','Or download the file and run bash appanvil-linux-setup.sh from its folder.'],
+    desktopHow:[['Choose','Add apps available for your operating system.'],['Prepare','Inspect, copy or download your setup commands.'],['Install','Run them in Terminal. Your apps install in order.']],
+    mobileHow:[['Find','Search or browse apps available for your phone.'],['Open','Visit the application’s official store listing.'],['Install','Complete installation in Google Play or the App Store.']],
+    faq:[['What does the setup file do?','It creates WinGet commands for Windows, Homebrew commands for macOS and Flatpak commands for Linux. The package manager must already be installed. Some apps may require administrator approval or a restart.'],['What happens on a phone?','Android and iOS apps are installed through their official stores. Steam Mobile is Steam’s companion app; it does not install desktop games on your phone.'],['Where is my data?','Search, selection and file generation run in this browser. Your selection and appearance preferences stay on your device. Icons are self-hosted; trademarks belong to their respective owners.']],
+    dialogNote:'App versions, licenses and required permissions are determined by the package source. AppAnvil does not repackage application installers.'
+  }
+};
+const CATEGORIES = {all:['Tümü','All'],browsers:['Tarayıcı','Browsers'],utilities:['Araçlar','Utilities'],media:['Medya','Media'],communication:['İletişim','Communication'],developer:['Geliştirme','Development'],productivity:['Üretkenlik','Productivity'],gaming:['Oyun','Gaming'],internet:['İnternet','Internet']};
+const PLATFORM_NAMES = {windows:'Windows',macos:'macOS',linux:'Linux',android:'Android',ios:'iOS'};
+const $ = id => document.getElementById(id);
+const params = new URLSearchParams(location.search);
+let saved = {};
+try { const parsed=JSON.parse(localStorage.getItem('appanvil-v2') || '{}');saved=parsed && typeof parsed==='object'?parsed:{}; } catch (_) {}
 const state = {
-  platform: "windows",
-  category: "All",
-  search: "",
-  selected: new Set()
+  locale:['tr','en'].includes(params.get('lang')) ? params.get('lang') : (['tr','en'].includes(saved.locale) ? saved.locale : (/^tr\b/i.test(navigator.language)?'tr':'en')),
+  platform:PLATFORMS.includes(params.get('platform')) ? params.get('platform') : (PLATFORMS.includes(saved.platform) ? saved.platform : detectPlatform(navigator.userAgent,navigator.platform,navigator.maxTouchPoints)),
+  category:'all',search:'',selected:Object.fromEntries(['windows','macos','linux'].map(platform=>[platform,new Set((Array.isArray(saved.selected?.[platform])?saved.selected[platform]:[]).filter(id=>APPS.some(app=>app.id===id&&app[platform])))]))
 };
+let toastTimer;
+let dialogTrigger;
+const t = key => COPY[state.locale][key];
+const escape = value => String(value).replace(/[&<>"']/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
+const mobile = () => isMobilePlatform(state.platform);
+const chosen = () => APPS.filter(app=>state.selected[state.platform]?.has(app.id) && app[state.platform]);
 
-const platformMeta = {
-  windows: { label:"Windows", source:"Powered by winget", ext:"ps1", mime:"text/plain;charset=utf-8" },
-  macos: { label:"macOS", source:"Powered by Homebrew", ext:"sh", mime:"text/x-shellscript;charset=utf-8" },
-  linux: { label:"Linux", source:"Powered by Flatpak", ext:"sh", mime:"text/x-shellscript;charset=utf-8" }
-};
-
-const els = {
-  catalog: document.querySelector("#catalog"),
-  categoryTabs: document.querySelector("#categoryTabs"),
-  search: document.querySelector("#searchInput"),
-  empty: document.querySelector("#emptyState"),
-  platformButtons: [...document.querySelectorAll(".platform-button")],
-  platformNote: document.querySelector("#platformNote"),
-  headerCount: document.querySelector("#headerCount"),
-  headerSelection: document.querySelector("#headerSelection"),
-  tray: document.querySelector("#forgeTray"),
-  trayToggle: document.querySelector("#trayToggle"),
-  trayCount: document.querySelector("#trayCount"),
-  trayTitle: document.querySelector("#trayTitle"),
-  traySubtitle: document.querySelector("#traySubtitle"),
-  selectedChips: document.querySelector("#selectedChips"),
-  clear: document.querySelector("#clearButton"),
-  forge: document.querySelector("#forgeButton"),
-  modal: document.querySelector("#modalBackdrop"),
-  modalClose: document.querySelector("#modalClose"),
-  modalPlatform: document.querySelector("#modalPlatform"),
-  modalDescription: document.querySelector("#modalDescription"),
-  preview: document.querySelector("#scriptPreview"),
-  scriptName: document.querySelector("#scriptName"),
-  copy: document.querySelector("#copyButton"),
-  copyCommand: document.querySelector("#copyCommandButton"),
-  download: document.querySelector("#downloadButton")
-};
-
-function packageId(app) {
-  return state.platform === "windows" ? app.winget : state.platform === "macos" ? app.brew : app.flatpak;
+function save() {
+  try { localStorage.setItem('appanvil-v2',JSON.stringify({locale:state.locale,platform:state.platform,selected:Object.fromEntries(Object.entries(state.selected).map(([platform,set])=>[platform,[...set]]))})); } catch (_) {}
 }
-function safeId(name) { return name.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/(^-|-$)/g,""); }
-
+function toast(message) {
+  $('toast').textContent=message;$('toast').classList.add('show');clearTimeout(toastTimer);
+  toastTimer=setTimeout(()=>$('toast').classList.remove('show'),3200);
+}
+function updateThemeLabel() {
+  const dark=document.documentElement.dataset.theme==='dark';
+  $('themeButton').setAttribute('aria-label',t(dark?'lightTheme':'darkTheme'));
+  $('themeButton').setAttribute('aria-pressed',String(dark));
+}
+function renderCopy() {
+  document.documentElement.lang=state.locale;
+  document.querySelectorAll('[data-i18n]').forEach(node=>node.textContent=t(node.dataset.i18n));
+  document.title=state.locale==='tr'?'AppAnvil — Seç. Kur. Başla. | Ceskacan':'AppAnvil — Pick. Install. Begin. | Ceskacan';
+  $('languageButton').textContent=state.locale==='tr'?'EN':'TR';
+  $('languageButton').setAttribute('aria-label',state.locale==='tr'?'Switch to English':'Türkçeye geç');
+  $('closeDialog').setAttribute('aria-label',t('close'));
+  $('searchInput').placeholder=t('searchPlaceholder');
+  $('introCopy').textContent=t(mobile()?'introMobile':'introDesktop');
+  $('platformNote').textContent=t(state.platform+'Note');
+  $('catalogPanel').setAttribute('aria-label',t('apps'));
+  $('categoryTabs').setAttribute('aria-label',t('categories'));
+  $('howSteps').innerHTML=t(mobile()?'mobileHow':'desktopHow').map(([title,copy],index)=>`<li><span>0${index+1}</span><h3>${escape(title)}</h3><p>${escape(copy)}</p></li>`).join('');
+  $('faqBody').innerHTML=t('faq').map(([title,copy])=>`<div><h3>${escape(title)}</h3><p>${escape(copy)}</p></div>`).join('');
+  updateThemeLabel();
+}
 function renderCategories() {
-  const categories = ["All", ...new Set(APPS.map(app => app.category))];
-  els.categoryTabs.innerHTML = categories.map(cat =>
-    `<button class="category-button ${cat === state.category ? "active" : ""}" data-category="${cat}" type="button">${cat}</button>`
-  ).join("");
-  els.categoryTabs.querySelectorAll("button").forEach(btn => btn.addEventListener("click", () => {
-    state.category = btn.dataset.category;
-    renderCategories();
-    renderCatalog();
-  }));
+  const categories=['all',...new Set(APPS.filter(app=>app[state.platform]).map(app=>app.category))];
+  if(!categories.includes(state.category))state.category='all';
+  $('categoryTabs').innerHTML=categories.map(category=>`<button class="category-button" type="button" data-category="${category}" aria-pressed="${state.category===category}">${CATEGORIES[category][state.locale==='tr'?0:1]}</button>`).join('');
 }
-
+function appName(app) { return mobile() && app.mobileName ? app.mobileName : app.name; }
 function renderCatalog() {
-  const q = state.search.trim().toLowerCase();
-  const list = APPS.filter(app =>
-    (state.category === "All" || app.category === state.category) &&
-    (!q || (app.name + " " + app.category + " " + app.desc).toLowerCase().includes(q))
-  );
-
-  els.catalog.innerHTML = list.map(app => {
-    const selected = state.selected.has(app.name);
-    const available = Boolean(packageId(app));
-    return `
-      <article class="app-row ${selected ? "selected" : ""} ${available ? "" : "app-unavailable"}" data-app="${app.name}" tabindex="${available ? "0" : "-1"}" role="button" aria-pressed="${selected}" aria-disabled="${!available}">
-        <div class="app-icon">
-          <img src="https://cdn.jsdelivr.net/npm/simple-icons@v14/icons/${app.slug}.svg" alt="" loading="lazy" onerror="this.remove();this.parentElement.insertAdjacentHTML('beforeend','<span class=\'fallback\'>${app.name.charAt(0)}</span>')" />
-        </div>
-        <div class="app-main">
-          <strong>${app.name}</strong>
-          <small>${app.category}</small>
-        </div>
-        <div class="app-description">${app.desc}</div>
-        <div>${available ? '<span class="app-action" aria-hidden="true">+</span>' : '<span class="unavailable-label">Not on this platform</span>'}</div>
-      </article>`;
-  }).join("");
-
-  els.empty.hidden = list.length !== 0;
-  els.catalog.querySelectorAll(".app-row:not(.app-unavailable)").forEach(row => {
-    row.addEventListener("click", () => toggleApp(row.dataset.app));
-    row.addEventListener("keydown", e => {
-      if (e.key === "Enter" || e.key === " ") { e.preventDefault(); toggleApp(row.dataset.app); }
-    });
-  });
+  const list=filterApps(APPS,state);
+  const store=state.platform==='android'?'Google Play':'App Store';
+  $('catalog').innerHTML=list.map(app=>{
+    const name=appName(app);
+    const description=(mobile() && app.mobileDescription ? app.mobileDescription : app.description)[state.locale];
+    const content=`<img class="app-icon" src="./${app.icon}" width="40" height="40" alt="" decoding="async" loading="lazy"><div class="app-copy"><h3>${escape(name)}</h3><p>${escape(description)}</p></div>`;
+    if(mobile()) return `<article class="app-card"><a href="${escape(app[state.platform])}" target="_blank" rel="noopener noreferrer" aria-label="${escape(name)} · ${store}">${content}<span class="store-cta">${store}<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 15 15 5M5 5h10v10"/></svg></span></a></article>`;
+    const checked=state.selected[state.platform].has(app.id);
+    return `<article class="app-card${checked?' is-selected':''}"><label for="app-${app.id}">${content}<input type="checkbox" id="app-${app.id}" data-app="${app.id}" aria-label="${escape(app.name)}"${checked?' checked':''}></label></article>`;
+  }).join('');
+  $('emptyState').hidden=list.length!==0;
+  $('resultCount').textContent=list.length+' '+t('available');
 }
-
-function toggleApp(name) {
-  if (state.selected.has(name)) state.selected.delete(name);
-  else state.selected.add(name);
-  renderCatalog();
-  renderSelection();
-}
-
 function renderSelection() {
-  const chosen = APPS.filter(app => state.selected.has(app.name) && packageId(app));
-  const invalid = [...state.selected].filter(name => {
-    const app = APPS.find(a => a.name === name);
-    return app && !packageId(app);
+  const apps=chosen();
+  $('selectionCount').textContent=apps.length;
+  $('mobileCount').textContent=apps.length;
+  $('selectionPlatform').textContent=PLATFORM_NAMES[state.platform];
+  $('selectionEmpty').hidden=apps.length>0;
+  $('selectionList').innerHTML=apps.map(app=>`<li><img src="./${app.icon}" width="23" height="23" alt=""><span>${escape(app.name)}</span><button class="remove-app" type="button" data-remove="${app.id}" aria-label="${escape(app.name+' · '+t('remove'))}">×</button></li>`).join('');
+  $('prepareButton').disabled=apps.length===0;
+  $('clearButton').disabled=apps.length===0;
+  $('selectionPanel').hidden=mobile();
+  $('mobileTray').hidden=mobile() || apps.length===0;
+  $('quickPicks').hidden=mobile();
+  $('workspaceGrid').classList.toggle('is-mobile',mobile());
+  document.body.classList.toggle('has-tray',!mobile() && apps.length>0);
+}
+function updatePlatform() {
+  document.documentElement.dataset.platform=state.platform;
+  $('platformSelect').value=state.platform;
+  document.querySelectorAll('.platform-button').forEach(button=>{
+    const active=button.dataset.platform===state.platform;
+    button.setAttribute('aria-selected',String(active));button.tabIndex=active?0:-1;
   });
-  invalid.forEach(name => state.selected.delete(name));
-
-  const n = chosen.length;
-  els.headerCount.textContent = n;
-  els.trayCount.textContent = n;
-  els.forge.disabled = n === 0;
-  els.trayTitle.textContent = n ? `${n} app${n === 1 ? "" : "s"} on the anvil` : "Select your first app";
-  els.traySubtitle.textContent = n ? `Ready for ${platformMeta[state.platform].label}` : "Your setup will appear here";
-  els.selectedChips.innerHTML = chosen.map(app =>
-    `<button class="selected-chip" data-remove="${app.name}" type="button">${app.name} ×</button>`
-  ).join("");
-  els.selectedChips.querySelectorAll("button").forEach(btn => btn.addEventListener("click", () => toggleApp(btn.dataset.remove)));
+  renderCopy();renderCategories();renderCatalog();renderSelection();save();
 }
+function toggleSelection(id,checked) {
+  if(mobile() || !APPS.some(app=>app.id===id && app[state.platform]))return;
+  const set=state.selected[state.platform];
+  checked?set.add(id):set.delete(id);
+  const input=$('app-'+id);
+  if(input){input.checked=checked;input.closest('.app-card').classList.toggle('is-selected',checked);}
+  renderSelection();save();
+}
+function populateDialog() {
+  const apps=chosen();
+  $('setupPlatform').textContent=PLATFORM_NAMES[state.platform]+' / '+apps.length+' '+t('available');
+  $('setupIntro').textContent=t('dialogIntro');
+  $('setupSummary').innerHTML=apps.map(app=>`<img src="./${app.icon}" width="30" height="30" alt="${escape(app.name)}" title="${escape(app.name)}">`).join('');
+  $('setupSteps').innerHTML=t(state.platform+'Steps').map(step=>'<li>'+escape(step)+'</li>').join('');
+  $('scriptPreview').textContent=buildScript(APPS,state.platform,apps.map(app=>app.id));
+  $('dialogNote').textContent=t('dialogNote');
+}
+function openSetup(trigger) {
+  if(mobile() || !chosen().length)return;
+  dialogTrigger=trigger;populateDialog();$('setupDialog').showModal();
+}
+function resetFilters() {state.search='';state.category='all';$('searchInput').value='';renderCategories();renderCatalog();}
 
-function setPlatform(platform) {
-  state.platform = platform;
-  document.documentElement.dataset.platform = platform;
-  state.selected.clear();
-  els.platformButtons.forEach(btn => {
-    const active = btn.dataset.platform === platform;
-    btn.classList.toggle("active", active);
-    btn.setAttribute("aria-selected", String(active));
+$('searchInput').addEventListener('input',event=>{state.search=event.target.value;renderCatalog();});
+$('categoryTabs').addEventListener('click',event=>{const button=event.target.closest('[data-category]');if(!button)return;state.category=button.dataset.category;renderCategories();renderCatalog();});
+$('catalog').addEventListener('change',event=>{if(event.target.matches('[data-app]'))toggleSelection(event.target.dataset.app,event.target.checked);});
+$('selectionList').addEventListener('click',event=>{const button=event.target.closest('[data-remove]');if(button)toggleSelection(button.dataset.remove,false);});
+$('resetFilters').addEventListener('click',resetFilters);
+$('platformSelect').addEventListener('change',event=>{state.platform=event.target.value;updatePlatform();});
+document.querySelectorAll('.platform-button').forEach(button=>{
+  button.addEventListener('click',()=>{state.platform=button.dataset.platform;updatePlatform();});
+  button.addEventListener('keydown',event=>{
+    if(!['ArrowLeft','ArrowRight','Home','End'].includes(event.key))return;
+    event.preventDefault();let index=PLATFORMS.indexOf(state.platform);
+    index=event.key==='Home'?0:event.key==='End'?PLATFORMS.length-1:(index+(event.key==='ArrowRight'?1:-1)+PLATFORMS.length)%PLATFORMS.length;
+    state.platform=PLATFORMS[index];updatePlatform();document.querySelector(`[data-platform="${state.platform}"]`).focus();
   });
-  els.platformNote.textContent = platformMeta[platform].source;
-  renderCatalog();
-  renderSelection();
-}
-
-function generateScript() {
-  const apps = APPS.filter(app => state.selected.has(app.name) && packageId(app));
-  if (state.platform === "windows") {
-    const lines = [
-      "# Appanvil setup — generated locally in your browser",
-      "# Review this file before running it.",
-      "$ErrorActionPreference = 'Continue'",
-      "",
-      "Write-Host 'Appanvil: updating winget sources...' -ForegroundColor Cyan",
-      "winget source update",
-      ""
-    ];
-    apps.forEach(app => {
-      lines.push(`Write-Host "Installing ${app.name}..." -ForegroundColor Green`);
-      lines.push(`winget install --id "${app.winget}" -e --silent --accept-package-agreements --accept-source-agreements`);
-      lines.push("");
-    });
-    lines.push("Write-Host 'Appanvil: setup complete.' -ForegroundColor Cyan");
-    return lines.join("\n");
-  }
-  if (state.platform === "macos") {
-    const casks = apps.map(app => app.brew).filter(Boolean);
-    return [
-      "#!/usr/bin/env bash",
-      "# Appanvil setup — generated locally in your browser",
-      "set -u",
-      "",
-      "if ! command -v brew >/dev/null 2>&1; then",
-      "  echo 'Homebrew is required. Install it from https://brew.sh and run this script again.'",
-      "  exit 1",
-      "fi",
-      "",
-      "brew update",
-      ...casks.map(cask => `brew install --cask ${cask} || true`),
-      "",
-      "echo 'Appanvil: setup complete.'"
-    ].join("\n");
-  }
-  const refs = apps.map(app => app.flatpak).filter(Boolean);
-  return [
-    "#!/usr/bin/env bash",
-    "# Appanvil setup — generated locally in your browser",
-    "set -u",
-    "",
-    "if ! command -v flatpak >/dev/null 2>&1; then",
-    "  echo 'Flatpak is required. Install it with your distro package manager and run this script again.'",
-    "  exit 1",
-    "fi",
-    "",
-    "flatpak remote-add --if-not-exists flathub https://flathub.org/repo/flathub.flatpakrepo",
-    ...refs.map(ref => `flatpak install -y flathub ${ref} || true`),
-    "",
-    "echo 'Appanvil: setup complete.'"
-  ].join("\n");
-}
-
-function openForge() {
-  if (!state.selected.size) return;
-  const meta = platformMeta[state.platform];
-  const script = generateScript();
-  els.modalPlatform.textContent = meta.label;
-  els.preview.textContent = script;
-  els.scriptName.textContent = `appanvil-${state.platform}-setup.${meta.ext}`;
-  els.modalDescription.textContent = state.platform === "windows"
-    ? "Download the generated PowerShell script, inspect it if you like, then run it to install your selected apps with winget."
-    : `Download the generated shell script, inspect it if you like, then run it to install your selected apps with ${state.platform === "macos" ? "Homebrew" : "Flatpak"}.`;
-  els.modal.hidden = false;
-  document.body.style.overflow = "hidden";
-}
-
-function closeForge() {
-  els.modal.hidden = true;
-  document.body.style.overflow = "";
-}
-
-async function copyScript(button) {
-  try {
-    await navigator.clipboard.writeText(generateScript());
-    const original = button.textContent;
-    button.textContent = "Copied";
-    setTimeout(() => button.textContent = original, 1200);
-  } catch {
-    button.textContent = "Copy failed";
-    setTimeout(() => button.textContent = "Copy", 1200);
-  }
-}
-
-function downloadScript() {
-  const meta = platformMeta[state.platform];
-  const blob = new Blob([generateScript()], {type: meta.mime});
-  const url = URL.createObjectURL(blob);
-  const a = document.createElement("a");
-  a.href = url;
-  a.download = `appanvil-${state.platform}-setup.${meta.ext}`;
-  document.body.appendChild(a);
-  a.click();
-  a.remove();
-  URL.revokeObjectURL(url);
-}
-
-els.search.addEventListener("input", e => { state.search = e.target.value; renderCatalog(); });
-els.platformButtons.forEach(btn => btn.addEventListener("click", () => setPlatform(btn.dataset.platform)));
-els.trayToggle.addEventListener("click", () => {
-  els.tray.classList.toggle("open");
-  els.trayToggle.setAttribute("aria-expanded", String(els.tray.classList.contains("open")));
 });
-els.headerSelection.addEventListener("click", () => {
-  if (state.selected.size) {
-    els.tray.classList.add("open");
-    els.trayToggle.setAttribute("aria-expanded", "true");
+$('quickPicks').addEventListener('click',event=>{
+  const button=event.target.closest('[data-preset]');if(!button || mobile())return;
+  const browser=APPS.find(app=>['chrome','firefox'].includes(app.id) && app[state.platform])?.id;
+  const presets={daily:[browser,'7zip','vlc','spotify','whatsapp'],work:['slack','zoom','notion','libreoffice'],developer:['vscode','git','github-desktop','docker']};
+  presets[button.dataset.preset].forEach(id=>{if(APPS.some(app=>app.id===id && app[state.platform]))state.selected[state.platform].add(id);});
+  resetFilters();renderSelection();save();toast(t('presetApplied'));
+});
+$('clearButton').addEventListener('click',()=>{state.selected[state.platform].clear();renderCatalog();renderSelection();save();});
+$('prepareButton').addEventListener('click',event=>openSetup(event.currentTarget));
+$('mobilePrepare').addEventListener('click',event=>openSetup(event.currentTarget));
+$('viewSelectionButton').addEventListener('click',()=>$('selectionPanel').scrollIntoView({block:'start',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'}));
+$('closeDialog').addEventListener('click',()=>$('setupDialog').close());
+$('setupDialog').addEventListener('click',event=>{if(event.target!==$('setupDialog'))return;const box=event.target.getBoundingClientRect();if(event.clientX<box.left||event.clientX>box.right||event.clientY<box.top||event.clientY>box.bottom)event.target.close();});
+$('setupDialog').addEventListener('close',()=>dialogTrigger?.focus());
+$('downloadButton').addEventListener('click',()=>{
+  if(!chosen().length || mobile())return;
+  const script=buildScript(APPS,state.platform,chosen().map(app=>app.id));
+  const windows=state.platform==='windows';
+  const blob=new Blob([windows?'\ufeff':'',script],{type:'text/plain;charset=utf-8'});
+  const url=URL.createObjectURL(blob);const link=document.createElement('a');
+  link.href=url;link.download=`appanvil-${state.platform}-setup.${windows?'ps1':'sh'}`;
+  document.body.append(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(url),1500);toast(t('downloadStarted'));
+});
+$('copyButton').addEventListener('click',async()=>{
+  try {await navigator.clipboard.writeText($('scriptPreview').textContent);toast(t('copySuccess'));}
+  catch (_) {$('scriptPreview').closest('details').open=true;$('scriptPreview').focus();toast(t('copyFallback'));}
+});
+$('themeButton').addEventListener('click',()=>{
+  const theme=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=theme;
+  try {localStorage.setItem('ceskacan-theme',theme);} catch (_) {}
+  updateThemeLabel();
+});
+$('languageButton').addEventListener('click',()=>{
+  state.locale=state.locale==='tr'?'en':'tr';const url=new URL(location.href);url.searchParams.set('lang',state.locale);history.replaceState(null,'',url.href);
+  renderCopy();renderCategories();renderCatalog();renderSelection();if($('setupDialog').open)populateDialog();save();
+});
+document.addEventListener('keydown',event=>{
+  const editing=/^(INPUT|TEXTAREA|SELECT)$/.test(document.activeElement?.tagName);
+  if((event.key==='/' && !editing)||((event.ctrlKey||event.metaKey)&&event.key.toLowerCase()==='k')){
+    if($('setupDialog').open)return;event.preventDefault();$('searchInput').focus();
   }
+  if(event.key==='Escape' && editing && document.activeElement===$('searchInput'))resetFilters();
 });
-els.clear.addEventListener("click", () => {
-  state.selected.clear(); renderCatalog(); renderSelection();
-});
-els.forge.addEventListener("click", openForge);
-els.modalClose.addEventListener("click", closeForge);
-els.modal.addEventListener("click", e => { if (e.target === els.modal) closeForge(); });
-document.addEventListener("keydown", e => { if (e.key === "Escape" && !els.modal.hidden) closeForge(); });
-els.copy.addEventListener("click", () => copyScript(els.copy));
-els.copyCommand.addEventListener("click", () => copyScript(els.copyCommand));
-els.download.addEventListener("click", downloadScript);
-document.querySelector("#year").textContent = new Date().getFullYear();
-
-if (window.matchMedia("(pointer:fine)").matches) {
-  window.addEventListener("pointermove", e => {
-    document.documentElement.style.setProperty("--mx", e.clientX + "px");
-    document.documentElement.style.setProperty("--my", e.clientY + "px");
-  }, {passive:true});
-}
-
-renderCategories();
-renderCatalog();
-renderSelection();
+updatePlatform();

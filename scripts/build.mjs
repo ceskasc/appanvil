@@ -1,0 +1,23 @@
+import {mkdir,rm,cp,readFile,writeFile,stat} from 'node:fs/promises';
+import {resolve} from 'node:path';
+import {APPS} from '../data/catalog.mjs';
+
+const root=resolve(import.meta.dirname,'..');
+for(const app of APPS){
+  if(!app.icon.startsWith('assets/apps/'))throw new Error('Icon must be self-hosted: '+app.id);
+  await stat(resolve(root,app.icon));
+  for(const platform of ['android','ios']){
+    if(!app[platform])continue;
+    const url=new URL(app[platform]);
+    if(url.protocol!=='https:'||url.hostname!==(platform==='android'?'play.google.com':'apps.apple.com'))throw new Error('Unexpected store URL: '+app.id);
+  }
+}
+const html=await readFile(resolve(root,'index.html'),'utf8');
+for(const match of html.matchAll(/(?:src|href)="\.\/([^"?#]+)(?:[?#][^"]*)?"/g))await stat(resolve(root,match[1]));
+await rm(resolve(root,'dist'),{recursive:true,force:true});
+await mkdir(resolve(root,'dist'),{recursive:true});
+for(const file of ['index.html','styles.css','app.js','theme.js','favicon.svg','robots.txt','sitemap.xml','404.html','assets','data']){
+  await cp(resolve(root,file),resolve(root,'dist',file),{recursive:true});
+}
+await writeFile(resolve(root,'dist/.nojekyll'),'');
+console.log(`Built AppAnvil: ${APPS.length} applications, local assets and five platforms.`);
