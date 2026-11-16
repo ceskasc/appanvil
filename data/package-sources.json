@@ -1,0 +1,2646 @@
+[
+  {
+    "id": "edge",
+    "name": "Microsoft Edge",
+    "verifiedAt": "2026-11-16",
+    "platforms": {
+      "windows": {
+        "id": "Microsoft.Edge",
+        "source": "https://cdn.winget.microsoft.com/cache/source.msix",
+        "manifest": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/m/Microsoft/Edge/156.0.4314.58",
+        "validation": "Present in current official Microsoft WinGet source index."
+      },
+      "macos": {
+        "id": "microsoft-edge",
+        "kind": "cask",
+        "source": "https://formulae.brew.sh/api/cask/microsoft-edge.json",
+        "disabled": false,
+        "homepage": "https://www.microsoft.com/en-us/edge?form=",
+        "version": "157.0.4341.60,e6f68d66-b355-497a-9ea2-dde37f87e4cb"
+      },
+      "linux": {
+        "id": "com.microsoft.Edge",
+        "source": "https://flathub.org/api/v2/appstream/com.microsoft.Edge",
+        "name": "Microsoft Edge",
+        "developer": "Microsoft Corporation",
+        "eol": false
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "vivaldi",
+    "name": "Vivaldi",
+    "verifiedAt": "2026-11-16",
+    "platforms": {
+      "windows": {
+        "id": "Vivaldi.Vivaldi",
+        "source": "https://cdn.winget.microsoft.com/cache/source.msix",
+        "manifest": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/v/Vivaldi/Vivaldi/8.3.4191.44",
+        "validation": "Present in current official Microsoft WinGet source index."
+      },
+      "macos": {
+        "id": "vivaldi",
+        "kind": "cask",
+        "source": "https://formulae.brew.sh/api/cask/vivaldi.json",
+        "disabled": false,
+        "homepage": "https://vivaldi.com/",
+        "version": "8.3.4191.44"
+      },
+      "linux": {
+        "id": "com.vivaldi.Vivaldi",
+        "source": "https://flathub.org/api/v2/appstream/com.vivaldi.Vivaldi",
+        "name": "Vivaldi",
+        "developer": "Vivaldi Technologies",
+        "eol": false
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "operagx",
+    "name": "Opera GX",
+    "verifiedAt": "2026-11-16",
+    "platforms": {
+      "windows": {
+        "id": "Opera.OperaGX",
+        "source": "https://cdn.winget.microsoft.com/cache/source.msix",
+        "manifest": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/o/Opera/OperaGX/139.0.6053.63",
+        "validation": "Present in current official Microsoft WinGet source index."
+      },
+      "macos": {
+        "id": "opera-gx",
+        "kind": "cask",
+        "source": "https://formulae.brew.sh/api/cask/opera-gx.json",
+        "disabled": false,
+        "homepage": "https://www.opera.com/gx",
+        "version": "139.0.6053.63"
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "librewolf",
+    "name": "LibreWolf",
+    "verifiedAt": "2026-11-16",
+    "platforms": {
+      "windows": {
+        "id": "LibreWolf.LibreWolf",
+        "source": "https://cdn.winget.microsoft.com/cache/source.msix",
+        "manifest": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/l/LibreWolf/LibreWolf/160.0-1",
+        "validation": "Present in current official Microsoft WinGet source index."
+      },
+      "macos": {
+        "id": "librewolf",
+        "kind": "cask",
+        "source": "https://formulae.brew.sh/api/cask/librewolf.json",
+        "disabled": false,
+        "homepage": "https://librewolf.net/",
+        "version": "160.0,1"
+      },
+      "linux": {
+        "id": "io.gitlab.librewolf-community",
+        "source": "https://flathub.org/api/v2/appstream/io.gitlab.librewolf-community",
+        "name": "LibreWolf",
+        "developer": "LibreWolf Community",
+        "eol": false
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "tor-browser",
+    "name": "Tor Browser",
+    "verifiedAt": "2026-11-16",
+    "platforms": {
+      "windows": {
+        "id": "TorProject.TorBrowser",
+        "source": "https://cdn.winget.microsoft.com/cache/source.msix",
+        "manifest": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/t/TorProject/TorBrowser/16.0.1",
+        "validation": "Present in current official Microsoft WinGet source index."
+      },
+      "macos": {
+        "id": "tor-browser",
+        "kind": "cask",
+        "source": "https://formulae.brew.sh/api/cask/tor-browser.json",
+        "disabled": false,
+        "homepage": "https://www.torproject.org/",
+        "version": "16.0.1"
+      },
+      "linux": {
+        "id": "org.torproject.torbrowser-launcher",
+        "source": "https://flathub.org/api/v2/appstream/org.torproject.torbrowser-launcher",
+        "name": "Tor Browser Launcher",
+        "developer": "Tor Project",
+        "eol": false
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "paintnet",
+    "name": "paint.net",
+    "verifiedAt": "2026-11-16",
+    "platforms": {
+      "windows": {
+        "id": "dotPDN.PaintDotNet",
+        "source": "https://cdn.winget.microsoft.com/cache/source.msix",
+        "manifest": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/d/dotPDN/PaintDotNet/5.2",
+        "validation": "Present in current official Microsoft WinGet source index."
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "gimp",
+    "name": "GIMP",
+    "verifiedAt": "2026-11-16",
+    "platforms": {
+      "windows": {
+        "id": "GIMP.GIMP.3",
+        "source": "https://cdn.winget.microsoft.com/cache/source.msix",
+        "manifest": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/g/GIMP/GIMP/3/3.2.8.0",
+        "validation": "Present in current official Microsoft WinGet source index."
+      },
+      "macos": {
+        "id": "gimp",
+        "kind": "cask",
+        "source": "https://formulae.brew.sh/api/cask/gimp.json",
+        "disabled": false,
+        "homepage": "https://www.gimp.org/",
+        "version": "3.2.8"
+      },
+      "linux": {
+        "id": "org.gimp.GIMP",
+        "source": "https://flathub.org/api/v2/appstream/org.gimp.GIMP",
+        "name": "GNU Image Manipulation Program",
+        "developer": "The GIMP team",
+        "eol": false
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "krita",
+    "name": "Krita",
+    "verifiedAt": "2026-11-16",
+    "platforms": {
+      "windows": {
+        "id": "KDE.Krita",
+        "source": "https://cdn.winget.microsoft.com/cache/source.msix",
+        "manifest": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/k/KDE/Krita/5.3.4.1",
+        "validation": "Present in current official Microsoft WinGet source index."
+      },
+      "macos": {
+        "id": "krita",
+        "kind": "cask",
+        "source": "https://formulae.brew.sh/api/cask/krita.json",
+        "disabled": false,
+        "homepage": "https://krita.org/",
+        "version": "5.3.4.1"
+      },
+      "linux": {
+        "id": "org.kde.krita",
+        "source": "https://flathub.org/api/v2/appstream/org.kde.krita",
+        "name": "Krita",
+        "developer": "Krita Foundation",
+        "eol": false
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "inkscape",
+    "name": "Inkscape",
+    "verifiedAt": "2026-11-16",
+    "platforms": {
+      "windows": {
+        "id": "Inkscape.Inkscape",
+        "source": "https://cdn.winget.microsoft.com/cache/source.msix",
+        "manifest": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/i/Inkscape/Inkscape/1.4.4",
+        "validation": "Present in current official Microsoft WinGet source index."
+      },
+      "macos": {
+        "id": "inkscape",
+        "kind": "cask",
+        "source": "https://formulae.brew.sh/api/cask/inkscape.json",
+        "disabled": false,
+        "homepage": "https://inkscape.org/",
+        "version": "1.4.4"
+      },
+      "linux": {
+        "id": "org.inkscape.Inkscape",
+        "source": "https://flathub.org/api/v2/appstream/org.inkscape.Inkscape",
+        "name": "Inkscape",
+        "developer": "The Inkscape Community",
+        "eol": false
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "blender",
+    "name": "Blender",
+    "verifiedAt": "2026-11-16",
+    "platforms": {
+      "windows": {
+        "id": "BlenderFoundation.Blender",
+        "source": "https://cdn.winget.microsoft.com/cache/source.msix",
+        "manifest": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/b/BlenderFoundation/Blender/5.3.0",
+        "validation": "Present in current official Microsoft WinGet source index."
+      },
+      "macos": {
+        "id": "blender",
+        "kind": "cask",
+        "source": "https://formulae.brew.sh/api/cask/blender.json",
+        "disabled": false,
+        "homepage": "https://www.blender.org/",
+        "version": "5.3.0"
+      },
+      "linux": {
+        "id": "org.blender.Blender",
+        "source": "https://flathub.org/api/v2/appstream/org.blender.Blender",
+        "name": "Blender",
+        "developer": "Blender Foundation",
+        "eol": false
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "figma",
+    "name": "Figma",
+    "verifiedAt": "2026-11-16",
+    "platforms": {
+      "windows": {
+        "id": "Figma.Figma",
+        "source": "https://cdn.winget.microsoft.com/cache/source.msix",
+        "manifest": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/f/Figma/Figma/126.11.9",
+        "validation": "Present in current official Microsoft WinGet source index."
+      },
+      "macos": {
+        "id": "figma",
+        "kind": "cask",
+        "source": "https://formulae.brew.sh/api/cask/figma.json",
+        "disabled": false,
+        "homepage": "https://www.figma.com/",
+        "version": "126.11.9"
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "freecad",
+    "name": "FreeCAD",
+    "verifiedAt": "2026-11-16",
+    "platforms": {
+      "windows": {
+        "id": "FreeCAD.FreeCAD",
+        "source": "https://cdn.winget.microsoft.com/cache/source.msix",
+        "manifest": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/f/FreeCAD/FreeCAD/1.1.4",
+        "validation": "Present in current official Microsoft WinGet source index."
+      },
+      "macos": {
+        "id": "freecad",
+        "kind": "cask",
+        "source": "https://formulae.brew.sh/api/cask/freecad.json",
+        "disabled": false,
+        "homepage": "https://www.freecad.org/",
+        "version": "1.1.4"
+      },
+      "linux": {
+        "id": "org.freecad.FreeCAD",
+        "source": "https://flathub.org/api/v2/appstream/org.freecad.FreeCAD",
+        "name": "FreeCAD",
+        "developer": "The FreeCAD Team",
+        "eol": false
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "openscad",
+    "name": "OpenSCAD",
+    "verifiedAt": "2026-11-16",
+    "platforms": {
+      "windows": {
+        "id": "OpenSCAD.OpenSCAD",
+        "source": "https://cdn.winget.microsoft.com/cache/source.msix",
+        "manifest": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/o/OpenSCAD/OpenSCAD/2021.01",
+        "validation": "Present in current official Microsoft WinGet source index."
+      },
+      "linux": {
+        "id": "org.openscad.OpenSCAD",
+        "source": "https://flathub.org/api/v2/appstream/org.openscad.OpenSCAD",
+        "name": "OpenSCAD",
+        "developer": "The OpenSCAD Developers",
+        "eol": false
+      }
+    },
+    "excluded": {
+      "macos": {
+        "id": "openscad",
+        "reason": "fails_gatekeeper_check"
+      }
+    }
+  },
+  {
+    "id": "kicad",
+    "name": "KiCad",
+    "verifiedAt": "2026-11-16",
+    "platforms": {
+      "windows": {
+        "id": "KiCad.KiCad",
+        "source": "https://cdn.winget.microsoft.com/cache/source.msix",
+        "manifest": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/k/KiCad/KiCad/10.0.8",
+        "validation": "Present in current official Microsoft WinGet source index."
+      },
+      "macos": {
+        "id": "kicad",
+        "kind": "cask",
+        "source": "https://formulae.brew.sh/api/cask/kicad.json",
+        "disabled": false,
+        "homepage": "https://kicad.org/",
+        "version": "10.0.8"
+      },
+      "linux": {
+        "id": "org.kicad.KiCad",
+        "source": "https://flathub.org/api/v2/appstream/org.kicad.KiCad",
+        "name": "KiCad",
+        "developer": "The KiCad Developers",
+        "eol": false
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "prusaslicer",
+    "name": "PrusaSlicer",
+    "verifiedAt": "2026-11-16",
+    "platforms": {
+      "windows": {
+        "id": "Prusa3D.PrusaSlicer",
+        "source": "https://cdn.winget.microsoft.com/cache/source.msix",
+        "manifest": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/p/Prusa3D/PrusaSlicer/2.9.7",
+        "validation": "Present in current official Microsoft WinGet source index."
+      },
+      "macos": {
+        "id": "prusaslicer",
+        "kind": "cask",
+        "source": "https://formulae.brew.sh/api/cask/prusaslicer.json",
+        "disabled": false,
+        "homepage": "https://www.prusa3d.com/slic3r-prusa-edition/",
+        "version": "2.9.7"
+      },
+      "linux": {
+        "id": "com.prusa3d.PrusaSlicer",
+        "source": "https://flathub.org/api/v2/appstream/com.prusa3d.PrusaSlicer",
+        "name": "PrusaSlicer",
+        "developer": "Prusa Research a.s",
+        "eol": false
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "orcaslicer",
+    "name": "OrcaSlicer",
+    "verifiedAt": "2026-11-16",
+    "platforms": {
+      "windows": {
+        "id": "SoftFever.OrcaSlicer",
+        "source": "https://cdn.winget.microsoft.com/cache/source.msix",
+        "manifest": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/s/SoftFever/OrcaSlicer/2.5.0",
+        "validation": "Present in current official Microsoft WinGet source index."
+      },
+      "macos": {
+        "id": "orcaslicer",
+        "kind": "cask",
+        "source": "https://formulae.brew.sh/api/cask/orcaslicer.json",
+        "disabled": false,
+        "homepage": "https://github.com/OrcaSlicer/OrcaSlicer",
+        "version": "2.5.1"
+      }
+    },
+    "excluded": {
+      "linux": {
+        "id": "io.github.softfever.OrcaSlicer",
+        "reason": "HTTP Error 404: Not Found"
+      }
+    }
+  },
+  {
+    "id": "cura",
+    "name": "UltiMaker Cura",
+    "verifiedAt": "2026-11-16",
+    "platforms": {
+      "windows": {
+        "id": "Ultimaker.Cura",
+        "source": "https://cdn.winget.microsoft.com/cache/source.msix",
+        "manifest": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/u/Ultimaker/Cura/5.14.0",
+        "validation": "Present in current official Microsoft WinGet source index."
+      },
+      "macos": {
+        "id": "ultimaker-cura",
+        "kind": "cask",
+        "source": "https://formulae.brew.sh/api/cask/ultimaker-cura.json",
+        "disabled": false,
+        "homepage": "https://ultimaker.com/software/ultimaker-cura",
+        "version": "5.14.0"
+      },
+      "linux": {
+        "id": "com.ultimaker.cura",
+        "source": "https://flathub.org/api/v2/appstream/com.ultimaker.cura",
+        "name": "UltiMaker Cura",
+        "developer": "UltiMaker",
+        "eol": false
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "darktable",
+    "name": "darktable",
+    "verifiedAt": "2026-11-16",
+    "platforms": {
+      "windows": {
+        "id": "darktable.darktable",
+        "source": "https://cdn.winget.microsoft.com/cache/source.msix",
+        "manifest": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/d/darktable/darktable/5.6.2",
+        "validation": "Present in current official Microsoft WinGet source index."
+      },
+      "linux": {
+        "id": "org.darktable.Darktable",
+        "source": "https://flathub.org/api/v2/appstream/org.darktable.Darktable",
+        "name": "darktable",
+        "developer": "darktable developers",
+        "eol": false
+      }
+    },
+    "excluded": {
+      "macos": {
+        "id": "darktable",
+        "reason": "fails_gatekeeper_check"
+      }
+    }
+  },
+  {
+    "id": "rawtherapee",
+    "name": "RawTherapee",
+    "verifiedAt": "2026-11-16",
+    "platforms": {
+      "windows": {
+        "id": "RawTherapee.RawTherapee",
+        "source": "https://cdn.winget.microsoft.com/cache/source.msix",
+        "manifest": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/r/RawTherapee/RawTherapee/5.13",
+        "validation": "Present in current official Microsoft WinGet source index."
+      },
+      "macos": {
+        "id": "rawtherapee",
+        "kind": "cask",
+        "source": "https://formulae.brew.sh/api/cask/rawtherapee.json",
+        "disabled": false,
+        "homepage": "https://rawtherapee.com/",
+        "version": "5.13"
+      },
+      "linux": {
+        "id": "com.rawtherapee.RawTherapee",
+        "source": "https://flathub.org/api/v2/appstream/com.rawtherapee.RawTherapee",
+        "name": "RawTherapee",
+        "developer": "The RawTherapee Team",
+        "eol": false
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "obs-studio",
+    "name": "OBS Studio",
+    "verifiedAt": "2026-11-16",
+    "platforms": {
+      "windows": {
+        "id": "OBSProject.OBSStudio",
+        "source": "https://cdn.winget.microsoft.com/cache/source.msix",
+        "manifest": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/o/OBSProject/OBSStudio/33.0.0",
+        "validation": "Present in current official Microsoft WinGet source index."
+      },
+      "macos": {
+        "id": "obs",
+        "kind": "cask",
+        "source": "https://formulae.brew.sh/api/cask/obs.json",
+        "disabled": false,
+        "homepage": "https://obsproject.com/",
+        "version": "33.0.1"
+      },
+      "linux": {
+        "id": "com.obsproject.Studio",
+        "source": "https://flathub.org/api/v2/appstream/com.obsproject.Studio",
+        "name": "OBS Studio",
+        "developer": "OBS Project",
+        "eol": false
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "audacity",
+    "name": "Audacity",
+    "verifiedAt": "2026-11-16",
+    "platforms": {
+      "windows": {
+        "id": "Audacity.Audacity",
+        "source": "https://cdn.winget.microsoft.com/cache/source.msix",
+        "manifest": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/a/Audacity/Audacity/4.0.2",
+        "validation": "Present in current official Microsoft WinGet source index."
+      },
+      "macos": {
+        "id": "audacity",
+        "kind": "cask",
+        "source": "https://formulae.brew.sh/api/cask/audacity.json",
+        "disabled": false,
+        "homepage": "https://www.audacityteam.org/",
+        "version": "4.0.2"
+      },
+      "linux": {
+        "id": "org.audacityteam.Audacity",
+        "source": "https://flathub.org/api/v2/appstream/org.audacityteam.Audacity",
+        "name": "Audacity",
+        "developer": "Muse Group",
+        "eol": false
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "handbrake",
+    "name": "HandBrake",
+    "verifiedAt": "2026-11-16",
+    "platforms": {
+      "windows": {
+        "id": "HandBrake.HandBrake",
+        "source": "https://cdn.winget.microsoft.com/cache/source.msix",
+        "manifest": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/h/HandBrake/HandBrake/1.11.0",
+        "validation": "Present in current official Microsoft WinGet source index."
+      },
+      "macos": {
+        "id": "handbrake-app",
+        "kind": "cask",
+        "source": "https://formulae.brew.sh/api/cask/handbrake-app.json",
+        "disabled": false,
+        "homepage": "https://handbrake.fr/",
+        "version": "1.11.2"
+      },
+      "linux": {
+        "id": "fr.handbrake.ghb",
+        "source": "https://flathub.org/api/v2/appstream/fr.handbrake.ghb",
+        "name": "HandBrake",
+        "developer": "HandBrake Team",
+        "eol": false
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "kdenlive",
+    "name": "Kdenlive",
+    "verifiedAt": "2026-11-16",
+    "platforms": {
+      "windows": {
+        "id": "KDE.Kdenlive",
+        "source": "https://cdn.winget.microsoft.com/cache/source.msix",
+        "manifest": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/k/KDE/Kdenlive/26.08.3",
+        "validation": "Present in current official Microsoft WinGet source index."
+      },
+      "macos": {
+        "id": "kdenlive",
+        "kind": "cask",
+        "source": "https://formulae.brew.sh/api/cask/kdenlive.json",
+        "disabled": false,
+        "homepage": "https://kdenlive.org/",
+        "version": "26.08.3"
+      },
+      "linux": {
+        "id": "org.kde.kdenlive",
+        "source": "https://flathub.org/api/v2/appstream/org.kde.kdenlive",
+        "name": "Kdenlive",
+        "developer": "KDE",
+        "eol": false
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "shotcut",
+    "name": "Shotcut",
+    "verifiedAt": "2026-11-16",
+    "platforms": {
+      "windows": {
+        "id": "Meltytech.Shotcut",
+        "source": "https://cdn.winget.microsoft.com/cache/source.msix",
+        "manifest": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/m/Meltytech/Shotcut/26.9.27",
+        "validation": "Present in current official Microsoft WinGet source index."
+      },
+      "macos": {
+        "id": "shotcut",
+        "kind": "cask",
+        "source": "https://formulae.brew.sh/api/cask/shotcut.json",
+        "disabled": false,
+        "homepage": "https://www.shotcut.org/",
+        "version": "26.9.28,26.9.27"
+      },
+      "linux": {
+        "id": "org.shotcut.Shotcut",
+        "source": "https://flathub.org/api/v2/appstream/org.shotcut.Shotcut",
+        "name": "Shotcut",
+        "developer": "Meltytech, LLC",
+        "eol": false
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "openshot",
+    "name": "OpenShot",
+    "verifiedAt": "2026-11-16",
+    "platforms": {
+      "windows": {
+        "id": "OpenShot.OpenShot",
+        "source": "https://cdn.winget.microsoft.com/cache/source.msix",
+        "manifest": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/o/OpenShot/OpenShot/4.1.1",
+        "validation": "Present in current official Microsoft WinGet source index."
+      },
+      "macos": {
+        "id": "openshot-video-editor",
+        "kind": "cask",
+        "source": "https://formulae.brew.sh/api/cask/openshot-video-editor.json",
+        "disabled": false,
+        "homepage": "https://openshot.org/",
+        "version": "4.1.1"
+      },
+      "linux": {
+        "id": "org.openshot.OpenShot",
+        "source": "https://flathub.org/api/v2/appstream/org.openshot.OpenShot",
+        "name": "OpenShot Video Editor",
+        "developer": "OpenShot Studios, LLC",
+        "eol": false
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "aimp",
+    "name": "AIMP",
+    "verifiedAt": "2026-11-16",
+    "platforms": {
+      "windows": {
+        "id": "AIMP.AIMP",
+        "source": "https://cdn.winget.microsoft.com/cache/source.msix",
+        "manifest": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/a/AIMP/AIMP/5.10.2418",
+        "validation": "Present in current official Microsoft WinGet source index."
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "foobar2000",
+    "name": "foobar2000",
+    "verifiedAt": "2026-11-16",
+    "platforms": {
+      "windows": {
+        "id": "PeterPawlowski.foobar2000",
+        "source": "https://cdn.winget.microsoft.com/cache/source.msix",
+        "manifest": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/p/PeterPawlowski/foobar2000/2.26.2",
+        "validation": "Present in current official Microsoft WinGet source index."
+      },
+      "macos": {
+        "id": "foobar2000",
+        "kind": "cask",
+        "source": "https://formulae.brew.sh/api/cask/foobar2000.json",
+        "disabled": false,
+        "homepage": "https://www.foobar2000.org/mac",
+        "version": "2.26.2"
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "jellyfin",
+    "name": "Jellyfin Media Player",
+    "verifiedAt": "2026-11-16",
+    "platforms": {
+      "windows": {
+        "id": "Jellyfin.JellyfinMediaPlayer",
+        "source": "https://cdn.winget.microsoft.com/cache/source.msix",
+        "manifest": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/j/Jellyfin/JellyfinMediaPlayer/1.9.1",
+        "validation": "Present in current official Microsoft WinGet source index."
+      },
+      "macos": {
+        "id": "jellyfin-media-player",
+        "kind": "cask",
+        "source": "https://formulae.brew.sh/api/cask/jellyfin-media-player.json",
+        "disabled": false,
+        "homepage": "https://jellyfin.org/",
+        "version": "1.12.0"
+      }
+    },
+    "excluded": {
+      "linux": {
+        "id": "com.github.iwalton3.jellyfin-media-player",
+        "reason": "End of life: True"
+      }
+    }
+  },
+  {
+    "id": "stremio",
+    "name": "Stremio",
+    "verifiedAt": "2026-11-16",
+    "platforms": {
+      "windows": {
+        "id": "Stremio.Stremio",
+        "source": "https://cdn.winget.microsoft.com/cache/source.msix",
+        "manifest": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/s/Stremio/Stremio/4.4.181",
+        "validation": "Present in current official Microsoft WinGet source index."
+      },
+      "macos": {
+        "id": "stremio",
+        "kind": "cask",
+        "source": "https://formulae.brew.sh/api/cask/stremio.json",
+        "disabled": false,
+        "homepage": "https://www.strem.io/",
+        "version": "5.1.26"
+      },
+      "linux": {
+        "id": "com.stremio.Stremio",
+        "source": "https://flathub.org/api/v2/appstream/com.stremio.Stremio",
+        "name": "Stremio",
+        "developer": "Stremio",
+        "eol": false
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "sublime-text",
+    "name": "Sublime Text",
+    "verifiedAt": "2026-11-16",
+    "platforms": {
+      "windows": {
+        "id": "SublimeHQ.SublimeText.4",
+        "source": "https://cdn.winget.microsoft.com/cache/source.msix",
+        "manifest": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/s/SublimeHQ/SublimeText/4/4.0.0.421500",
+        "validation": "Present in current official Microsoft WinGet source index."
+      },
+      "macos": {
+        "id": "sublime-text",
+        "kind": "cask",
+        "source": "https://formulae.brew.sh/api/cask/sublime-text.json",
+        "disabled": false,
+        "homepage": "https://www.sublimetext.com/",
+        "version": "4215"
+      }
+    },
+    "excluded": {
+      "linux": {
+        "id": "com.sublimetext.three",
+        "reason": "End of life: True"
+      }
+    }
+  },
+  {
+    "id": "zed",
+    "name": "Zed",
+    "verifiedAt": "2026-11-16",
+    "platforms": {
+      "windows": {
+        "id": "ZedIndustries.Zed",
+        "source": "https://cdn.winget.microsoft.com/cache/source.msix",
+        "manifest": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/z/ZedIndustries/Zed/1.28.1",
+        "validation": "Present in current official Microsoft WinGet source index."
+      },
+      "macos": {
+        "id": "zed",
+        "kind": "cask",
+        "source": "https://formulae.brew.sh/api/cask/zed.json",
+        "disabled": false,
+        "homepage": "https://zed.dev/",
+        "version": "1.28.1"
+      },
+      "linux": {
+        "id": "dev.zed.Zed",
+        "source": "https://flathub.org/api/v2/appstream/dev.zed.Zed",
+        "name": "Zed",
+        "developer": "Zed Industries, Inc.",
+        "eol": false
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "cursor",
+    "name": "Cursor",
+    "verifiedAt": "2026-11-16",
+    "platforms": {
+      "windows": {
+        "id": "Anysphere.Cursor",
+        "source": "https://cdn.winget.microsoft.com/cache/source.msix",
+        "manifest": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/a/Anysphere/Cursor/3.27.22",
+        "validation": "Present in current official Microsoft WinGet source index."
+      },
+      "macos": {
+        "id": "cursor",
+        "kind": "cask",
+        "source": "https://formulae.brew.sh/api/cask/cursor.json",
+        "disabled": false,
+        "homepage": "https://www.cursor.com/",
+        "version": "3.30.14,5f54c8173e5552412beb40702adac16275677fa0"
+      }
+    },
+    "excluded": {
+      "linux": {
+        "id": "com.cursor.Cursor",
+        "reason": "HTTP Error 404: Not Found"
+      }
+    }
+  },
+  {
+    "id": "vscodium",
+    "name": "VSCodium",
+    "verifiedAt": "2026-11-16",
+    "platforms": {
+      "windows": {
+        "id": "VSCodium.VSCodium",
+        "source": "https://cdn.winget.microsoft.com/cache/source.msix",
+        "manifest": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/v/VSCodium/VSCodium/1.99.32846",
+        "validation": "Present in current official Microsoft WinGet source index."
+      },
+      "macos": {
+        "id": "vscodium",
+        "kind": "cask",
+        "source": "https://formulae.brew.sh/api/cask/vscodium.json",
+        "disabled": false,
+        "homepage": "https://github.com/VSCodium/vscodium",
+        "version": "1.143.17232"
+      },
+      "linux": {
+        "id": "com.vscodium.codium",
+        "source": "https://flathub.org/api/v2/appstream/com.vscodium.codium",
+        "name": "VSCodium",
+        "developer": "The VSCodium team",
+        "eol": false
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "android-studio",
+    "name": "Android Studio",
+    "verifiedAt": "2026-11-16",
+    "platforms": {
+      "windows": {
+        "id": "Google.AndroidStudio",
+        "source": "https://cdn.winget.microsoft.com/cache/source.msix",
+        "manifest": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/g/Google/AndroidStudio/2026.2.2.8",
+        "validation": "Present in current official Microsoft WinGet source index."
+      },
+      "macos": {
+        "id": "android-studio",
+        "kind": "cask",
+        "source": "https://formulae.brew.sh/api/cask/android-studio.json",
+        "disabled": false,
+        "homepage": "https://developer.android.com/studio/",
+        "version": "2026.2.2.9,rabbit2-patch1"
+      },
+      "linux": {
+        "id": "com.google.AndroidStudio",
+        "source": "https://flathub.org/api/v2/appstream/com.google.AndroidStudio",
+        "name": "Android Studio",
+        "developer": "Android Open Source Project",
+        "eol": false
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "intellij-idea",
+    "name": "IntelliJ IDEA",
+    "verifiedAt": "2026-11-16",
+    "platforms": {
+      "windows": {
+        "id": "JetBrains.IntelliJIDEA.Community",
+        "source": "https://cdn.winget.microsoft.com/cache/source.msix",
+        "manifest": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/j/JetBrains/IntelliJIDEA/Community/2025.3",
+        "validation": "Present in current official Microsoft WinGet source index."
+      },
+      "macos": {
+        "id": "intellij-idea-ce",
+        "kind": "cask",
+        "source": "https://formulae.brew.sh/api/cask/intellij-idea-ce.json",
+        "disabled": false,
+        "homepage": "https://www.jetbrains.com/idea/",
+        "version": "2025.2.5,252.28238.7"
+      },
+      "linux": {
+        "id": "com.jetbrains.IntelliJ-IDEA-Community",
+        "source": "https://flathub.org/api/v2/appstream/com.jetbrains.IntelliJ-IDEA-Community",
+        "name": "IntelliJ IDEA OSS",
+        "developer": "JetBrains s.r.o.",
+        "eol": false
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "pycharm",
+    "name": "PyCharm",
+    "verifiedAt": "2026-11-16",
+    "platforms": {
+      "windows": {
+        "id": "JetBrains.PyCharm.Community",
+        "source": "https://cdn.winget.microsoft.com/cache/source.msix",
+        "manifest": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/j/JetBrains/PyCharm/Community/2025.2.6.1",
+        "validation": "Present in current official Microsoft WinGet source index."
+      },
+      "macos": {
+        "id": "pycharm-ce",
+        "kind": "cask",
+        "source": "https://formulae.brew.sh/api/cask/pycharm-ce.json",
+        "disabled": false,
+        "homepage": "https://www.jetbrains.com/pycharm/",
+        "version": "2025.2.5,252.28238.29"
+      },
+      "linux": {
+        "id": "com.jetbrains.PyCharm-Community",
+        "source": "https://flathub.org/api/v2/appstream/com.jetbrains.PyCharm-Community",
+        "name": "PyCharm OSS",
+        "developer": "JetBrains s.r.o.",
+        "eol": false
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "postman",
+    "name": "Postman",
+    "verifiedAt": "2026-11-16",
+    "platforms": {
+      "windows": {
+        "id": "Postman.Postman",
+        "source": "https://cdn.winget.microsoft.com/cache/source.msix",
+        "manifest": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/p/Postman/Postman/12.36.4",
+        "validation": "Present in current official Microsoft WinGet source index."
+      },
+      "macos": {
+        "id": "postman",
+        "kind": "cask",
+        "source": "https://formulae.brew.sh/api/cask/postman.json",
+        "disabled": false,
+        "homepage": "https://www.postman.com/",
+        "version": "12.36.4"
+      },
+      "linux": {
+        "id": "com.getpostman.Postman",
+        "source": "https://flathub.org/api/v2/appstream/com.getpostman.Postman",
+        "name": "Postman",
+        "developer": "Postman Inc.",
+        "eol": false
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "insomnia",
+    "name": "Insomnia",
+    "verifiedAt": "2026-11-16",
+    "platforms": {
+      "windows": {
+        "id": "Insomnia.Insomnia",
+        "source": "https://cdn.winget.microsoft.com/cache/source.msix",
+        "manifest": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/i/Insomnia/Insomnia/9.3.3",
+        "validation": "Present in current official Microsoft WinGet source index."
+      },
+      "macos": {
+        "id": "insomnia",
+        "kind": "cask",
+        "source": "https://formulae.brew.sh/api/cask/insomnia.json",
+        "disabled": false,
+        "homepage": "https://insomnia.rest/",
+        "version": "13.4.0"
+      },
+      "linux": {
+        "id": "rest.insomnia.Insomnia",
+        "source": "https://flathub.org/api/v2/appstream/rest.insomnia.Insomnia",
+        "name": "Insomnia",
+        "developer": "Kong",
+        "eol": false
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "dbeaver",
+    "name": "DBeaver Community",
+    "verifiedAt": "2026-11-16",
+    "platforms": {
+      "windows": {
+        "id": "DBeaver.DBeaver.Community",
+        "source": "https://cdn.winget.microsoft.com/cache/source.msix",
+        "manifest": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/d/DBeaver/DBeaver/Community/26.2.3",
+        "validation": "Present in current official Microsoft WinGet source index."
+      },
+      "macos": {
+        "id": "dbeaver-community",
+        "kind": "cask",
+        "source": "https://formulae.brew.sh/api/cask/dbeaver-community.json",
+        "disabled": false,
+        "homepage": "https://dbeaver.io/",
+        "version": "26.2.5"
+      },
+      "linux": {
+        "id": "io.dbeaver.DBeaverCommunity",
+        "source": "https://flathub.org/api/v2/appstream/io.dbeaver.DBeaverCommunity",
+        "name": "DBeaver Community",
+        "developer": "DBeaver Corporation",
+        "eol": false
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "sqlite-browser",
+    "name": "DB Browser for SQLite",
+    "verifiedAt": "2026-11-16",
+    "platforms": {
+      "windows": {
+        "id": "DBBrowserForSQLite.DBBrowserForSQLite",
+        "source": "https://cdn.winget.microsoft.com/cache/source.msix",
+        "manifest": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/d/DBBrowserForSQLite/DBBrowserForSQLite/3.13.1",
+        "validation": "Present in current official Microsoft WinGet source index."
+      },
+      "macos": {
+        "id": "db-browser-for-sqlite",
+        "kind": "cask",
+        "source": "https://formulae.brew.sh/api/cask/db-browser-for-sqlite.json",
+        "disabled": false,
+        "homepage": "https://sqlitebrowser.org/",
+        "version": "3.13.1"
+      },
+      "linux": {
+        "id": "org.sqlitebrowser.sqlitebrowser",
+        "source": "https://flathub.org/api/v2/appstream/org.sqlitebrowser.sqlitebrowser",
+        "name": "DB Browser for SQLite",
+        "developer": "DB Browser for SQLite developers",
+        "eol": false
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "putty",
+    "name": "PuTTY",
+    "verifiedAt": "2026-11-16",
+    "platforms": {
+      "windows": {
+        "id": "PuTTY.PuTTY",
+        "source": "https://cdn.winget.microsoft.com/cache/source.msix",
+        "manifest": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/p/PuTTY/PuTTY/0.85.0.0",
+        "validation": "Present in current official Microsoft WinGet source index."
+      },
+      "linux": {
+        "id": "uk.org.greenend.chiark.sgtatham.putty",
+        "source": "https://flathub.org/api/v2/appstream/uk.org.greenend.chiark.sgtatham.putty",
+        "name": "PuTTY",
+        "developer": "Simon Tatham",
+        "eol": false
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "winscp",
+    "name": "WinSCP",
+    "verifiedAt": "2026-11-16",
+    "platforms": {
+      "windows": {
+        "id": "WinSCP.WinSCP",
+        "source": "https://cdn.winget.microsoft.com/cache/source.msix",
+        "manifest": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/w/WinSCP/WinSCP/6.7.1",
+        "validation": "Present in current official Microsoft WinGet source index."
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "filezilla",
+    "name": "FileZilla",
+    "verifiedAt": "2026-11-16",
+    "platforms": {
+      "linux": {
+        "id": "org.filezillaproject.Filezilla",
+        "source": "https://flathub.org/api/v2/appstream/org.filezillaproject.Filezilla",
+        "name": "FileZilla",
+        "developer": "Tim Kosse",
+        "eol": false
+      }
+    },
+    "excluded": {
+      "windows": {
+        "id": "TimKosse.FileZilla.Client",
+        "reason": "Not in current official WinGet index."
+      },
+      "macos": {
+        "id": "filezilla",
+        "reason": "No current Homebrew cask."
+      }
+    }
+  },
+  {
+    "id": "windows-terminal",
+    "name": "Windows Terminal",
+    "verifiedAt": "2026-11-16",
+    "platforms": {
+      "windows": {
+        "id": "Microsoft.WindowsTerminal",
+        "source": "https://cdn.winget.microsoft.com/cache/source.msix",
+        "manifest": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/m/Microsoft/WindowsTerminal/1.25.3131.0",
+        "validation": "Present in current official Microsoft WinGet source index."
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "rufus",
+    "name": "Rufus",
+    "verifiedAt": "2026-11-16",
+    "platforms": {
+      "windows": {
+        "id": "Rufus.Rufus",
+        "source": "https://cdn.winget.microsoft.com/cache/source.msix",
+        "manifest": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/r/Rufus/Rufus/4.9",
+        "validation": "Present in current official Microsoft WinGet source index."
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "balena-etcher",
+    "name": "balenaEtcher",
+    "verifiedAt": "2026-11-16",
+    "platforms": {
+      "windows": {
+        "id": "Balena.Etcher",
+        "source": "https://cdn.winget.microsoft.com/cache/source.msix",
+        "manifest": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/b/Balena/Etcher/2.1.9",
+        "validation": "Present in current official Microsoft WinGet source index."
+      },
+      "macos": {
+        "id": "balenaetcher",
+        "kind": "cask",
+        "source": "https://formulae.brew.sh/api/cask/balenaetcher.json",
+        "disabled": false,
+        "homepage": "https://balena.io/etcher",
+        "version": "2.1.9"
+      }
+    },
+    "excluded": {
+      "linux": {
+        "id": "io.balena.etcher",
+        "reason": "HTTP Error 404: Not Found"
+      }
+    }
+  },
+  {
+    "id": "ventoy",
+    "name": "Ventoy",
+    "verifiedAt": "2026-11-16",
+    "platforms": {
+      "windows": {
+        "id": "Ventoy.Ventoy",
+        "source": "https://cdn.winget.microsoft.com/cache/source.msix",
+        "manifest": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/v/Ventoy/Ventoy/1.1.18",
+        "validation": "Present in current official Microsoft WinGet source index."
+      }
+    },
+    "excluded": {
+      "linux": {
+        "id": "com.ventoy.Ventoy",
+        "reason": "HTTP Error 404: Not Found"
+      }
+    }
+  },
+  {
+    "id": "peazip",
+    "name": "PeaZip",
+    "verifiedAt": "2026-11-16",
+    "platforms": {
+      "windows": {
+        "id": "Giorgiotani.Peazip",
+        "source": "https://cdn.winget.microsoft.com/cache/source.msix",
+        "manifest": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/g/Giorgiotani/Peazip/9.9.1",
+        "validation": "Present in current official Microsoft WinGet source index."
+      },
+      "linux": {
+        "id": "io.github.peazip.PeaZip",
+        "source": "https://flathub.org/api/v2/appstream/io.github.peazip.PeaZip",
+        "name": "PeaZip",
+        "developer": "Giorgio Tani",
+        "eol": false
+      }
+    },
+    "excluded": {
+      "macos": {
+        "id": "peazip",
+        "reason": "No current Homebrew cask."
+      }
+    }
+  },
+  {
+    "id": "nanazip",
+    "name": "NanaZip",
+    "verifiedAt": "2026-11-16",
+    "platforms": {
+      "windows": {
+        "id": "M2Team.NanaZip",
+        "source": "https://cdn.winget.microsoft.com/cache/source.msix",
+        "manifest": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/m/M2Team/NanaZip/7.0.1882.0",
+        "validation": "Present in current official Microsoft WinGet source index."
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "bulk-crap-uninstaller",
+    "name": "Bulk Crap Uninstaller",
+    "verifiedAt": "2026-11-16",
+    "platforms": {
+      "windows": {
+        "id": "Klocman.BulkCrapUninstaller",
+        "source": "https://cdn.winget.microsoft.com/cache/source.msix",
+        "manifest": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/k/Klocman/BulkCrapUninstaller/6.3.0.0",
+        "validation": "Present in current official Microsoft WinGet source index."
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "unigetui",
+    "name": "UniGetUI",
+    "verifiedAt": "2026-11-16",
+    "platforms": {
+      "windows": {
+        "id": "Devolutions.UniGetUI",
+        "source": "https://cdn.winget.microsoft.com/cache/source.msix",
+        "manifest": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/d/Devolutions/UniGetUI/2026.3.4",
+        "validation": "Present in current official Microsoft WinGet source index."
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "hwinfo",
+    "name": "HWiNFO",
+    "verifiedAt": "2026-11-16",
+    "platforms": {
+      "windows": {
+        "id": "REALiX.HWiNFO",
+        "source": "https://cdn.winget.microsoft.com/cache/source.msix",
+        "manifest": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/r/REALiX/HWiNFO/8.54",
+        "validation": "Present in current official Microsoft WinGet source index."
+      }
+    },
+    "excluded": {
+      "macos": {
+        "id": "hwinfo",
+        "reason": "No current Homebrew cask."
+      }
+    }
+  },
+  {
+    "id": "wiztree",
+    "name": "WizTree",
+    "verifiedAt": "2026-11-16",
+    "platforms": {
+      "windows": {
+        "id": "AntibodySoftware.WizTree",
+        "source": "https://cdn.winget.microsoft.com/cache/source.msix",
+        "manifest": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/a/AntibodySoftware/WizTree/4.33",
+        "validation": "Present in current official Microsoft WinGet source index."
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "freefilesync",
+    "name": "FreeFileSync",
+    "verifiedAt": "2026-11-16",
+    "platforms": {
+      "macos": {
+        "id": "freefilesync",
+        "kind": "cask",
+        "source": "https://formulae.brew.sh/api/cask/freefilesync.json",
+        "disabled": false,
+        "homepage": "https://freefilesync.org/",
+        "version": "14.13"
+      },
+      "linux": {
+        "id": "org.freefilesync.FreeFileSync",
+        "source": "https://flathub.org/api/v2/appstream/org.freefilesync.FreeFileSync",
+        "name": "FreeFileSync",
+        "developer": "Zenju",
+        "eol": false
+      }
+    },
+    "excluded": {
+      "windows": {
+        "id": "FreeFileSync.FreeFileSync",
+        "reason": "Not in current official WinGet index."
+      }
+    }
+  },
+  {
+    "id": "localsend",
+    "name": "LocalSend",
+    "verifiedAt": "2026-11-16",
+    "platforms": {
+      "windows": {
+        "id": "LocalSend.LocalSend",
+        "source": "https://cdn.winget.microsoft.com/cache/source.msix",
+        "manifest": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/l/LocalSend/LocalSend/1.9.1",
+        "validation": "Present in current official Microsoft WinGet source index."
+      },
+      "macos": {
+        "id": "localsend",
+        "kind": "cask",
+        "source": "https://formulae.brew.sh/api/cask/localsend.json",
+        "disabled": false,
+        "homepage": "https://localsend.org/",
+        "version": "1.18.2"
+      },
+      "linux": {
+        "id": "org.localsend.localsend_app",
+        "source": "https://flathub.org/api/v2/appstream/org.localsend.localsend_app",
+        "name": "LocalSend",
+        "developer": "Tien Do Nam",
+        "eol": false
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "kde-connect",
+    "name": "KDE Connect",
+    "verifiedAt": "2026-11-16",
+    "platforms": {
+      "windows": {
+        "id": "KDE.KDEConnect",
+        "source": "https://cdn.winget.microsoft.com/cache/source.msix",
+        "manifest": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/k/KDE/KDEConnect/26.08.1",
+        "validation": "Present in current official Microsoft WinGet source index."
+      }
+    },
+    "excluded": {
+      "macos": {
+        "id": "kdeconnect",
+        "reason": "No current Homebrew cask."
+      },
+      "linux": {
+        "id": "org.kde.kdeconnect",
+        "reason": "HTTP Error 404: Not Found"
+      }
+    }
+  },
+  {
+    "id": "rustdesk",
+    "name": "RustDesk",
+    "verifiedAt": "2026-11-16",
+    "platforms": {
+      "macos": {
+        "id": "rustdesk",
+        "kind": "cask",
+        "source": "https://formulae.brew.sh/api/cask/rustdesk.json",
+        "disabled": false,
+        "homepage": "https://rustdesk.com/",
+        "version": "1.5.3"
+      },
+      "linux": {
+        "id": "com.rustdesk.RustDesk",
+        "source": "https://flathub.org/api/v2/appstream/com.rustdesk.RustDesk",
+        "name": "RustDesk",
+        "developer": "RustDesk",
+        "eol": false
+      }
+    },
+    "excluded": {
+      "windows": {
+        "id": "RustDesk.RustDesk",
+        "reason": "Not in current official WinGet index."
+      }
+    }
+  },
+  {
+    "id": "espanso",
+    "name": "Espanso",
+    "verifiedAt": "2026-11-16",
+    "platforms": {
+      "windows": {
+        "id": "Espanso.Espanso",
+        "source": "https://cdn.winget.microsoft.com/cache/source.msix",
+        "manifest": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/e/Espanso/Espanso/2.4.1",
+        "validation": "Present in current official Microsoft WinGet source index."
+      },
+      "macos": {
+        "id": "espanso",
+        "kind": "cask",
+        "source": "https://formulae.brew.sh/api/cask/espanso.json",
+        "disabled": false,
+        "homepage": "https://espanso.org/",
+        "version": "2.4.1"
+      }
+    },
+    "excluded": {
+      "linux": {
+        "id": "org.espanso.Espanso",
+        "reason": "HTTP Error 404: Not Found"
+      }
+    }
+  },
+  {
+    "id": "keepassxc",
+    "name": "KeePassXC",
+    "verifiedAt": "2026-11-16",
+    "platforms": {
+      "windows": {
+        "id": "KeePassXCTeam.KeePassXC",
+        "source": "https://cdn.winget.microsoft.com/cache/source.msix",
+        "manifest": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/k/KeePassXCTeam/KeePassXC/2.8.0",
+        "validation": "Present in current official Microsoft WinGet source index."
+      },
+      "macos": {
+        "id": "keepassxc",
+        "kind": "cask",
+        "source": "https://formulae.brew.sh/api/cask/keepassxc.json",
+        "disabled": false,
+        "homepage": "https://keepassxc.org/",
+        "version": "2.8.0,2.8.0-1"
+      },
+      "linux": {
+        "id": "org.keepassxc.KeePassXC",
+        "source": "https://flathub.org/api/v2/appstream/org.keepassxc.KeePassXC",
+        "name": "KeePassXC",
+        "developer": "KeePassXC Team",
+        "eol": false
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "veracrypt",
+    "name": "VeraCrypt",
+    "verifiedAt": "2026-11-16",
+    "platforms": {
+      "windows": {
+        "id": "IDRIX.VeraCrypt",
+        "source": "https://cdn.winget.microsoft.com/cache/source.msix",
+        "manifest": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/i/IDRIX/VeraCrypt/1.26.31",
+        "validation": "Present in current official Microsoft WinGet source index."
+      },
+      "macos": {
+        "id": "veracrypt",
+        "kind": "cask",
+        "source": "https://formulae.brew.sh/api/cask/veracrypt.json",
+        "disabled": false,
+        "homepage": "https://veracrypt.io/",
+        "version": "1.26.31"
+      }
+    },
+    "excluded": {
+      "linux": {
+        "id": "org.veracrypt.VeraCrypt",
+        "reason": "HTTP Error 404: Not Found"
+      }
+    }
+  },
+  {
+    "id": "cryptomator",
+    "name": "Cryptomator",
+    "verifiedAt": "2026-11-16",
+    "platforms": {
+      "windows": {
+        "id": "Cryptomator.Cryptomator",
+        "source": "https://cdn.winget.microsoft.com/cache/source.msix",
+        "manifest": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/c/Cryptomator/Cryptomator/1.9.3.4516",
+        "validation": "Present in current official Microsoft WinGet source index."
+      },
+      "macos": {
+        "id": "cryptomator",
+        "kind": "cask",
+        "source": "https://formulae.brew.sh/api/cask/cryptomator.json",
+        "disabled": false,
+        "homepage": "https://cryptomator.org/",
+        "version": "1.19.6"
+      },
+      "linux": {
+        "id": "org.cryptomator.Cryptomator",
+        "source": "https://flathub.org/api/v2/appstream/org.cryptomator.Cryptomator",
+        "name": "Cryptomator",
+        "developer": "Skymatic GmbH",
+        "eol": false
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "heroic",
+    "name": "Heroic Games Launcher",
+    "verifiedAt": "2026-11-16",
+    "platforms": {
+      "windows": {
+        "id": "HeroicGamesLauncher.HeroicGamesLauncher",
+        "source": "https://cdn.winget.microsoft.com/cache/source.msix",
+        "manifest": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/h/HeroicGamesLauncher/HeroicGamesLauncher/2.9.2",
+        "validation": "Present in current official Microsoft WinGet source index."
+      },
+      "macos": {
+        "id": "heroic",
+        "kind": "cask",
+        "source": "https://formulae.brew.sh/api/cask/heroic.json",
+        "disabled": false,
+        "homepage": "https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/",
+        "version": "2.22.4"
+      },
+      "linux": {
+        "id": "com.heroicgameslauncher.hgl",
+        "source": "https://flathub.org/api/v2/appstream/com.heroicgameslauncher.hgl",
+        "name": "Heroic",
+        "developer": "Heroic Games Launcher",
+        "eol": false
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "lutris",
+    "name": "Lutris",
+    "verifiedAt": "2026-11-16",
+    "platforms": {
+      "linux": {
+        "id": "net.lutris.Lutris",
+        "source": "https://flathub.org/api/v2/appstream/net.lutris.Lutris",
+        "name": "Lutris",
+        "developer": "Lutris Team",
+        "eol": false
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "playnite",
+    "name": "Playnite",
+    "verifiedAt": "2026-11-16",
+    "platforms": {
+      "windows": {
+        "id": "Playnite.Playnite",
+        "source": "https://cdn.winget.microsoft.com/cache/source.msix",
+        "manifest": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/p/Playnite/Playnite/10.63",
+        "validation": "Present in current official Microsoft WinGet source index."
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "prism-launcher",
+    "name": "Prism Launcher",
+    "verifiedAt": "2026-11-16",
+    "platforms": {
+      "windows": {
+        "id": "PrismLauncher.PrismLauncher",
+        "source": "https://cdn.winget.microsoft.com/cache/source.msix",
+        "manifest": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/p/PrismLauncher/PrismLauncher/7.2",
+        "validation": "Present in current official Microsoft WinGet source index."
+      },
+      "macos": {
+        "id": "prismlauncher",
+        "kind": "cask",
+        "source": "https://formulae.brew.sh/api/cask/prismlauncher.json",
+        "disabled": false,
+        "homepage": "https://prismlauncher.org/",
+        "version": "11.1.1"
+      },
+      "linux": {
+        "id": "org.prismlauncher.PrismLauncher",
+        "source": "https://flathub.org/api/v2/appstream/org.prismlauncher.PrismLauncher",
+        "name": "Prism Launcher",
+        "developer": "Prism Launcher Contributors",
+        "eol": false
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "itch",
+    "name": "itch",
+    "verifiedAt": "2026-11-16",
+    "platforms": {
+      "windows": {
+        "id": "ItchIo.Itch",
+        "source": "https://cdn.winget.microsoft.com/cache/source.msix",
+        "manifest": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/i/ItchIo/Itch/26.22.0",
+        "validation": "Present in current official Microsoft WinGet source index."
+      },
+      "macos": {
+        "id": "itch",
+        "kind": "cask",
+        "source": "https://formulae.brew.sh/api/cask/itch.json",
+        "disabled": false,
+        "homepage": "https://itch.io/app",
+        "version": "26.22.0"
+      },
+      "linux": {
+        "id": "io.itch.itch",
+        "source": "https://flathub.org/api/v2/appstream/io.itch.itch",
+        "name": "itch",
+        "developer": "itch.io",
+        "eol": false
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "ubisoft-connect",
+    "name": "Ubisoft Connect",
+    "verifiedAt": "2026-11-16",
+    "platforms": {
+      "windows": {
+        "id": "Ubisoft.Connect",
+        "source": "https://cdn.winget.microsoft.com/cache/source.msix",
+        "manifest": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/u/Ubisoft/Connect/175.1.0.13416",
+        "validation": "Present in current official Microsoft WinGet source index."
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "calibre",
+    "name": "calibre",
+    "verifiedAt": "2026-11-16",
+    "platforms": {
+      "windows": {
+        "id": "calibre.calibre",
+        "source": "https://cdn.winget.microsoft.com/cache/source.msix",
+        "manifest": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/c/calibre/calibre/9.18.0",
+        "validation": "Present in current official Microsoft WinGet source index."
+      },
+      "macos": {
+        "id": "calibre",
+        "kind": "cask",
+        "source": "https://formulae.brew.sh/api/cask/calibre.json",
+        "disabled": false,
+        "homepage": "https://calibre-ebook.com/",
+        "version": "9.18.0"
+      },
+      "linux": {
+        "id": "com.calibre_ebook.calibre",
+        "source": "https://flathub.org/api/v2/appstream/com.calibre_ebook.calibre",
+        "name": "calibre",
+        "developer": "Kovid Goyal",
+        "eol": false
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "zotero",
+    "name": "Zotero",
+    "verifiedAt": "2026-11-16",
+    "platforms": {
+      "windows": {
+        "id": "DigitalScholar.Zotero",
+        "source": "https://cdn.winget.microsoft.com/cache/source.msix",
+        "manifest": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/d/DigitalScholar/Zotero/10.0.8",
+        "validation": "Present in current official Microsoft WinGet source index."
+      },
+      "macos": {
+        "id": "zotero",
+        "kind": "cask",
+        "source": "https://formulae.brew.sh/api/cask/zotero.json",
+        "disabled": false,
+        "homepage": "https://www.zotero.org/",
+        "version": "10.0.9"
+      },
+      "linux": {
+        "id": "org.zotero.Zotero",
+        "source": "https://flathub.org/api/v2/appstream/org.zotero.Zotero",
+        "name": "Zotero",
+        "developer": "Corporation for Digital Scholarship",
+        "eol": false
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "anki",
+    "name": "Anki",
+    "verifiedAt": "2026-11-16",
+    "platforms": {
+      "windows": {
+        "id": "Anki.Anki",
+        "source": "https://cdn.winget.microsoft.com/cache/source.msix",
+        "manifest": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/a/Anki/Anki/26.09.4",
+        "validation": "Present in current official Microsoft WinGet source index."
+      },
+      "macos": {
+        "id": "anki",
+        "kind": "cask",
+        "source": "https://formulae.brew.sh/api/cask/anki.json",
+        "disabled": false,
+        "homepage": "https://apps.ankiweb.net/",
+        "version": "26.09.4"
+      },
+      "linux": {
+        "id": "net.ankiweb.Anki",
+        "source": "https://flathub.org/api/v2/appstream/net.ankiweb.Anki",
+        "name": "Anki",
+        "developer": "Damien Elmes",
+        "eol": false
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "sumatrapdf",
+    "name": "SumatraPDF",
+    "verifiedAt": "2026-11-16",
+    "platforms": {
+      "windows": {
+        "id": "SumatraPDF.SumatraPDF",
+        "source": "https://cdn.winget.microsoft.com/cache/source.msix",
+        "manifest": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/s/SumatraPDF/SumatraPDF/3.6.1",
+        "validation": "Present in current official Microsoft WinGet source index."
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "pdfsam",
+    "name": "PDFsam Basic",
+    "verifiedAt": "2026-11-16",
+    "platforms": {
+      "windows": {
+        "id": "PDFsam.PDFsam",
+        "source": "https://cdn.winget.microsoft.com/cache/source.msix",
+        "manifest": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/p/PDFsam/PDFsam/6.0.9.0",
+        "validation": "Present in current official Microsoft WinGet source index."
+      },
+      "macos": {
+        "id": "pdfsam-basic",
+        "kind": "cask",
+        "source": "https://formulae.brew.sh/api/cask/pdfsam-basic.json",
+        "disabled": false,
+        "homepage": "https://pdfsam.org/",
+        "version": "6.0.10"
+      }
+    },
+    "excluded": {
+      "linux": {
+        "id": "org.pdfsam.PDFsam",
+        "reason": "HTTP Error 404: Not Found"
+      }
+    }
+  },
+  {
+    "id": "pdf24",
+    "name": "PDF24 Creator",
+    "verifiedAt": "2026-11-16",
+    "platforms": {
+      "windows": {
+        "id": "geeksoftwareGmbH.PDF24Creator",
+        "source": "https://cdn.winget.microsoft.com/cache/source.msix",
+        "manifest": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/g/geeksoftwareGmbH/PDF24Creator/11.34.0",
+        "validation": "Present in current official Microsoft WinGet source index."
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "thunderbird",
+    "name": "Thunderbird",
+    "verifiedAt": "2026-11-16",
+    "platforms": {
+      "windows": {
+        "id": "Mozilla.Thunderbird",
+        "source": "https://cdn.winget.microsoft.com/cache/source.msix",
+        "manifest": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/m/Mozilla/Thunderbird/160.0",
+        "validation": "Present in current official Microsoft WinGet source index."
+      },
+      "macos": {
+        "id": "thunderbird",
+        "kind": "cask",
+        "source": "https://formulae.brew.sh/api/cask/thunderbird.json",
+        "disabled": false,
+        "homepage": "https://www.thunderbird.net/en-US/",
+        "version": "160.0"
+      }
+    },
+    "excluded": {
+      "linux": {
+        "id": "org.mozilla.Thunderbird",
+        "reason": "End of life: True"
+      }
+    }
+  },
+  {
+    "id": "bruno",
+    "name": "Bruno",
+    "verifiedAt": "2026-11-16",
+    "platforms": {
+      "windows": {
+        "id": "Bruno.Bruno",
+        "source": "https://cdn.winget.microsoft.com/cache/source.msix",
+        "manifest": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/b/Bruno/Bruno/4.3.0",
+        "validation": "Present in current official Microsoft WinGet source index."
+      },
+      "macos": {
+        "id": "bruno",
+        "kind": "cask",
+        "source": "https://formulae.brew.sh/api/cask/bruno.json",
+        "disabled": false,
+        "homepage": "https://www.usebruno.com/",
+        "version": "4.3.0"
+      },
+      "linux": {
+        "id": "com.usebruno.Bruno",
+        "source": "https://flathub.org/api/v2/appstream/com.usebruno.Bruno",
+        "name": "Bruno",
+        "developer": "Bruno",
+        "eol": false
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "revo-uninstaller",
+    "name": "Revo Uninstaller",
+    "verifiedAt": "2026-11-16",
+    "platforms": {
+      "windows": {
+        "id": "RevoUninstaller.RevoUninstaller",
+        "source": "https://cdn.winget.microsoft.com/cache/source.msix",
+        "manifest": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/r/RevoUninstaller/RevoUninstaller/2.7.2",
+        "validation": "Present in current official Microsoft WinGet source index."
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "powershell",
+    "name": "PowerShell",
+    "verifiedAt": "2026-11-16",
+    "platforms": {
+      "windows": {
+        "id": "Microsoft.PowerShell",
+        "source": "https://cdn.winget.microsoft.com/cache/source.msix",
+        "manifest": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/m/Microsoft/PowerShell/7.7.0.0",
+        "validation": "Present in current official Microsoft WinGet source index."
+      }
+    },
+    "excluded": {
+      "macos": {
+        "id": "powershell",
+        "reason": "No current stable Homebrew cask."
+      },
+      "linux": {
+        "id": "com.microsoft.PowerShell",
+        "reason": "No current Flathub appstream."
+      }
+    }
+  },
+  {
+    "id": "autohotkey",
+    "name": "AutoHotkey",
+    "verifiedAt": "2026-11-16",
+    "platforms": {
+      "windows": {
+        "id": "AutoHotkey.AutoHotkey",
+        "source": "https://cdn.winget.microsoft.com/cache/source.msix",
+        "manifest": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/a/AutoHotkey/AutoHotkey/2.0.9",
+        "validation": "Present in current official Microsoft WinGet source index."
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "bitwarden",
+    "verifiedAt": "2026-11-16",
+    "platforms": {
+      "windows": {
+        "id": "Bitwarden.Bitwarden",
+        "source": "https://cdn.winget.microsoft.com/cache/source.msix",
+        "manifest": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/b/Bitwarden/Bitwarden/2026.10.4",
+        "validation": "Present in current official Microsoft WinGet source index."
+      },
+      "macos": {
+        "id": "bitwarden",
+        "kind": "cask",
+        "source": "https://formulae.brew.sh/api/cask/bitwarden.json",
+        "disabled": false,
+        "homepage": "https://bitwarden.com/",
+        "version": "2026.10.4"
+      },
+      "linux": {
+        "id": "com.bitwarden.desktop",
+        "source": "https://flathub.org/api/v2/appstream/com.bitwarden.desktop",
+        "name": "Bitwarden",
+        "developer": "Bitwarden Inc.",
+        "eol": false
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "1password",
+    "verifiedAt": "2026-11-16",
+    "platforms": {
+      "windows": {
+        "id": "AgileBits.1Password",
+        "source": "https://cdn.winget.microsoft.com/cache/source.msix",
+        "manifest": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/a/AgileBits/1Password/8.12.40.31",
+        "validation": "Present in current official Microsoft WinGet source index."
+      },
+      "macos": {
+        "id": "1password",
+        "kind": "cask",
+        "source": "https://formulae.brew.sh/api/cask/1password.json",
+        "disabled": false,
+        "homepage": "https://1password.com/",
+        "version": "8.12.44"
+      },
+      "linux": {
+        "id": "com.onepassword.OnePassword",
+        "source": "https://flathub.org/api/v2/appstream/com.onepassword.OnePassword",
+        "name": "1Password",
+        "developer": "1Password",
+        "eol": false
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "proton-pass",
+    "verifiedAt": "2026-11-16",
+    "platforms": {
+      "windows": {
+        "id": "Proton.ProtonPass",
+        "source": "https://cdn.winget.microsoft.com/cache/source.msix",
+        "manifest": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/p/Proton/ProtonPass/1.43.0",
+        "validation": "Present in current official Microsoft WinGet source index."
+      },
+      "macos": {
+        "id": "proton-pass",
+        "kind": "cask",
+        "source": "https://formulae.brew.sh/api/cask/proton-pass.json",
+        "disabled": false,
+        "homepage": "https://proton.me/pass",
+        "version": "1.43.0"
+      },
+      "linux": {
+        "id": "me.proton.Pass",
+        "source": "https://flathub.org/api/v2/appstream/me.proton.Pass",
+        "name": "Proton Pass",
+        "developer": "Proton AG",
+        "eol": false
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "google-drive",
+    "verifiedAt": "2026-11-16",
+    "platforms": {
+      "windows": {
+        "id": "Google.GoogleDrive",
+        "source": "https://cdn.winget.microsoft.com/cache/source.msix",
+        "manifest": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/g/Google/GoogleDrive/99.0.0.0",
+        "validation": "Present in current official Microsoft WinGet source index."
+      },
+      "macos": {
+        "id": "google-drive",
+        "kind": "cask",
+        "source": "https://formulae.brew.sh/api/cask/google-drive.json",
+        "disabled": false,
+        "homepage": "https://www.google.com/drive/",
+        "version": "134.0.1"
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "onedrive",
+    "verifiedAt": "2026-11-16",
+    "platforms": {
+      "windows": {
+        "id": "Microsoft.OneDrive",
+        "source": "https://cdn.winget.microsoft.com/cache/source.msix",
+        "manifest": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/m/Microsoft/OneDrive/26.178.0913.0007",
+        "validation": "Present in current official Microsoft WinGet source index."
+      },
+      "macos": {
+        "id": "onedrive",
+        "kind": "cask",
+        "source": "https://formulae.brew.sh/api/cask/onedrive.json",
+        "disabled": false,
+        "homepage": "https://www.microsoft.com/en-us/microsoft-365/onedrive/online-cloud-storage",
+        "version": "26.198.1011.0006"
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "dropbox",
+    "verifiedAt": "2026-11-16",
+    "platforms": {
+      "windows": {
+        "id": "Dropbox.Dropbox",
+        "source": "https://cdn.winget.microsoft.com/cache/source.msix",
+        "manifest": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/d/Dropbox/Dropbox/99.3.496",
+        "validation": "Present in current official Microsoft WinGet source index."
+      },
+      "macos": {
+        "id": "dropbox",
+        "kind": "cask",
+        "source": "https://formulae.brew.sh/api/cask/dropbox.json",
+        "disabled": false,
+        "homepage": "https://www.dropbox.com/",
+        "version": "278.4.4020"
+      },
+      "linux": {
+        "id": "com.dropbox.Client",
+        "source": "https://flathub.org/api/v2/appstream/com.dropbox.Client",
+        "name": "Dropbox",
+        "developer": "Dropbox",
+        "eol": false
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "mega",
+    "verifiedAt": "2026-11-16",
+    "platforms": {
+      "windows": {
+        "id": "Mega.MEGASync",
+        "source": "https://cdn.winget.microsoft.com/cache/source.msix",
+        "manifest": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/m/Mega/MEGASync/6.7.0.3",
+        "validation": "Present in current official Microsoft WinGet source index."
+      },
+      "macos": {
+        "id": "megasync",
+        "kind": "cask",
+        "source": "https://formulae.brew.sh/api/cask/megasync.json",
+        "disabled": false,
+        "homepage": "https://mega.nz/sync",
+        "version": "6.7.0.3"
+      }
+    },
+    "excluded": {
+      "linux": {
+        "id": "nz.mega.MEGAsync",
+        "reason": "HTTP Error 404: Not Found"
+      }
+    }
+  },
+  {
+    "id": "pcloud",
+    "verifiedAt": "2026-11-16",
+    "platforms": {
+      "windows": {
+        "id": "pCloudAG.pCloudDrive",
+        "source": "https://cdn.winget.microsoft.com/cache/source.msix",
+        "manifest": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/p/pCloudAG/pCloudDrive/5.2.4.0",
+        "validation": "Present in current official Microsoft WinGet source index."
+      }
+    },
+    "excluded": {
+      "macos": {
+        "id": "pcloud",
+        "reason": "No current Homebrew cask."
+      },
+      "linux": {
+        "id": "com.pcloud.pcloud",
+        "reason": "HTTP Error 404: Not Found"
+      }
+    }
+  },
+  {
+    "id": "nextcloud",
+    "verifiedAt": "2026-11-16",
+    "platforms": {
+      "windows": {
+        "id": "Nextcloud.NextcloudDesktop",
+        "source": "https://cdn.winget.microsoft.com/cache/source.msix",
+        "manifest": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/n/Nextcloud/NextcloudDesktop/34.0.7",
+        "validation": "Present in current official Microsoft WinGet source index."
+      },
+      "macos": {
+        "id": "nextcloud",
+        "kind": "cask",
+        "source": "https://formulae.brew.sh/api/cask/nextcloud.json",
+        "disabled": false,
+        "homepage": "https://nextcloud.com/",
+        "version": "35.0.3"
+      },
+      "linux": {
+        "id": "com.nextcloud.desktopclient.nextcloud",
+        "source": "https://flathub.org/api/v2/appstream/com.nextcloud.desktopclient.nextcloud",
+        "name": "Nextcloud Desktop Client",
+        "developer": "Nextcloud GmbH",
+        "eol": false
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "todoist",
+    "verifiedAt": "2026-11-16",
+    "platforms": {
+      "windows": {
+        "id": "Doist.Todoist",
+        "source": "https://cdn.winget.microsoft.com/cache/source.msix",
+        "manifest": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/d/Doist/Todoist/9.9.7",
+        "validation": "Present in current official Microsoft WinGet source index."
+      },
+      "macos": {
+        "id": "todoist-app",
+        "kind": "cask",
+        "source": "https://formulae.brew.sh/api/cask/todoist-app.json",
+        "disabled": false,
+        "homepage": "https://todoist.com/home",
+        "version": "9.36.2"
+      },
+      "linux": {
+        "id": "com.todoist.Todoist",
+        "source": "https://flathub.org/api/v2/appstream/com.todoist.Todoist",
+        "name": "Todoist",
+        "developer": "Doist",
+        "eol": false
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "ticktick",
+    "verifiedAt": "2026-11-16",
+    "platforms": {
+      "windows": {
+        "id": "Appest.TickTick",
+        "source": "https://cdn.winget.microsoft.com/cache/source.msix",
+        "manifest": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/a/Appest/TickTick/8.2.5.0",
+        "validation": "Present in current official Microsoft WinGet source index."
+      },
+      "macos": {
+        "id": "ticktick",
+        "kind": "cask",
+        "source": "https://formulae.brew.sh/api/cask/ticktick.json",
+        "disabled": false,
+        "homepage": "https://www.ticktick.com/",
+        "version": "8.2.50,926"
+      },
+      "linux": {
+        "id": "com.ticktick.TickTick",
+        "source": "https://flathub.org/api/v2/appstream/com.ticktick.TickTick",
+        "name": "TickTick",
+        "developer": "TickTick Team",
+        "eol": false
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "onenote",
+    "verifiedAt": "2026-11-16",
+    "platforms": {
+      "macos": {
+        "id": "microsoft-onenote",
+        "kind": "cask",
+        "source": "https://formulae.brew.sh/api/cask/microsoft-onenote.json",
+        "disabled": false,
+        "homepage": "https://www.microsoft.com/en-us/microsoft-365/onenote/digital-note-taking-app",
+        "version": "16.115.26110837"
+      }
+    },
+    "excluded": {
+      "windows": {
+        "id": "Microsoft.OneNote",
+        "reason": "Not in current official WinGet index."
+      }
+    }
+  },
+  {
+    "id": "joplin",
+    "verifiedAt": "2026-11-16",
+    "platforms": {
+      "windows": {
+        "id": "Joplin.Joplin",
+        "source": "https://cdn.winget.microsoft.com/cache/source.msix",
+        "manifest": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/j/Joplin/Joplin/3.7.22",
+        "validation": "Present in current official Microsoft WinGet source index."
+      },
+      "macos": {
+        "id": "joplin",
+        "kind": "cask",
+        "source": "https://formulae.brew.sh/api/cask/joplin.json",
+        "disabled": false,
+        "homepage": "https://joplinapp.org/",
+        "version": "3.7.22"
+      },
+      "linux": {
+        "id": "net.cozic.joplin_desktop",
+        "source": "https://flathub.org/api/v2/appstream/net.cozic.joplin_desktop",
+        "name": "Joplin",
+        "developer": "laurent22",
+        "eol": false
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "simplenote",
+    "verifiedAt": "2026-11-16",
+    "platforms": {
+      "windows": {
+        "id": "Automattic.Simplenote",
+        "source": "https://cdn.winget.microsoft.com/cache/source.msix",
+        "manifest": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/a/Automattic/Simplenote/2.9.0",
+        "validation": "Present in current official Microsoft WinGet source index."
+      },
+      "macos": {
+        "id": "simplenote",
+        "kind": "cask",
+        "source": "https://formulae.brew.sh/api/cask/simplenote.json",
+        "disabled": false,
+        "homepage": "https://github.com/Automattic/simplenote-electron",
+        "version": "2.27.1"
+      },
+      "linux": {
+        "id": "com.simplenote.Simplenote",
+        "source": "https://flathub.org/api/v2/appstream/com.simplenote.Simplenote",
+        "name": "Simplenote",
+        "developer": "Automattic Inc.",
+        "eol": false
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "standard-notes",
+    "verifiedAt": "2026-11-16",
+    "platforms": {
+      "windows": {
+        "id": "StandardNotes.StandardNotes",
+        "source": "https://cdn.winget.microsoft.com/cache/source.msix",
+        "manifest": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/s/StandardNotes/StandardNotes/3.9.20",
+        "validation": "Present in current official Microsoft WinGet source index."
+      },
+      "macos": {
+        "id": "standard-notes",
+        "kind": "cask",
+        "source": "https://formulae.brew.sh/api/cask/standard-notes.json",
+        "disabled": false,
+        "homepage": "https://standardnotes.com/",
+        "version": "3.202.11"
+      },
+      "linux": {
+        "id": "org.standardnotes.standardnotes",
+        "source": "https://flathub.org/api/v2/appstream/org.standardnotes.standardnotes",
+        "name": "Standard Notes",
+        "developer": "Standard Notes Ltd.",
+        "eol": false
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "signal",
+    "verifiedAt": "2026-11-16",
+    "platforms": {
+      "windows": {
+        "id": "OpenWhisperSystems.Signal",
+        "source": "https://cdn.winget.microsoft.com/cache/source.msix",
+        "manifest": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/o/OpenWhisperSystems/Signal/8.35.0",
+        "validation": "Present in current official Microsoft WinGet source index."
+      },
+      "macos": {
+        "id": "signal",
+        "kind": "cask",
+        "source": "https://formulae.brew.sh/api/cask/signal.json",
+        "disabled": false,
+        "homepage": "https://signal.org/",
+        "version": "8.35.0"
+      },
+      "linux": {
+        "id": "org.signal.Signal",
+        "source": "https://flathub.org/api/v2/appstream/org.signal.Signal",
+        "name": "Signal Desktop",
+        "developer": "Signal Foundation",
+        "eol": false
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "element",
+    "verifiedAt": "2026-11-16",
+    "platforms": {
+      "windows": {
+        "id": "Element.Element",
+        "source": "https://cdn.winget.microsoft.com/cache/source.msix",
+        "manifest": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/e/Element/Element/1.12.35",
+        "validation": "Present in current official Microsoft WinGet source index."
+      },
+      "macos": {
+        "id": "element",
+        "kind": "cask",
+        "source": "https://formulae.brew.sh/api/cask/element.json",
+        "disabled": false,
+        "homepage": "https://element.io/get-started",
+        "version": "1.12.35"
+      },
+      "linux": {
+        "id": "im.riot.Riot",
+        "source": "https://flathub.org/api/v2/appstream/im.riot.Riot",
+        "name": "Element",
+        "developer": "Element Creations Ltd",
+        "eol": false
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "viber",
+    "verifiedAt": "2026-11-16",
+    "platforms": {
+      "windows": {
+        "id": "Rakuten.Viber",
+        "source": "https://cdn.winget.microsoft.com/cache/source.msix",
+        "manifest": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/r/Rakuten/Viber/29.5.0.0",
+        "validation": "Present in current official Microsoft WinGet source index."
+      },
+      "macos": {
+        "id": "viber",
+        "kind": "cask",
+        "source": "https://formulae.brew.sh/api/cask/viber.json",
+        "disabled": false,
+        "homepage": "https://www.viber.com/",
+        "version": "1.0.0.110,2154"
+      },
+      "linux": {
+        "id": "com.viber.Viber",
+        "source": "https://flathub.org/api/v2/appstream/com.viber.Viber",
+        "name": "Viber",
+        "developer": "Viber Media S.à r.l.",
+        "eol": false
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "proton-vpn",
+    "verifiedAt": "2026-11-16",
+    "platforms": {
+      "windows": {
+        "id": "Proton.ProtonVPN",
+        "source": "https://cdn.winget.microsoft.com/cache/source.msix",
+        "manifest": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/p/Proton/ProtonVPN/5.1.9",
+        "validation": "Present in current official Microsoft WinGet source index."
+      },
+      "macos": {
+        "id": "protonvpn",
+        "kind": "cask",
+        "source": "https://formulae.brew.sh/api/cask/protonvpn.json",
+        "disabled": false,
+        "homepage": "https://protonvpn.com/",
+        "version": "6.5.2"
+      },
+      "linux": {
+        "id": "com.protonvpn.www",
+        "source": "https://flathub.org/api/v2/appstream/com.protonvpn.www",
+        "name": "Proton VPN",
+        "developer": "Proton AG",
+        "eol": false
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "adobe-acrobat",
+    "verifiedAt": "2026-11-16",
+    "platforms": {
+      "windows": {
+        "id": "Adobe.Acrobat.Reader.64-bit",
+        "source": "https://cdn.winget.microsoft.com/cache/source.msix",
+        "manifest": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/a/Adobe/Acrobat/Reader/64-bit/26.003.22075",
+        "validation": "Present in current official Microsoft WinGet source index."
+      },
+      "macos": {
+        "id": "adobe-acrobat-reader",
+        "kind": "cask",
+        "source": "https://formulae.brew.sh/api/cask/adobe-acrobat-reader.json",
+        "disabled": false,
+        "homepage": "https://www.adobe.com/acrobat/pdf-reader.html",
+        "version": "26.001.21662"
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "canva",
+    "verifiedAt": "2026-11-16",
+    "platforms": {
+      "windows": {
+        "id": "Canva.Canva",
+        "source": "https://cdn.winget.microsoft.com/cache/source.msix",
+        "manifest": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/c/Canva/Canva/1.129.0",
+        "validation": "Present in current official Microsoft WinGet source index."
+      },
+      "macos": {
+        "id": "canva",
+        "kind": "cask",
+        "source": "https://formulae.brew.sh/api/cask/canva.json",
+        "disabled": false,
+        "homepage": "https://www.canva.com/",
+        "version": "1.129.0"
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "capcut",
+    "verifiedAt": "2026-11-16",
+    "platforms": {
+      "windows": {
+        "id": "ByteDance.CapCut",
+        "source": "https://cdn.winget.microsoft.com/cache/source.msix",
+        "manifest": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/b/ByteDance/CapCut/9.8.0.4213",
+        "validation": "Present in current official Microsoft WinGet source index."
+      },
+      "macos": {
+        "id": "capcut",
+        "kind": "cask",
+        "source": "https://formulae.brew.sh/api/cask/capcut.json",
+        "disabled": false,
+        "homepage": "https://www.capcut.com/",
+        "version": "9.7.1.4778"
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "google-earth",
+    "verifiedAt": "2026-11-16",
+    "platforms": {
+      "windows": {
+        "id": "Google.EarthPro",
+        "source": "https://cdn.winget.microsoft.com/cache/source.msix",
+        "manifest": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/g/Google/EarthPro/7.3.7.1327",
+        "validation": "Present in current official Microsoft WinGet source index."
+      },
+      "macos": {
+        "id": "google-earth-pro",
+        "kind": "cask",
+        "source": "https://formulae.brew.sh/api/cask/google-earth-pro.json",
+        "disabled": false,
+        "homepage": "https://www.google.com/earth/",
+        "version": "7.3.7.1327"
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "outlook",
+    "verifiedAt": "2026-11-16",
+    "platforms": {
+      "windows": {
+        "id": "Microsoft.Outlook",
+        "source": "https://cdn.winget.microsoft.com/cache/source.msix",
+        "manifest": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/m/Microsoft/Outlook/1.2026.812.100",
+        "validation": "Present in current official Microsoft WinGet source index."
+      },
+      "macos": {
+        "id": "microsoft-outlook",
+        "kind": "cask",
+        "source": "https://formulae.brew.sh/api/cask/microsoft-outlook.json",
+        "disabled": false,
+        "homepage": "https://www.microsoft.com/en-us/microsoft-365/outlook/outlook-for-business",
+        "version": "16.115.26110837"
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "ente-auth",
+    "verifiedAt": "2026-11-16",
+    "platforms": {
+      "macos": {
+        "id": "ente-auth",
+        "kind": "cask",
+        "source": "https://formulae.brew.sh/api/cask/ente-auth.json",
+        "disabled": false,
+        "homepage": "https://ente.io/auth/",
+        "version": "4.4.26"
+      },
+      "linux": {
+        "id": "io.ente.auth",
+        "source": "https://flathub.org/api/v2/appstream/io.ente.auth",
+        "name": "Ente Auth",
+        "developer": "Ente Developers",
+        "eol": false
+      }
+    },
+    "excluded": {
+      "windows": {
+        "id": "Ente.Auth",
+        "reason": "Not in current official WinGet index."
+      }
+    }
+  },
+  {
+    "id": "proton-mail",
+    "verifiedAt": "2026-11-16",
+    "platforms": {
+      "windows": {
+        "id": "Proton.ProtonMail",
+        "source": "https://cdn.winget.microsoft.com/cache/source.msix",
+        "manifest": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/p/Proton/ProtonMail/1.16.1",
+        "validation": "Present in current official Microsoft WinGet source index."
+      },
+      "macos": {
+        "id": "proton-mail",
+        "kind": "cask",
+        "source": "https://formulae.brew.sh/api/cask/proton-mail.json",
+        "disabled": false,
+        "homepage": "https://proton.me/mail",
+        "version": "1.16.1"
+      },
+      "linux": {
+        "id": "me.proton.Mail",
+        "source": "https://flathub.org/api/v2/appstream/me.proton.Mail",
+        "name": "Proton Mail",
+        "developer": "Proton AG",
+        "eol": false
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "proton-drive",
+    "verifiedAt": "2026-11-16",
+    "platforms": {
+      "windows": {
+        "id": "Proton.ProtonDrive",
+        "source": "https://cdn.winget.microsoft.com/cache/source.msix",
+        "manifest": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/p/Proton/ProtonDrive/3.1.0",
+        "validation": "Present in current official Microsoft WinGet source index."
+      },
+      "macos": {
+        "id": "proton-drive",
+        "kind": "cask",
+        "source": "https://formulae.brew.sh/api/cask/proton-drive.json",
+        "disabled": false,
+        "homepage": "https://proton.me/drive",
+        "version": "3.1.1"
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "kindle",
+    "verifiedAt": "2026-11-16",
+    "platforms": {
+      "windows": {
+        "id": "Amazon.Kindle",
+        "source": "https://cdn.winget.microsoft.com/cache/source.msix",
+        "manifest": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/a/Amazon/Kindle/2.9.1.71006",
+        "validation": "Present in current official Microsoft WinGet source index."
+      }
+    },
+    "excluded": {
+      "macos": {
+        "id": "kindle",
+        "reason": "No current Homebrew cask."
+      }
+    }
+  },
+  {
+    "id": "microsoft-to-do",
+    "verifiedAt": "2026-11-16",
+    "platforms": {},
+    "excluded": {
+      "windows": {
+        "id": "Microsoft.ToDo",
+        "reason": "Not in current official WinGet index."
+      },
+      "macos": {
+        "id": "microsoft-to-do",
+        "reason": "No current Homebrew cask."
+      }
+    }
+  }
+]

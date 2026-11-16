@@ -4,6 +4,7 @@ import {mkdtemp,writeFile,chmod,rm,readFile} from 'node:fs/promises';
 import {tmpdir} from 'node:os';
 import {join} from 'node:path';
 import {spawnSync} from 'node:child_process';
+import {createHash} from 'node:crypto';
 import {APPS} from '../data/catalog.mjs';
 import {detectPlatform,filterApps,buildScript} from '../data/model.mjs';
 
@@ -17,7 +18,7 @@ test('phone and iPad detection selects actual mobile catalogs',()=>{
 });
 test('mobile catalogs contain only official store apps, without desktop substitutes',()=>{
   for(const platform of ['android','ios']){
-    const apps=filterApps(APPS,{platform});assert.equal(apps.length,17);
+    const apps=filterApps(APPS,{platform});assert(apps.length>=60,'The expanded mobile catalog must stay available.');
     assert(!apps.some(app=>['vscode','git','github-desktop','everything','powertoys'].includes(app.id)));
     assert(apps.some(app=>app.id==='github-mobile'));
     apps.forEach(app=>assert.equal(new URL(app[platform]).hostname,platform==='android'?'play.google.com':'apps.apple.com'));
@@ -52,7 +53,31 @@ test('unsupported and empty selections cannot generate installers',()=>{
 test('every application has a local original icon with a recorded source',async()=>{
   const sources=JSON.parse(await readFile(new URL('../assets/icon-sources.json',import.meta.url),'utf8'));
   assert.equal(new Set(APPS.map(app=>app.id)).size,APPS.length);
-  for(const app of APPS){const source=sources.find(source=>source.id===app.id);assert(source?.source);assert.equal(source.file,app.icon);assert((await readFile(new URL('../'+app.icon,import.meta.url))).length>100);}
+  for(const app of APPS){
+    const source=sources.find(source=>source.id===app.id);assert(source?.source,app.id);assert.equal(source.file,app.icon);
+    const icon=await readFile(new URL('../'+app.icon,import.meta.url));assert(icon.length>100);
+    assert.equal(createHash('sha256').update(icon).digest('hex'),source.sha256,app.id+' original icon hash');
+  }
+});
+test('expanded catalog keeps every package and store identity unique',async()=>{
+  assert(APPS.length>=150,'The catalog expansion must not be silently lost.');
+  const categories=new Set(['browsers','utilities','media','communication','developer','productivity','gaming','internet','design','security','cloud','education']);
+  const mobileSources=JSON.parse(await readFile(new URL('../data/mobile-sources.json',import.meta.url),'utf8'));
+  for(const app of APPS){
+    assert(categories.has(app.category),app.id+' category');
+    assert(app.description.tr && app.description.en,app.id+' translations');
+    assert(['windows','macos','linux','android','ios'].some(platform=>app[platform]),app.id+' supported platform');
+    for(const platform of ['android','ios'])if(app[platform]){
+      const source=mobileSources.find(source=>source.id===app.id);
+      assert.equal(source?.[platform],app[platform],app.id+' '+platform+' evidence');
+      assert(source.evidence[platform] && source.verifiedTitles[platform],app.id+' '+platform+' verified listing');
+    }
+  }
+  for(const platform of ['windows','macos','linux','android','ios']){
+    const ids=APPS.filter(app=>app[platform]).map(app=>platform==='macos'?app.macos.id:platform==='android'?new URL(app.android).searchParams.get('id'):platform==='ios'?app.ios.match(/\/id(\d+)/)?.[1]:app[platform]);
+    assert(!ids.includes(undefined) && !ids.includes(null),platform+' identifiers');
+    assert.equal(new Set(ids).size,ids.length,platform+' duplicate applications');
+  }
 });
 test('shell syntax is valid for all available programs',()=>{
   for(const platform of ['macos','linux']){

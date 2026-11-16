@@ -6,11 +6,11 @@ A minimal application catalog in the Ceskacan portfolio design system. All fonts
 
 | Platform | Available applications | Action |
 | --- | ---: | --- |
-| Windows | 32 | Review, copy or download a WinGet PowerShell setup |
-| macOS | 22 | Review, copy or download a Homebrew shell setup |
-| Linux | 13 | Review, copy or download a Flatpak shell setup |
-| Android | 17 | Open the application's verified Google Play listing |
-| iOS / iPadOS | 17 | Open the application's verified App Store listing |
+| Windows | 132 | Review, copy or download a WinGet PowerShell setup |
+| macOS | 101 | Review, copy or download a Homebrew shell setup |
+| Linux | 76 | Review, copy or download a Flatpak shell setup |
+| Android | 87 | Open the application's verified Google Play listing |
+| iOS / iPadOS | 83 | Open the application's verified App Store listing |
 
 Phones default to their own mobile platform. Desktop-only applications are excluded from mobile lists. GitHub Mobile is a separate catalog entry from GitHub Desktop. Steam Mobile is clearly presented as a companion application.
 
@@ -22,8 +22,9 @@ AppAnvil does not host, proxy, repackage or automatically execute third-party in
 
 ## Source provenance
 
-- `assets/icon-sources.json`: original vendor/official store artwork, source evidence and file hashes for all 33 applications.
-- `data/mobile-sources.json`: direct store URLs, verified publisher identities, app identifiers and evidence for 17 mobile applications.
+- `assets/icon-sources.json`: original vendor/official store artwork, source evidence and file hashes for all 179 applications.
+- `data/mobile-sources.json`: direct store URLs, verified publisher identities, app identifiers and evidence for 87 mobile applications.
+- `data/package-sources.json`: official WinGet, Homebrew and Flathub evidence for the added desktop packages; disabled and end-of-life entries are excluded.
 - All application names and logos belong to their respective owners and are displayed to identify those applications. No letter or unrelated icon substitutes are used.
 - DM Sans and Space Grotesk font license files are included in `assets/`.
 

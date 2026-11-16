@@ -64,6 +64,107 @@
     "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
   },
   {
+    "id": "7zip",
+    "name": "7-Zip",
+    "file": "assets/apps/7zip.png",
+    "source": "https://raw.githubusercontent.com/ip7z/7zip/main/CPP/7zip/UI/FileManager/FM.ico",
+    "evidence": "https://raw.githubusercontent.com/ip7z/7zip/main/CPP/7zip/UI/FileManager/FM.ico",
+    "publisher": "Igor Pavlov",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      48,
+      48
+    ],
+    "bytes": 232,
+    "sha256": "2f24565bb61692a51db0a6bf433be09bb3f9c33ee10594f8e27253b30e8d28ab",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application.",
+    "originalDimensions": [
+      48,
+      48
+    ]
+  },
+  {
+    "id": "winrar",
+    "name": "WinRAR",
+    "file": "assets/apps/winrar.png",
+    "source": "https://www.win-rar.com/fileadmin/images/apple-touch-icon.png",
+    "evidence": "https://www.win-rar.com/fileadmin/images/apple-touch-icon.png",
+    "publisher": "win.rar GmbH",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 20895,
+    "sha256": "45fd3cabaeddc7f0f41965a9f9768146cbfab273eb060b8c30359cc8c8b8f1ba",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application.",
+    "originalDimensions": [
+      180,
+      180
+    ]
+  },
+  {
+    "id": "everything",
+    "name": "Everything",
+    "file": "assets/apps/everything.png",
+    "source": "https://www.voidtools.com/Everything-Icons.zip",
+    "evidence": "https://www.voidtools.com/Everything-Icons.zip",
+    "publisher": "voidtools",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 7991,
+    "sha256": "400afb92b9c7be1fda0d07f77b831ba9b1778d9ddb6580b01d0d61b0de920db7",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application.",
+    "archiveMember": "voidtools-01-Everything-Orange.ico",
+    "originalDimensions": [
+      256,
+      256
+    ]
+  },
+  {
+    "id": "powertoys",
+    "name": "PowerToys",
+    "file": "assets/apps/powertoys.png",
+    "source": "https://raw.githubusercontent.com/microsoft/PowerToys/main/doc/images/icons/PowerToys%20icon/PNG/PowerToysAppList.targetsize-256.png",
+    "evidence": "https://raw.githubusercontent.com/microsoft/PowerToys/main/doc/images/icons/PowerToys%20icon/PNG/PowerToysAppList.targetsize-256.png",
+    "publisher": "Microsoft",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 6609,
+    "sha256": "845b096d882b1831bdc499b2d40ccd5cb2210ec1be29c3921a7f1fe8725a191f",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application.",
+    "originalDimensions": [
+      256,
+      256
+    ]
+  },
+  {
+    "id": "sharex",
+    "name": "ShareX",
+    "file": "assets/apps/sharex.png",
+    "source": "https://raw.githubusercontent.com/ShareX/ShareX/master/ShareX.HelpersLib/Resources/ShareX_Icon.ico",
+    "evidence": "https://raw.githubusercontent.com/ShareX/ShareX/master/ShareX.HelpersLib/Resources/ShareX_Icon.ico",
+    "publisher": "ShareX Team",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 16557,
+    "sha256": "b199de78335adaf42243a936a7d26928b803a51514bccc806993b195435efb69",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application.",
+    "originalDimensions": [
+      256,
+      256
+    ]
+  },
+  {
     "id": "anydesk",
     "name": "AnyDesk Remote Desktop",
     "file": "assets/apps/anydesk.png",
@@ -208,171 +309,6 @@
     "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
   },
   {
-    "id": "obsidian",
-    "name": "Obsidian - Connected Notes",
-    "file": "assets/apps/obsidian.png",
-    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9f/6e/41/9f6e419e-d85c-d3b6-550b-40c51bf9ff26/AppIcon-0-0-1x_U007epad-0-1-85-220.png/128x128bb.png",
-    "evidence": "https://itunes.apple.com/lookup?id=1557175442",
-    "publisher": "Dynalist Inc.",
-    "verifiedAt": "2026-11-16",
-    "dimensions": [
-      128,
-      128
-    ],
-    "bytes": 11328,
-    "sha256": "4ed6d44b05c801daa9dc4a6978f70f15b141d3b15effc02e51e163e8f73c3e1a",
-    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
-  },
-  {
-    "id": "notion",
-    "name": "Notion: Notes, Tasks, AI",
-    "file": "assets/apps/notion.png",
-    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4a/fa/7a/4afa7a74-b27e-17db-4293-50450fc8423c/AppIconProd-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/128x128bb.png",
-    "evidence": "https://itunes.apple.com/lookup?id=1232780281",
-    "publisher": "Notion Labs, Incorporated",
-    "verifiedAt": "2026-11-16",
-    "dimensions": [
-      128,
-      128
-    ],
-    "bytes": 8778,
-    "sha256": "efbb58749b76fcaa2d50abe2f2fbb5f850cdab161b6f37b6cb1f302084672c70",
-    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
-  },
-  {
-    "id": "steam",
-    "name": "Steam Mobile",
-    "file": "assets/apps/steam.png",
-    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a2/b1/14/a2b1147b-bb53-2c78-264e-301efc614949/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/128x128bb.png",
-    "evidence": "https://itunes.apple.com/lookup?id=495369748",
-    "publisher": "Valve",
-    "verifiedAt": "2026-11-16",
-    "dimensions": [
-      128,
-      128
-    ],
-    "bytes": 7234,
-    "sha256": "3cd3f12ed46ce6ae60b66a537e5e38efcbbcd249a1981ab047ba1a3fc86eb67c",
-    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
-  },
-  {
-    "id": "github-mobile",
-    "name": "GitHub",
-    "file": "assets/apps/github-mobile.png",
-    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/92/cd/88/92cd8826-475d-2cd3-309d-ca1b8b07592d/AppIcon-0-0-1x_U007epad-0-1-85-220.png/128x128bb.png",
-    "evidence": "https://itunes.apple.com/lookup?id=1477376905",
-    "publisher": "GitHub",
-    "verifiedAt": "2026-11-16",
-    "dimensions": [
-      128,
-      128
-    ],
-    "bytes": 15081,
-    "sha256": "712517c43a79b33b960e6b19cd04a3dd3b92aa4717b0826ae0ecd5314d3bdcb6",
-    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
-  },
-  {
-    "id": "7zip",
-    "name": "7-Zip",
-    "file": "assets/apps/7zip.png",
-    "source": "https://raw.githubusercontent.com/ip7z/7zip/main/CPP/7zip/UI/FileManager/FM.ico",
-    "evidence": "https://raw.githubusercontent.com/ip7z/7zip/main/CPP/7zip/UI/FileManager/FM.ico",
-    "publisher": "Igor Pavlov",
-    "verifiedAt": "2026-11-16",
-    "dimensions": [
-      48,
-      48
-    ],
-    "bytes": 232,
-    "sha256": "2f24565bb61692a51db0a6bf433be09bb3f9c33ee10594f8e27253b30e8d28ab",
-    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application.",
-    "originalDimensions": [
-      48,
-      48
-    ]
-  },
-  {
-    "id": "winrar",
-    "name": "WinRAR",
-    "file": "assets/apps/winrar.png",
-    "source": "https://www.win-rar.com/fileadmin/images/apple-touch-icon.png",
-    "evidence": "https://www.win-rar.com/fileadmin/images/apple-touch-icon.png",
-    "publisher": "win.rar GmbH",
-    "verifiedAt": "2026-11-16",
-    "dimensions": [
-      128,
-      128
-    ],
-    "bytes": 20895,
-    "sha256": "45fd3cabaeddc7f0f41965a9f9768146cbfab273eb060b8c30359cc8c8b8f1ba",
-    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application.",
-    "originalDimensions": [
-      180,
-      180
-    ]
-  },
-  {
-    "id": "everything",
-    "name": "Everything",
-    "file": "assets/apps/everything.png",
-    "source": "https://www.voidtools.com/Everything-Icons.zip",
-    "evidence": "https://www.voidtools.com/Everything-Icons.zip",
-    "publisher": "voidtools",
-    "verifiedAt": "2026-11-16",
-    "dimensions": [
-      128,
-      128
-    ],
-    "bytes": 7991,
-    "sha256": "400afb92b9c7be1fda0d07f77b831ba9b1778d9ddb6580b01d0d61b0de920db7",
-    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application.",
-    "archiveMember": "voidtools-01-Everything-Orange.ico",
-    "originalDimensions": [
-      256,
-      256
-    ]
-  },
-  {
-    "id": "powertoys",
-    "name": "PowerToys",
-    "file": "assets/apps/powertoys.png",
-    "source": "https://raw.githubusercontent.com/microsoft/PowerToys/main/doc/images/icons/PowerToys%20icon/PNG/PowerToysAppList.targetsize-256.png",
-    "evidence": "https://raw.githubusercontent.com/microsoft/PowerToys/main/doc/images/icons/PowerToys%20icon/PNG/PowerToysAppList.targetsize-256.png",
-    "publisher": "Microsoft",
-    "verifiedAt": "2026-11-16",
-    "dimensions": [
-      128,
-      128
-    ],
-    "bytes": 6609,
-    "sha256": "845b096d882b1831bdc499b2d40ccd5cb2210ec1be29c3921a7f1fe8725a191f",
-    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application.",
-    "originalDimensions": [
-      256,
-      256
-    ]
-  },
-  {
-    "id": "sharex",
-    "name": "ShareX",
-    "file": "assets/apps/sharex.png",
-    "source": "https://raw.githubusercontent.com/ShareX/ShareX/master/ShareX.HelpersLib/Resources/ShareX_Icon.ico",
-    "evidence": "https://raw.githubusercontent.com/ShareX/ShareX/master/ShareX.HelpersLib/Resources/ShareX_Icon.ico",
-    "publisher": "ShareX Team",
-    "verifiedAt": "2026-11-16",
-    "dimensions": [
-      128,
-      128
-    ],
-    "bytes": 16557,
-    "sha256": "b199de78335adaf42243a936a7d26928b803a51514bccc806993b195435efb69",
-    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application.",
-    "originalDimensions": [
-      256,
-      256
-    ]
-  },
-  {
     "id": "vscode",
     "name": "Visual Studio Code",
     "file": "assets/apps/vscode.png",
@@ -488,6 +424,38 @@
     ]
   },
   {
+    "id": "obsidian",
+    "name": "Obsidian - Connected Notes",
+    "file": "assets/apps/obsidian.png",
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9f/6e/41/9f6e419e-d85c-d3b6-550b-40c51bf9ff26/AppIcon-0-0-1x_U007epad-0-1-85-220.png/128x128bb.png",
+    "evidence": "https://itunes.apple.com/lookup?id=1557175442",
+    "publisher": "Dynalist Inc.",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 11328,
+    "sha256": "4ed6d44b05c801daa9dc4a6978f70f15b141d3b15effc02e51e163e8f73c3e1a",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "notion",
+    "name": "Notion: Notes, Tasks, AI",
+    "file": "assets/apps/notion.png",
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4a/fa/7a/4afa7a74-b27e-17db-4293-50450fc8423c/AppIconProd-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/128x128bb.png",
+    "evidence": "https://itunes.apple.com/lookup?id=1232780281",
+    "publisher": "Notion Labs, Incorporated",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 8778,
+    "sha256": "efbb58749b76fcaa2d50abe2f2fbb5f850cdab161b6f37b6cb1f302084672c70",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
     "id": "libreoffice",
     "name": "LibreOffice",
     "file": "assets/apps/libreoffice.png",
@@ -506,6 +474,22 @@
       128,
       128
     ]
+  },
+  {
+    "id": "steam",
+    "name": "Steam Mobile",
+    "file": "assets/apps/steam.png",
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a2/b1/14/a2b1147b-bb53-2c78-264e-301efc614949/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/128x128bb.png",
+    "evidence": "https://itunes.apple.com/lookup?id=495369748",
+    "publisher": "Valve",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 7234,
+    "sha256": "3cd3f12ed46ce6ae60b66a537e5e38efcbbcd249a1981ab047ba1a3fc86eb67c",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
   },
   {
     "id": "epicgames",
@@ -578,5 +562,2357 @@
     "sha256": "371d532463d91677316853c807f35991e8140b3cd8f6fe25ced10eeef7ee035d",
     "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application.",
     "originalDimensions": "vector"
+  },
+  {
+    "id": "github-mobile",
+    "name": "GitHub",
+    "file": "assets/apps/github-mobile.png",
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/92/cd/88/92cd8826-475d-2cd3-309d-ca1b8b07592d/AppIcon-0-0-1x_U007epad-0-1-85-220.png/128x128bb.png",
+    "evidence": "https://itunes.apple.com/lookup?id=1477376905",
+    "publisher": "GitHub",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 15081,
+    "sha256": "712517c43a79b33b960e6b19cd04a3dd3b92aa4717b0826ae0ecd5314d3bdcb6",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "edge",
+    "name": "Microsoft Edge",
+    "file": "assets/apps/edge.png",
+    "source": "https://dl.flathub.org/media/com/microsoft/Edge/c901fb0e147e0ee690ec3e402b678461/icons/128x128/com.microsoft.Edge.png",
+    "evidence": "https://flathub.org/api/v2/appstream/com.microsoft.Edge",
+    "publisher": "Microsoft Corporation",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 15735,
+    "sha256": "c39af2d55265cda55fc8de0f3faca51aba66fa3e8ae04544169844f69c1f1098",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "vivaldi",
+    "name": "Vivaldi",
+    "file": "assets/apps/vivaldi.png",
+    "source": "https://dl.flathub.org/media/com/vivaldi/Vivaldi/7e6887e9bbef72581b7cf5c4d305b0b3/icons/128x128/com.vivaldi.Vivaldi.png",
+    "evidence": "https://flathub.org/api/v2/appstream/com.vivaldi.Vivaldi",
+    "publisher": "Vivaldi Technologies",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 4652,
+    "sha256": "4f5bd843cc03b3a1407869d4c4161ff2aff5394f6b1d9754776045087be06d13",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "operagx",
+    "name": "Opera GX",
+    "file": "assets/apps/operagx.png",
+    "source": "https://cdn-production-opera-website.operacdn.com/staticfiles/assets/gx/images/welcomeGx/favicon/apple-touch-icon-180x180.16b2fb5b1ecc.png",
+    "evidence": "https://www.opera.com/gx",
+    "publisher": "cdn-production-opera-website.operacdn.com",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 8849,
+    "sha256": "2d9f5ae8ff876ba9474f0bef441c25196dac569491500e8050e0f0cd2eb45460",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "librewolf",
+    "name": "LibreWolf",
+    "file": "assets/apps/librewolf.png",
+    "source": "https://dl.flathub.org/media/io/gitlab/librewolf-community/6235751fe4b989d84a974c874eb2f423/icons/128x128/io.gitlab.librewolf-community.png",
+    "evidence": "https://flathub.org/api/v2/appstream/io.gitlab.librewolf-community",
+    "publisher": "LibreWolf Community",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 5820,
+    "sha256": "7e7395ce5bf1c80179d258bcc21e7b3f81efacbfb444d48804f9db9181ac7120",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "tor-browser",
+    "name": "Tor Browser Launcher",
+    "file": "assets/apps/tor-browser.png",
+    "source": "https://dl.flathub.org/media/org/torproject/torbrowser-launcher/159e561fb04136a254cb33a31f7bed08/icons/128x128/org.torproject.torbrowser-launcher.png",
+    "evidence": "https://flathub.org/api/v2/appstream/org.torproject.torbrowser-launcher",
+    "publisher": "Tor Project",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 8491,
+    "sha256": "59c1df55aa05b50f8aa994d14d876fec1d8cf949568f58470643cd98d61061cf",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "paintnet",
+    "name": "paint.net",
+    "file": "assets/apps/paintnet.png",
+    "source": "https://paint.net/favicon.ico",
+    "evidence": "https://www.getpaint.net/favicon.ico",
+    "publisher": "paint.net",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      48,
+      48
+    ],
+    "bytes": 3662,
+    "sha256": "b45e89930bcdfc2430c37f88670cae8a7b87b56bb3e2524b0090e324a1b70ee5",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "gimp",
+    "name": "GNU Image Manipulation Program",
+    "file": "assets/apps/gimp.png",
+    "source": "https://dl.flathub.org/media/org/gimp/GIMP/800933a572869e1c8daee367dc2287cb/icons/128x128/org.gimp.GIMP.png",
+    "evidence": "https://flathub.org/api/v2/appstream/org.gimp.GIMP",
+    "publisher": "The GIMP team",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 6805,
+    "sha256": "c8631a5f8cda2a5e8d372a9b1345c5d0446dc54dd6afe8a4749bf8aed277bbcc",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "krita",
+    "name": "Krita",
+    "file": "assets/apps/krita.png",
+    "source": "https://dl.flathub.org/media/org/kde/krita/1348962dcc0842250c4ce6876acc36cc/icons/128x128/org.kde.krita.png",
+    "evidence": "https://flathub.org/api/v2/appstream/org.kde.krita",
+    "publisher": "Krita Foundation",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 8980,
+    "sha256": "d8ce485cf1eed272b7599201da12c1f68b21bb6e175406bbc87af767861e3474",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "inkscape",
+    "name": "Inkscape",
+    "file": "assets/apps/inkscape.png",
+    "source": "https://dl.flathub.org/media/org/inkscape/Inkscape/d06b79da7ad6df73032683fbcf8c4d56/icons/128x128/org.inkscape.Inkscape.png",
+    "evidence": "https://flathub.org/api/v2/appstream/org.inkscape.Inkscape",
+    "publisher": "The Inkscape Community",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 13930,
+    "sha256": "86930ca884da55adbdb6ffd9ae6a9cf5b06ac29ca07f5da8a15c63f7111623f9",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "blender",
+    "name": "Blender",
+    "file": "assets/apps/blender.png",
+    "source": "https://dl.flathub.org/media/org/blender/Blender/01beb69fc29f78483cfd73d724fc8fc8/icons/128x128/org.blender.Blender.png",
+    "evidence": "https://flathub.org/api/v2/appstream/org.blender.Blender",
+    "publisher": "Blender Foundation",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 4708,
+    "sha256": "02736896f216ef996dc500fecdc6ccbb71af5be843aabc27a74b01f038a4b123",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "figma",
+    "name": "Figma",
+    "file": "assets/apps/figma.png",
+    "source": "https://static.figma.com/app/icon/1/favicon.ico",
+    "evidence": "https://static.figma.com/app/icon/1/favicon.ico",
+    "publisher": "static.figma.com",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      64,
+      64
+    ],
+    "bytes": 1123,
+    "sha256": "a03fcad87ac482e158e74fadf9fefc468b84e9877e283ace2fa47e6bc341d91d",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "freecad",
+    "name": "FreeCAD",
+    "file": "assets/apps/freecad.png",
+    "source": "https://dl.flathub.org/media/org/freecad/FreeCAD/8aed740e69136048ee215e0b23487525/icons/128x128/org.freecad.FreeCAD.png",
+    "evidence": "https://flathub.org/api/v2/appstream/org.freecad.FreeCAD",
+    "publisher": "The FreeCAD Team",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 2011,
+    "sha256": "c9d238e2f78030758d0bb85ed922d0259b9b7010fac52dc1a999d50f7a92ea9f",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "openscad",
+    "name": "OpenSCAD",
+    "file": "assets/apps/openscad.png",
+    "source": "https://dl.flathub.org/media/org/openscad/OpenSCAD/3424be39c64c435a830df964350e8607/icons/128x128/org.openscad.OpenSCAD.png",
+    "evidence": "https://flathub.org/api/v2/appstream/org.openscad.OpenSCAD",
+    "publisher": "The OpenSCAD Developers",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 14788,
+    "sha256": "b822b589455b6394149d1663c3266ef5779119aa5a3b0e58127025321692d070",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "kicad",
+    "name": "KiCad",
+    "file": "assets/apps/kicad.png",
+    "source": "https://dl.flathub.org/media/org/kicad/KiCad/883d4a1950a8a021fd2deae742a1daa2/icons/128x128/org.kicad.KiCad.png",
+    "evidence": "https://flathub.org/api/v2/appstream/org.kicad.KiCad",
+    "publisher": "The KiCad Developers",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 10249,
+    "sha256": "be17e2b3d2485a4720243c8e160fd764ba258d83186fe27b5c4c63cb381c2cb1",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "prusaslicer",
+    "name": "PrusaSlicer",
+    "file": "assets/apps/prusaslicer.png",
+    "source": "https://dl.flathub.org/media/com/prusa3d/PrusaSlicer/d345a044bb2f33ba4f02967c0b33bc48/icons/128x128/com.prusa3d.PrusaSlicer.png",
+    "evidence": "https://flathub.org/api/v2/appstream/com.prusa3d.PrusaSlicer",
+    "publisher": "Prusa Research a.s",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 5382,
+    "sha256": "f352e818da5ecb36720fee470a8f909e00cef3afb60ebafa86377e3828a00cc4",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "orcaslicer",
+    "name": "OrcaSlicer",
+    "file": "assets/apps/orcaslicer.png",
+    "source": "https://www.orcaslicer.com/images/favicon/apple-touch-icon.png",
+    "evidence": "https://www.orcaslicer.com/",
+    "publisher": "www.orcaslicer.com",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 13696,
+    "sha256": "91ae55bde93eea9de3b91e2aaf9ed330ee3161e5718a6d658ede6dd8f74a4d5f",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "cura",
+    "name": "UltiMaker Cura",
+    "file": "assets/apps/cura.png",
+    "source": "https://dl.flathub.org/media/com/ultimaker/cura.desktop/af5104da99d3288788b1cba9f8346641/icons/128x128/com.ultimaker.cura.desktop.png",
+    "evidence": "https://flathub.org/api/v2/appstream/com.ultimaker.cura",
+    "publisher": "UltiMaker",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 6392,
+    "sha256": "499c664e6692b696f7ee3022ef77e4c379e756266512b23820d74223823a96aa",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "darktable",
+    "name": "darktable",
+    "file": "assets/apps/darktable.png",
+    "source": "https://dl.flathub.org/media/org/darktable/Darktable/1b5cfd7af8bcd84fc939759726f1ba7d/icons/128x128/org.darktable.Darktable.png",
+    "evidence": "https://flathub.org/api/v2/appstream/org.darktable.Darktable",
+    "publisher": "darktable developers",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 16029,
+    "sha256": "8c791e3fa5652430f5b3f26da75d5dfad0cb13ad50ce42f51395f8749b8a8b0d",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "rawtherapee",
+    "name": "RawTherapee",
+    "file": "assets/apps/rawtherapee.png",
+    "source": "https://dl.flathub.org/media/com/rawtherapee/RawTherapee/1690c20ece4741e6dcb2ed7346d3747e/icons/128x128/com.rawtherapee.RawTherapee.png",
+    "evidence": "https://flathub.org/api/v2/appstream/com.rawtherapee.RawTherapee",
+    "publisher": "The RawTherapee Team",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 14544,
+    "sha256": "40873dcaeab829d6b8fd0b16678537e8968ef1a51161f201894bad292a679cea",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "obs-studio",
+    "name": "OBS Studio",
+    "file": "assets/apps/obs-studio.png",
+    "source": "https://dl.flathub.org/media/com/obsproject/Studio/eee0a1f453649164008dc9f0913dfe7e/icons/128x128/com.obsproject.Studio.png",
+    "evidence": "https://flathub.org/api/v2/appstream/com.obsproject.Studio",
+    "publisher": "OBS Project",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 17330,
+    "sha256": "32eb7659bd493461a32e4152d538a683cc1c7ad5b04be372b62cae343945cc68",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "audacity",
+    "name": "Audacity",
+    "file": "assets/apps/audacity.png",
+    "source": "https://dl.flathub.org/media/org/audacityteam/Audacity/0ad4a24524b6c06220649dc83a08ae81/icons/128x128/org.audacityteam.Audacity.png",
+    "evidence": "https://flathub.org/api/v2/appstream/org.audacityteam.Audacity",
+    "publisher": "Muse Group",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 11876,
+    "sha256": "ba94959aa3f5db2db7de947472500c39b66fbcb441b462eb7ceda04896250987",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "handbrake",
+    "name": "HandBrake",
+    "file": "assets/apps/handbrake.png",
+    "source": "https://dl.flathub.org/media/fr/handbrake/ghb/ba64e7a37b2b3270d6065fdca313dfa3/icons/128x128/fr.handbrake.ghb.png",
+    "evidence": "https://flathub.org/api/v2/appstream/fr.handbrake.ghb",
+    "publisher": "HandBrake Team",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 26834,
+    "sha256": "71f7af3fab4fb1d19549e0aebc25056eee3a2a7792324040e1978219193282ef",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "kdenlive",
+    "name": "Kdenlive",
+    "file": "assets/apps/kdenlive.png",
+    "source": "https://dl.flathub.org/media/org/kde/kdenlive.desktop/43ea1daa3a961b305292f8cd7ccae60f/icons/128x128/org.kde.kdenlive.desktop.png",
+    "evidence": "https://flathub.org/api/v2/appstream/org.kde.kdenlive",
+    "publisher": "KDE",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 2185,
+    "sha256": "031813dc85a8826fa762b989fa45aa6e26c412666c329fa6215095696d5e8848",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "shotcut",
+    "name": "Shotcut",
+    "file": "assets/apps/shotcut.png",
+    "source": "https://dl.flathub.org/media/org/shotcut/Shotcut/6740996b9caf645b4d2d71211d68fd3f/icons/128x128/org.shotcut.Shotcut.png",
+    "evidence": "https://flathub.org/api/v2/appstream/org.shotcut.Shotcut",
+    "publisher": "Meltytech, LLC",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 4423,
+    "sha256": "186776f2dd2e493c64d41e98c02c40b50ad01e31cb4fc59e4d2e6d2452092585",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "openshot",
+    "name": "OpenShot Video Editor",
+    "file": "assets/apps/openshot.png",
+    "source": "https://dl.flathub.org/media/org/openshot/OpenShot/70e490a97108be7b86e11ffcf7674bfa/icons/128x128/org.openshot.OpenShot.png",
+    "evidence": "https://flathub.org/api/v2/appstream/org.openshot.OpenShot",
+    "publisher": "OpenShot Studios, LLC",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 19443,
+    "sha256": "d80e024338b0a46fb21b94f608cce0101e044cc79a22bd11e8ea0c17c206e946",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "aimp",
+    "name": "AIMP",
+    "file": "assets/apps/aimp.png",
+    "source": "https://aimp.ru/favicon.ico",
+    "evidence": "https://www.aimp.ru/favicon.ico",
+    "publisher": "aimp.ru",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      64,
+      64
+    ],
+    "bytes": 6708,
+    "sha256": "a915ad22a7b536832eeeb7b16b88cb3367f9993a4f5546fcc904f11a22bc88fe",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "foobar2000",
+    "name": "foobar2000",
+    "file": "assets/apps/foobar2000.png",
+    "source": "https://www.foobar2000.org/favicon.ico",
+    "evidence": "https://www.foobar2000.org/favicon.ico",
+    "publisher": "www.foobar2000.org",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      32,
+      32
+    ],
+    "bytes": 1110,
+    "sha256": "271eced4c20b76bd732f3760a81594a10f1cfcfbe2245756c78bc6b9afd65208",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "jellyfin",
+    "name": "Jellyfin Media Player",
+    "file": "assets/apps/jellyfin.png",
+    "source": "https://dl.flathub.org/media/com/github/iwalton3.jellyfin-media-player/47b6cb3fd0fbfa480973ac46e94feb76/icons/128x128/com.github.iwalton3.jellyfin-media-player.png",
+    "evidence": "https://flathub.org/api/v2/appstream/com.github.iwalton3.jellyfin-media-player",
+    "publisher": "Izzie Walton",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 8632,
+    "sha256": "757cacceac1b4b3ded9c297274877236a12e1c5652f42df1e8410c46d7e0f03b",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "stremio",
+    "name": "Stremio",
+    "file": "assets/apps/stremio.png",
+    "source": "https://dl.flathub.org/media/com/stremio/Stremio/70953104fee307679e8ff5ff84dc3886/icons/128x128/com.stremio.Stremio.png",
+    "evidence": "https://flathub.org/api/v2/appstream/com.stremio.Stremio",
+    "publisher": "Stremio",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 3296,
+    "sha256": "280bcf7558c2ce4097946eb6b39d9ca8a79130746ae98f219c5496627a47ed4e",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "sublime-text",
+    "name": "Sublime Text",
+    "file": "assets/apps/sublime-text.png",
+    "source": "https://dl.flathub.org/repo/appstream/x86_64/icons/128x128/com.sublimetext.three.png",
+    "evidence": "https://flathub.org/api/v2/appstream/com.sublimetext.three",
+    "publisher": "Sublime HQ Pty Ltd",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 7649,
+    "sha256": "5607e8f04cee6879e60565d31f002b9ae4bce6d2e2a075d762f849ec64473e2a",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "zed",
+    "name": "Zed",
+    "file": "assets/apps/zed.png",
+    "source": "https://dl.flathub.org/media/dev/zed/Zed/fb2b92278424f25a17c9abb63f81646d/icons/128x128/dev.zed.Zed.png",
+    "evidence": "https://flathub.org/api/v2/appstream/dev.zed.Zed",
+    "publisher": "Zed Industries, Inc.",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 14733,
+    "sha256": "0b1cf36aaa767c3e3e2ba518a35bccbb6a366a1f76725414dad5f50560c2d4e1",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "cursor",
+    "name": "Cursor",
+    "file": "assets/apps/cursor.png",
+    "source": "https://cursor.com/marketing-static/icon-192x192-light.png",
+    "evidence": "https://cursor.com/",
+    "publisher": "Anysphere",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 8704,
+    "sha256": "31e60e6452c4223c3fc1958d4b598ad8e6d3d0c6121582802e24aba4bff5b0b8",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "vscodium",
+    "name": "VSCodium",
+    "file": "assets/apps/vscodium.png",
+    "source": "https://dl.flathub.org/media/com/vscodium/codium/e0a5c354f394516c7d99300ed5e4fd4a/icons/128x128/com.vscodium.codium.png",
+    "evidence": "https://flathub.org/api/v2/appstream/com.vscodium.codium",
+    "publisher": "The VSCodium team",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 8067,
+    "sha256": "d05da62d4130bd02c258ecd9fbf2c7974db6444d4727e515a8788ebb878b4a8a",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "android-studio",
+    "name": "Android Studio",
+    "file": "assets/apps/android-studio.png",
+    "source": "https://dl.flathub.org/media/com/google/AndroidStudio/a8ef9ddd3682ccf805abe6597961544b/icons/128x128/com.google.AndroidStudio.png",
+    "evidence": "https://flathub.org/api/v2/appstream/com.google.AndroidStudio",
+    "publisher": "Android Open Source Project",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 6504,
+    "sha256": "15a6b5e3b9d7e330b93d884266ca268af897fae57c467c04ba91e1e8d383d6ec",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "intellij-idea",
+    "name": "IntelliJ IDEA OSS",
+    "file": "assets/apps/intellij-idea.png",
+    "source": "https://dl.flathub.org/media/com/jetbrains/IntelliJ-IDEA-Community/86405ddb6afc35458bb1c2f4474cca56/icons/128x128/com.jetbrains.IntelliJ-IDEA-Community.png",
+    "evidence": "https://flathub.org/api/v2/appstream/com.jetbrains.IntelliJ-IDEA-Community",
+    "publisher": "JetBrains s.r.o.",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 3851,
+    "sha256": "e50ac8172da36e23835fdd66bea3b63d882a07ebd269cde2fc188a494cc0077a",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "pycharm",
+    "name": "PyCharm OSS",
+    "file": "assets/apps/pycharm.png",
+    "source": "https://dl.flathub.org/media/com/jetbrains/PyCharm-Community/292f49e41fc04ecb9759c5dc6b4873d6/icons/128x128/com.jetbrains.PyCharm-Community.png",
+    "evidence": "https://flathub.org/api/v2/appstream/com.jetbrains.PyCharm-Community",
+    "publisher": "JetBrains s.r.o.",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 4359,
+    "sha256": "749669f20a6055ec042cd4c1d3d8efd771f59baf6ffe67bb68909298fda82d34",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "postman",
+    "name": "Postman",
+    "file": "assets/apps/postman.png",
+    "source": "https://dl.flathub.org/media/com/getpostman/Postman/4289a02867ac7485406d9c64f155aba3/icons/128x128/com.getpostman.Postman.png",
+    "evidence": "https://flathub.org/api/v2/appstream/com.getpostman.Postman",
+    "publisher": "Postman Inc.",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 5415,
+    "sha256": "f747501f538daeb9dae75db50db15d72b86883ac71505038df5b38c9dde318b3",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "insomnia",
+    "name": "Insomnia",
+    "file": "assets/apps/insomnia.png",
+    "source": "https://dl.flathub.org/media/rest/insomnia/Insomnia/022bfa713b450b74d4f42f9e453dc497/icons/128x128/rest.insomnia.Insomnia.png",
+    "evidence": "https://flathub.org/api/v2/appstream/rest.insomnia.Insomnia",
+    "publisher": "Kong",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 12284,
+    "sha256": "358af53be9c8fea4938417323d58c8be7ae6d4b9dac18901747d1ac5cf2bc47e",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "dbeaver",
+    "name": "DBeaver Community",
+    "file": "assets/apps/dbeaver.png",
+    "source": "https://dl.flathub.org/media/io/dbeaver/DBeaverCommunity/330733fda5961c5b0eaa724ce7080977/icons/128x128/io.dbeaver.DBeaverCommunity.png",
+    "evidence": "https://flathub.org/api/v2/appstream/io.dbeaver.DBeaverCommunity",
+    "publisher": "DBeaver Corporation",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 8847,
+    "sha256": "d5124d87388eea1243d4351b9da85f88af55dec76186fd80d239731d11c8e700",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "sqlite-browser",
+    "name": "DB Browser for SQLite",
+    "file": "assets/apps/sqlite-browser.png",
+    "source": "https://dl.flathub.org/media/org/sqlitebrowser/sqlitebrowser/f936f43dea69ed8f0e3eeb8e936ac8d4/icons/128x128/org.sqlitebrowser.sqlitebrowser.png",
+    "evidence": "https://flathub.org/api/v2/appstream/org.sqlitebrowser.sqlitebrowser",
+    "publisher": "DB Browser for SQLite developers",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 7447,
+    "sha256": "e568a03b6c0de5f520f1a24e67032d4ae926491b0c5fade339e2c47591419223",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "putty",
+    "name": "PuTTY",
+    "file": "assets/apps/putty.png",
+    "source": "https://dl.flathub.org/media/uk/org/greenend.chiark.sgtatham.putty/a7bcf9749d18ff35f9923db73bd20ab7/icons/128x128/uk.org.greenend.chiark.sgtatham.putty.png",
+    "evidence": "https://flathub.org/api/v2/appstream/uk.org.greenend.chiark.sgtatham.putty",
+    "publisher": "Simon Tatham",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 4768,
+    "sha256": "51be4482837c2ce786a4dbe138dcab6d025bf847ba01d43bf828b38526ec0fac",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "winscp",
+    "name": "WinSCP",
+    "file": "assets/apps/winscp.png",
+    "source": "https://winscp.net/favicon.ico",
+    "evidence": "https://winscp.net/favicon.ico",
+    "publisher": "winscp.net",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      64,
+      64
+    ],
+    "bytes": 2690,
+    "sha256": "66b75fe40bd5417e5c1a03ed8e0a42b7d485de72729a258aa295d2a2cc3a813c",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "filezilla",
+    "name": "FileZilla",
+    "file": "assets/apps/filezilla.png",
+    "source": "https://dl.flathub.org/media/org/filezillaproject/Filezilla/cee225ea5a65356b354ee4a9bcdcc522/icons/128x128/org.filezillaproject.Filezilla.png",
+    "evidence": "https://flathub.org/api/v2/appstream/org.filezillaproject.Filezilla",
+    "publisher": "Tim Kosse",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 5079,
+    "sha256": "51f585dd2229e86c3b567039749536def262bb3929d3e19043d9cb477e98f49d",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "windows-terminal",
+    "name": "Windows Terminal",
+    "file": "assets/apps/windows-terminal.png",
+    "source": "https://raw.githubusercontent.com/microsoft/terminal/main/res/terminal.ico",
+    "evidence": "https://raw.githubusercontent.com/microsoft/terminal/main/res/terminal.ico",
+    "publisher": "raw.githubusercontent.com",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 4315,
+    "sha256": "e03a540dd668450b2ec5f0db83898ab0bb6fddffb2b6b1b20a49a1c74977ccf3",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "rufus",
+    "name": "Rufus",
+    "file": "assets/apps/rufus.png",
+    "source": "https://rufus.ie/pics/rufus-128.png",
+    "evidence": "https://rufus.ie/pics/rufus-128.png",
+    "publisher": "rufus.ie",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 12523,
+    "sha256": "5a48e83104817a76b4be052827d3d456f0b1715c02c7ea584f28dafab4d9b029",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "balena-etcher",
+    "name": "balenaEtcher",
+    "file": "assets/apps/balena-etcher.png",
+    "source": "https://raw.githubusercontent.com/balena-io/etcher/HEAD/assets/iconset/128x128.png",
+    "evidence": "https://github.com/balena-io/etcher/blob/HEAD/assets/iconset/128x128.png",
+    "publisher": "balena",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 3144,
+    "sha256": "6b577cf123eddc2405fa8f99d2eb0b1167749c7f83152841496620668c10149f",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "ventoy",
+    "name": "Ventoy",
+    "file": "assets/apps/ventoy.png",
+    "source": "https://raw.githubusercontent.com/ventoy/Ventoy/HEAD/ICON/logo_128.png",
+    "evidence": "https://github.com/ventoy/Ventoy/blob/HEAD/ICON/logo_128.png",
+    "publisher": "Ventoy",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 25993,
+    "sha256": "bcbecadb00e95cf60580ad6e071f2dcaf4f2c150d61cfd812d96a225c055dd5c",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "peazip",
+    "name": "PeaZip",
+    "file": "assets/apps/peazip.png",
+    "source": "https://dl.flathub.org/media/io/github/peazip.PeaZip/192dca837fbb6728cd0ddb879c74b295/icons/128x128/io.github.peazip.PeaZip.png",
+    "evidence": "https://flathub.org/api/v2/appstream/io.github.peazip.PeaZip",
+    "publisher": "Giorgio Tani",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 9946,
+    "sha256": "c73c6b130eb1faf20ae53ffc9f3f9c149287bbee83028261aa5bb7d76c930273",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "nanazip",
+    "name": "NanaZip",
+    "file": "assets/apps/nanazip.png",
+    "source": "https://raw.githubusercontent.com/M2Team/NanaZip/HEAD/Assets/OriginalAssets/NanaZip/Standard/Standard_128.png",
+    "evidence": "https://github.com/M2Team/NanaZip/blob/HEAD/Assets/OriginalAssets/NanaZip/Standard/Standard_128.png",
+    "publisher": "M2-Team",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 13057,
+    "sha256": "b05a45080b693b263750043f950d5fabe80a38cfa94b51f5432288ba75cf0e2d",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "bulk-crap-uninstaller",
+    "name": "Bulk Crap Uninstaller",
+    "file": "assets/apps/bulk-crap-uninstaller.png",
+    "source": "https://raw.githubusercontent.com/Klocman/Bulk-Crap-Uninstaller/HEAD/source/BulkCrapUninstaller/Resources/logo.ico",
+    "evidence": "https://github.com/Klocman/Bulk-Crap-Uninstaller/blob/HEAD/source/BulkCrapUninstaller/Resources/logo.ico",
+    "publisher": "Klocman",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 6852,
+    "sha256": "9bfd679379ec44b69d653402ed145894d566158f539ba4459e77d9c1b9446779",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "unigetui",
+    "name": "UniGetUI",
+    "file": "assets/apps/unigetui.png",
+    "source": "https://raw.githubusercontent.com/marticliment/UniGetUI/HEAD/media/Icon%20sizes/128.png",
+    "evidence": "https://github.com/marticliment/UniGetUI/blob/HEAD/media/Icon%20sizes/128.png",
+    "publisher": "Martí Climent / Devolutions",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 4410,
+    "sha256": "da18b32a971470d4e35e55d7228b40d81719726757c514cb274f71010a72e282",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "hwinfo",
+    "name": "HWiNFO",
+    "file": "assets/apps/hwinfo.png",
+    "source": "https://www.hwinfo.com/favicon.ico",
+    "evidence": "https://www.hwinfo.com/favicon.ico",
+    "publisher": "www.hwinfo.com",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 4682,
+    "sha256": "a1362647a89f106363486aadedd84258b186b46527cd53a5f134eab6039966ff",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "wiztree",
+    "name": "WizTree",
+    "file": "assets/apps/wiztree.png",
+    "source": "https://diskanalyzer.com/favicon.ico",
+    "evidence": "https://diskanalyzer.com/favicon.ico",
+    "publisher": "diskanalyzer.com",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      48,
+      48
+    ],
+    "bytes": 2425,
+    "sha256": "f65ef850b941109c8798c24ee986c7e5f992e663dc30668041baa7fbb501a7c8",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "freefilesync",
+    "name": "FreeFileSync",
+    "file": "assets/apps/freefilesync.png",
+    "source": "https://dl.flathub.org/media/org/freefilesync/FreeFileSync.desktop/5e8a7d6dbb8be5e2f305b684d0e9470d/icons/128x128/org.freefilesync.FreeFileSync.desktop.png",
+    "evidence": "https://flathub.org/api/v2/appstream/org.freefilesync.FreeFileSync",
+    "publisher": "Zenju",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 12008,
+    "sha256": "2bdd99be2842cdf2fb6e099a30f5c3b33e44dfba2501e30f0f96ac35dea26090",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "localsend",
+    "name": "LocalSend",
+    "file": "assets/apps/localsend.png",
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ef/88/39/ef88398c-00e7-8733-37bb-4aacb1f9043d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/128x128bb.png",
+    "evidence": "https://itunes.apple.com/lookup?id=1661733229",
+    "publisher": "Tien Do Nam",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 5010,
+    "sha256": "6e52c1160e913c69489f899ec4d6c67d80d815be5a72144143cf2f5fb949a97e",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "kde-connect",
+    "name": "KDE Connect",
+    "file": "assets/apps/kde-connect.png",
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/aa/74/fb/aa74fb65-ca15-415b-87c3-73b805f6c84a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/128x128bb.png",
+    "evidence": "https://itunes.apple.com/lookup?id=1580245991",
+    "publisher": "K Desktop Environment e.V.",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 5428,
+    "sha256": "3cdfcc900ca039d081428a2de8b53a53a43a15a22b2fe085e9c8be6d8ad083fb",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "rustdesk",
+    "name": "RustDesk",
+    "file": "assets/apps/rustdesk.png",
+    "source": "https://dl.flathub.org/media/com/rustdesk/RustDesk/917d7582a23a88fdc68380ea4fa546df/icons/128x128/com.rustdesk.RustDesk.png",
+    "evidence": "https://flathub.org/api/v2/appstream/com.rustdesk.RustDesk",
+    "publisher": "RustDesk",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 7632,
+    "sha256": "550d349c50cf46029391d0d54ac9f4f9c3bee95df3ab190bd21ac26730bf83a5",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "espanso",
+    "name": "Espanso",
+    "file": "assets/apps/espanso.png",
+    "source": "https://espanso.org/img/favicon.ico",
+    "evidence": "https://espanso.org/",
+    "publisher": "espanso.org",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      48,
+      48
+    ],
+    "bytes": 2898,
+    "sha256": "fbe3b020e64d48f74a1a2cc770e71af44ad7c1f09346b8d67ea2919284aa92df",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "keepassxc",
+    "name": "KeePassXC",
+    "file": "assets/apps/keepassxc.png",
+    "source": "https://dl.flathub.org/media/org/keepassxc/KeePassXC.desktop/8703bd4e659abcb1dac1d6646881bb00/icons/128x128/org.keepassxc.KeePassXC.desktop.png",
+    "evidence": "https://flathub.org/api/v2/appstream/org.keepassxc.KeePassXC",
+    "publisher": "KeePassXC Team",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 13888,
+    "sha256": "d9e7ef3ebef435ac261a0bececd90a3ab2025f6a4a6ada7f5b66666a7454c16c",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "veracrypt",
+    "name": "VeraCrypt",
+    "file": "assets/apps/veracrypt.png",
+    "source": "https://veracrypt.io//favicon.ico",
+    "evidence": "https://www.veracrypt.fr/favicon.ico",
+    "publisher": "veracrypt.io",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      48,
+      48
+    ],
+    "bytes": 1821,
+    "sha256": "a359ad1b24f0b6d35a094e7c10ba11769331d2513f889f653b8893e1bc593bca",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "cryptomator",
+    "name": "Cryptomator",
+    "file": "assets/apps/cryptomator.png",
+    "source": "https://dl.flathub.org/media/org/cryptomator/Cryptomator/7c6fc528b9a91a7ec63c915b9dcf1fd9/icons/128x128/org.cryptomator.Cryptomator.png",
+    "evidence": "https://flathub.org/api/v2/appstream/org.cryptomator.Cryptomator",
+    "publisher": "Skymatic GmbH",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 8463,
+    "sha256": "cd7cfcdd35766c22d07ad840ebf82f22ddb630f8ab4660f2c25060b02189ef02",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "heroic",
+    "name": "Heroic",
+    "file": "assets/apps/heroic.png",
+    "source": "https://dl.flathub.org/media/com/heroicgameslauncher/hgl/086b2f476c35a2b036fbad1b19d7a285/icons/128x128/com.heroicgameslauncher.hgl.png",
+    "evidence": "https://flathub.org/api/v2/appstream/com.heroicgameslauncher.hgl",
+    "publisher": "Heroic Games Launcher",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 7606,
+    "sha256": "b27406098cfb5e8bbf01dd631dd2169cee26aedafe46b1bbd2e58951da9fd4df",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "lutris",
+    "name": "Lutris",
+    "file": "assets/apps/lutris.png",
+    "source": "https://dl.flathub.org/media/net/lutris/Lutris/ef38bc8331f9102f611cc71700cf5770/icons/128x128/net.lutris.Lutris.png",
+    "evidence": "https://flathub.org/api/v2/appstream/net.lutris.Lutris",
+    "publisher": "Lutris Team",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 8587,
+    "sha256": "98e9c6b1c24541f27ecb1314b0946c12c559e61398353f4b6e66823093486369",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "playnite",
+    "name": "Playnite",
+    "file": "assets/apps/playnite.png",
+    "source": "https://playnite.link/favicon.ico",
+    "evidence": "https://playnite.link/favicon.ico",
+    "publisher": "playnite.link",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      48,
+      48
+    ],
+    "bytes": 1810,
+    "sha256": "70212fafb84118f8a7416dc053b36b647ef37747228c7285daf718ef4ba41df8",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "prism-launcher",
+    "name": "Prism Launcher",
+    "file": "assets/apps/prism-launcher.png",
+    "source": "https://dl.flathub.org/media/org/prismlauncher/PrismLauncher/61a6268120825540bced2adcb8e6b734/icons/128x128/org.prismlauncher.PrismLauncher.png",
+    "evidence": "https://flathub.org/api/v2/appstream/org.prismlauncher.PrismLauncher",
+    "publisher": "Prism Launcher Contributors",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 6786,
+    "sha256": "c841467bfc04891fa5794883d1aa802e07bac4eac023a329d5d48e8df29c3da5",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "itch",
+    "name": "itch",
+    "file": "assets/apps/itch.png",
+    "source": "https://dl.flathub.org/media/io/itch/itch/f13c38f71c2d4518b0f33d8ef5350f5a/icons/128x128/io.itch.itch.png",
+    "evidence": "https://flathub.org/api/v2/appstream/io.itch.itch",
+    "publisher": "itch.io",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 3380,
+    "sha256": "129fa13f37578db961c55cf0a8e626e2389228092e68261cab9359b94c993452",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "ubisoft-connect",
+    "name": "Ubisoft Connect",
+    "file": "assets/apps/ubisoft-connect.png",
+    "source": "https://static-dm.ubisoft.com/ubisoft/prod/favicon-152x152.png",
+    "evidence": "https://www.ubisoft.com/en-us/ubisoft-connect",
+    "publisher": "static-dm.ubisoft.com",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 20083,
+    "sha256": "e9d7ed9634304d8b55f10a2c07fb962d832e0984a17af0e46e8180c76431b542",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "calibre",
+    "name": "calibre",
+    "file": "assets/apps/calibre.png",
+    "source": "https://dl.flathub.org/media/com/calibre_ebook/calibre/2ac083fe30ac8e892f25412b0f652fca/icons/128x128/com.calibre_ebook.calibre.png",
+    "evidence": "https://flathub.org/api/v2/appstream/com.calibre_ebook.calibre",
+    "publisher": "Kovid Goyal",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 7608,
+    "sha256": "36c4add8f74597d363068d0494caf58ca4d7d5bcf8270edec6fcf9e52538ab1d",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "zotero",
+    "name": "Zotero",
+    "file": "assets/apps/zotero.png",
+    "source": "https://dl.flathub.org/media/org/zotero/Zotero/d97a75b97ab9d6647adb4172328c0da3/icons/128x128/org.zotero.Zotero.png",
+    "evidence": "https://flathub.org/api/v2/appstream/org.zotero.Zotero",
+    "publisher": "Corporation for Digital Scholarship",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 4751,
+    "sha256": "8224cf712032cbf7541bc7a0f253ccc3fe0906ab5da9d65be03728205d1300b3",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "anki",
+    "name": "Anki",
+    "file": "assets/apps/anki.png",
+    "source": "https://dl.flathub.org/media/net/ankiweb/Anki/844887dbd05a52ecf890ddd79317b1ff/icons/128x128/net.ankiweb.Anki.png",
+    "evidence": "https://flathub.org/api/v2/appstream/net.ankiweb.Anki",
+    "publisher": "Damien Elmes",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 7758,
+    "sha256": "0378a85cfb3888ded7e52c2353ef4818be0f05bb425a3ba20d3b6c53d23c74fb",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "sumatrapdf",
+    "name": "SumatraPDF",
+    "file": "assets/apps/sumatrapdf.png",
+    "source": "https://www.sumatrapdfreader.org/favicon.ico",
+    "evidence": "https://www.sumatrapdfreader.org/favicon.ico",
+    "publisher": "www.sumatrapdfreader.org",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      48,
+      48
+    ],
+    "bytes": 3064,
+    "sha256": "29ba69801220e4201b7d456abe87b9e64a0cdf3573f8bb4455832aa1ed24f150",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "pdfsam",
+    "name": "PDFsam Basic",
+    "file": "assets/apps/pdfsam.png",
+    "source": "https://pdfsam.org/icns/apple-touch-icon-180x180.png",
+    "evidence": "https://pdfsam.org/",
+    "publisher": "pdfsam.org",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 17619,
+    "sha256": "f01d84e5226dc2d18277b2d055b24c50c39ba77502bf550fc711be456dc283cf",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "pdf24",
+    "name": "PDF24 Creator",
+    "file": "assets/apps/pdf24.png",
+    "source": "https://tools.pdf24.org/favicon.ico",
+    "evidence": "https://tools.pdf24.org/favicon.ico",
+    "publisher": "tools.pdf24.org",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 7845,
+    "sha256": "3cb1936e937849a9d55179414f4698eb9ad2fdb64cc5a614ec4d6a5a2a35203f",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "thunderbird",
+    "name": "Thunderbird",
+    "file": "assets/apps/thunderbird.png",
+    "source": "https://dl.flathub.org/media/icons/128x128/org.mozilla.Thunderbird.png",
+    "evidence": "https://flathub.org/api/v2/appstream/org.mozilla.Thunderbird",
+    "publisher": "MZLA Technologies, part of the Mozilla Foundation",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 12819,
+    "sha256": "e67424198d29dcfb0bac4166fc28109facda5fda4c65762f9fe292fdf5bf5bc0",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "bruno",
+    "name": "Bruno",
+    "file": "assets/apps/bruno.png",
+    "source": "https://dl.flathub.org/media/com/usebruno/Bruno/85e912642ffa669e17f176926c671c1d/icons/128x128/com.usebruno.Bruno.png",
+    "evidence": "https://flathub.org/api/v2/appstream/com.usebruno.Bruno",
+    "publisher": "Bruno",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 11854,
+    "sha256": "11f1bf63a980df618d0b6197bc004013aed7ad1f497c5e1c683ce7eb99784967",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "revo-uninstaller",
+    "name": "Revo Uninstaller",
+    "file": "assets/apps/revo-uninstaller.png",
+    "source": "https://www.revouninstaller.com/favicon.ico",
+    "evidence": "https://www.revouninstaller.com/favicon.ico",
+    "publisher": "www.revouninstaller.com",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      24,
+      24
+    ],
+    "bytes": 1844,
+    "sha256": "d23ae6304f893980f04eab9d71640eba9e47fe614e56043931c49cd1008ba081",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "powershell",
+    "name": "PowerShell",
+    "file": "assets/apps/powershell.png",
+    "source": "https://raw.githubusercontent.com/PowerShell/PowerShell/HEAD/assets/Square150x150Logo.png",
+    "evidence": "https://github.com/PowerShell/PowerShell/blob/HEAD/assets/Square150x150Logo.png",
+    "publisher": "Microsoft",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 12208,
+    "sha256": "66b0e5c37f00502dc70cbace5d28904f2a5208cce9d31b6cdbe563291fc58f7a",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "autohotkey",
+    "name": "AutoHotkey",
+    "file": "assets/apps/autohotkey.png",
+    "source": "https://raw.githubusercontent.com/AutoHotkey/AutoHotkey/HEAD/source/resources/icon_main.ico",
+    "evidence": "https://github.com/AutoHotkey/AutoHotkey/blob/HEAD/source/resources/icon_main.ico",
+    "publisher": "AutoHotkey Foundation",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 6139,
+    "sha256": "d30ef8195cd780c3ce470b2388c1ef16ca3413a16807195ba81808ade352bc41",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "youtube",
+    "name": "YouTube",
+    "file": "assets/apps/youtube.png",
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/14/ce/45/14ce45d8-5ca6-1dfa-c4a5-4660061cf213/logo_youtube_2024_q4_color-0-0-1x_U007emarketing-0-0-0-7-0-0-0-85-220.png/128x128bb.png",
+    "evidence": "https://itunes.apple.com/lookup?id=544007664",
+    "publisher": "Google LLC",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 2312,
+    "sha256": "e60f152ee2f6f7cff9a664d0e5a4741d6f5e49626013ac9240a037e59ccf45d5",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "youtube-music",
+    "name": "YouTube Music",
+    "file": "assets/apps/youtube-music.png",
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/07/d7/d9/07d7d96b-66e4-3e57-5a8c-158204e8fe21/logo_youtube_music_2024_q4_color-0-0-1x_U007emarketing-0-0-0-7-0-0-0-85-220.png/128x128bb.png",
+    "evidence": "https://itunes.apple.com/lookup?id=1017492454",
+    "publisher": "Google LLC",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 4516,
+    "sha256": "f8bfece54a835f26e2c6b2dc19e0fb935ef0692684417a14a6b711a0fce3bde5",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "google-photos",
+    "name": "Google Photos",
+    "file": "assets/apps/google-photos.png",
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c4/2a/2a/c42a2a90-09e5-9b6f-3364-6e1cc636dcfb/Photos-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-0-85-220.png/128x128bb.png",
+    "evidence": "https://itunes.apple.com/lookup?id=962194608",
+    "publisher": "Google LLC",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 9249,
+    "sha256": "888b74696ba8af5dc0446c43f2a619b8e66856873a3bc0f63a589321edb00a8e",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "google-drive",
+    "name": "Google Drive",
+    "file": "assets/apps/google-drive.png",
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7c/33/fd/7c33fd8a-ca02-0ecc-331b-facb6af758e3/drive_2026_ios-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-0-85-220.png/128x128bb.png",
+    "evidence": "https://itunes.apple.com/lookup?id=507874739",
+    "publisher": "Google LLC",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 6970,
+    "sha256": "64a9e8473b1b784be97db538ea9fa0853b1838242d5e48df84bb613221040056",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "google-maps",
+    "name": "Google Maps",
+    "file": "assets/apps/google-maps.png",
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/39/61/ff/3961fff5-0331-2f4e-9c90-b28d30998f69/maps_2025-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-0-85-220.png/128x128bb.png",
+    "evidence": "https://itunes.apple.com/lookup?id=585027354",
+    "publisher": "Google LLC",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 12210,
+    "sha256": "437ed5653ed9431a36e358434664d1dc5bd00647c10edca9f07bbca5fb7e5d3b",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "waze",
+    "name": "Waze",
+    "file": "assets/apps/waze.png",
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a3/68/17/a3681758-89a1-ff11-d803-eccad4c64c49/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/128x128bb.png",
+    "evidence": "https://itunes.apple.com/lookup?id=323229106",
+    "publisher": "waze",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 4890,
+    "sha256": "04bb863fc80edcc760cae54a1e1a8ab2a2557bacf44d6fae45dcd6e784b18c46",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "google-translate",
+    "name": "Google Translate",
+    "file": "assets/apps/google-translate.png",
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5f/d6/d8/5fd6d8c9-abbe-95a5-0f95-8d41e19f8cfd/TranslateApp-0-0-1x_U007epad-0-0-0-1-0-0-0-85-220.png/128x128bb.png",
+    "evidence": "https://itunes.apple.com/lookup?id=414706506",
+    "publisher": "Google LLC",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 11937,
+    "sha256": "1ed4716c1563ae231472152fd96f31504a750015ff2a382b95610f18f7086ffc",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "google-keep",
+    "name": "Google Keep",
+    "file": "assets/apps/google-keep.png",
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a2/7b/aa/a27baabb-275b-6386-5736-b1973d3bf172/keep_2026_ios-0-0-1x_U007epad-0-0-0-1-0-0-0-85-220.png/128x128bb.png",
+    "evidence": "https://itunes.apple.com/lookup?id=1029207872",
+    "publisher": "Google LLC",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 9383,
+    "sha256": "0363e5474ec081801c8c26335ca4f1417283e5b1b8619f3b4b9a2967459cf52e",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "google-calendar",
+    "name": "Google Calendar",
+    "file": "assets/apps/google-calendar.png",
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b3/ea/51/b3ea5177-943c-ba08-3644-f3768385d41a/calendar_2026_ios-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-0-85-220.png/128x128bb.png",
+    "evidence": "https://itunes.apple.com/lookup?id=909319292",
+    "publisher": "Google LLC",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 6696,
+    "sha256": "967e7e4fb3e79094486b6efc45619428c220b2b5bbcf4aa29ba2f7233f5b25cf",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "google-docs",
+    "name": "Google Docs",
+    "file": "assets/apps/google-docs.png",
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/01/cf/91/01cf91b0-d073-a873-c3b6-98177adcddf5/docs_2026_ios-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-0-85-220.png/128x128bb.png",
+    "evidence": "https://itunes.apple.com/lookup?id=842842640",
+    "publisher": "Google LLC",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 4557,
+    "sha256": "16a2f7ff3f946bac4445cdc85a9c969da49b7b46a142ce951dac7471f46526e5",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "google-sheets",
+    "name": "Google Sheets",
+    "file": "assets/apps/google-sheets.png",
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/75/ba/f3/75baf3c6-370e-5de8-b014-078ff7f0e3e8/sheets_2026q3_ios-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-0-85-220.png/128x128bb.png",
+    "evidence": "https://itunes.apple.com/lookup?id=842849113",
+    "publisher": "Google LLC",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 5070,
+    "sha256": "e2ab245d1bec97c50fd5f68c14b6ec204fe17a723fbc99c3d82688e102f8d1fd",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "google-slides",
+    "name": "Google Slides",
+    "file": "assets/apps/google-slides.png",
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/70/e9/c2/70e9c2e7-1957-8091-a280-0d46b9a9f977/slides_2026_ios-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-0-85-220.png/128x128bb.png",
+    "evidence": "https://itunes.apple.com/lookup?id=879478102",
+    "publisher": "Google LLC",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 4911,
+    "sha256": "cfe2d572c0a2220929e1c4623358b50f21e9283a3ec84882e227736d1c78cf85",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "gmail",
+    "name": "Gmail",
+    "file": "assets/apps/gmail.png",
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a3/13/c7/a313c76e-dec3-2413-d9a4-2afa5e56dedc/gmail_2026_ios-0-0-1x_U007epad-0-0-0-1-0-0-0-0-85-220.png/128x128bb.png",
+    "evidence": "https://itunes.apple.com/lookup?id=422689480",
+    "publisher": "Google LLC",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 8937,
+    "sha256": "dfb67d8ccd36a1454e8626eff7eecec3cb08e97a0de104b7e9304c6b225b68ca",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "google-meet",
+    "name": "Google Meet",
+    "file": "assets/apps/google-meet.png",
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5c/e2/ee/5ce2eeec-030a-d219-1f46-32b89486dbcb/meet_2026_ios-0-0-1x_U007epad-0-0-0-1-0-0-0-85-220.png/128x128bb.png",
+    "evidence": "https://itunes.apple.com/lookup?id=1096918571",
+    "publisher": "Google LLC",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 8250,
+    "sha256": "299a69dc14cdfc128c947045bf43946294a66c27b9ccfa225e158c5ae0057978",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "google-earth",
+    "name": "Google Earth",
+    "file": "assets/apps/google-earth.png",
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8c/15/2f/8c152fc8-90e3-e739-f548-3bb46e3c328c/logo_earth_color-0-0-1x_U007epad-0-0-0-1-0-0-0-85-220.png/128x128bb.png",
+    "evidence": "https://itunes.apple.com/lookup?id=293622097",
+    "publisher": "Google LLC",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 6049,
+    "sha256": "3a85f7e036ba619fac6f963ac277025b7f49b77b334e86387e47cc5ffb67f1c2",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "files-google",
+    "name": "Files by Google",
+    "file": "assets/apps/files-google.png",
+    "source": "https://play-lh.googleusercontent.com/cjyFg0ABFwOFdLf1GsCGRvOoAANqCnIsFCgwGe8g-FPVaQ5STxoqZAKQOph44Hlx-gO0GMx8AZC9AY1VUBiO=w128-h128-rw",
+    "evidence": "https://play.google.com/store/apps/details?id=com.google.android.apps.nbu.files&hl=en&gl=US",
+    "publisher": "Google LLC",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 4910,
+    "sha256": "01d5702f3f639c109bce09483f44a4433947b5a2e6d68b47ed598333c9c3004e",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "google-lens",
+    "name": "Google Lens",
+    "file": "assets/apps/google-lens.png",
+    "source": "https://play-lh.googleusercontent.com/kK7kVusKbtUcQJdL2EybMDDZWN0IVd4inFKi8nOaaNM6c_7oU-mKoHTbQReQ4ToH4_g3e_RIKt48I_DMq7kpfQ=w128-h128-rw",
+    "evidence": "https://play.google.com/store/apps/details?id=com.google.ar.lens&hl=en&gl=US",
+    "publisher": "Google LLC",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 2923,
+    "sha256": "52c58b433f27c5560af858352989942f15fd762784b80c59f1b0096ff82843da",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "outlook",
+    "name": "Microsoft Outlook",
+    "file": "assets/apps/outlook.png",
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6b/d3/13/6bd31325-8940-8adb-7293-cbe4af38072d/AppIcon-outlook.prod-0-0-1x_U007epad-0-1-0-0-0-85-220.png/128x128bb.png",
+    "evidence": "https://itunes.apple.com/lookup?id=951937596",
+    "publisher": "Microsoft Corporation",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 7898,
+    "sha256": "f50ab028650fddccd710ed7d73a2f0b307a4b13afeff9aaed571ddee6f691802",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "word",
+    "name": "Microsoft Word",
+    "file": "assets/apps/word.png",
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ef/b5/df/efb5df3e-39a8-e1fe-41f7-5e9f11fa1504/AppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-0-0-0-85-220.png/128x128bb.png",
+    "evidence": "https://itunes.apple.com/lookup?id=586447913",
+    "publisher": "Microsoft Corporation",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 12920,
+    "sha256": "dc9960ebcf7e00a5f729b46be73c73538e523d18542879496dbb8ff8e34f87ed",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "excel",
+    "name": "Microsoft Excel",
+    "file": "assets/apps/excel.png",
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/15/5a/ad/155aadef-2574-3ce0-e176-095a381922a6/AppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-0-0-0-85-220.png/128x128bb.png",
+    "evidence": "https://itunes.apple.com/lookup?id=586683407",
+    "publisher": "Microsoft Corporation",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 13644,
+    "sha256": "6c24f9864e80d0dcd08ab0aa7deb3ad3b536a68ece92618d419a919ca00343ca",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "powerpoint",
+    "name": "Microsoft PowerPoint",
+    "file": "assets/apps/powerpoint.png",
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3b/1f/b3/3b1fb3c8-570c-4927-0bfd-286e25ac5e82/AppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-0-0-0-85-220.png/128x128bb.png",
+    "evidence": "https://itunes.apple.com/lookup?id=586449534",
+    "publisher": "Microsoft Corporation",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 16489,
+    "sha256": "51fd4cf00822f3334e09094a45b69392bcbb6fd4efcaa63a8d19d210cc2eebe4",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "onedrive",
+    "name": "Microsoft OneDrive",
+    "file": "assets/apps/onedrive.png",
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3b/01/fe/3b01fe63-5660-9423-76fa-43380bd2b6b3/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/128x128bb.png",
+    "evidence": "https://itunes.apple.com/lookup?id=477537958",
+    "publisher": "Microsoft Corporation",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 6453,
+    "sha256": "5e3d5a19e8c2224a9afebc2a6033a9610d5572f2f6fc1d159ea38826301c63b6",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "onenote",
+    "name": "Microsoft OneNote",
+    "file": "assets/apps/onenote.png",
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f6/38/cd/f638cdbe-8fb7-4d0b-0959-0629cd44ffe5/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-0-0-0-85-220.png/128x128bb.png",
+    "evidence": "https://itunes.apple.com/lookup?id=410395246",
+    "publisher": "Microsoft Corporation",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 12808,
+    "sha256": "2fcec00ea06cb42edf7b851b3cbbd077afb257b04f7a7b45498068cb8e057aa2",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "microsoft-to-do",
+    "name": "Microsoft To Do",
+    "file": "assets/apps/microsoft-to-do.png",
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9e/bc/aa/9ebcaa4a-2f17-4969-fe08-8c251c08674e/To-Do-AppStore-0-1x_U007emarketing-0-11-0-sRGB-85-220-0.png/128x128bb.png",
+    "evidence": "https://itunes.apple.com/lookup?id=1212616790",
+    "publisher": "Microsoft Corporation",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 3586,
+    "sha256": "5bc6425c473fa654272f63a12de95dc98a9c85784d156130f58d5099527b82f9",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "microsoft-authenticator",
+    "name": "Microsoft Authenticator",
+    "file": "assets/apps/microsoft-authenticator.png",
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7b/9e/2c/7b9e2cc2-0b2f-2e9b-c686-cc4da73779ed/AppIcon-0-1x_U007emarketing-0-11-0-sRGB-85-220-0.png/128x128bb.png",
+    "evidence": "https://itunes.apple.com/lookup?id=983156458",
+    "publisher": "Microsoft Corporation",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 5706,
+    "sha256": "2f34fc30d8c2847975e699ce6b3d31408dfbd62eaddd755bcefd2af6a94462d9",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "google-authenticator",
+    "name": "Google Authenticator",
+    "file": "assets/apps/google-authenticator.png",
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fb/7b/3f/fb7b3ff2-af01-998e-3f1f-c82dc53b0dc2/app_icon-0-0-1x_U007epad-0-0-0-1-0-0-0-85-220.png/128x128bb.png",
+    "evidence": "https://itunes.apple.com/lookup?id=388497605",
+    "publisher": "Google LLC",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 4066,
+    "sha256": "2ce29570dec6387fb6e1b44f751762d7d8e82afa894a173cac6f9852fd87d3ae",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "2fas",
+    "name": "2FAS Auth",
+    "file": "assets/apps/2fas.png",
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/46/ef/6e/46ef6ec0-8307-4612-7555-41e3c8aa4214/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/128x128bb.png",
+    "evidence": "https://itunes.apple.com/lookup?id=1217793794",
+    "publisher": "Two Factor Authentication Service, Inc.",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 3114,
+    "sha256": "5f4362dc0483eb12dab790ca762a795d606b879c026dec2aa6c125ab56b9718b",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "authy",
+    "name": "Authy",
+    "file": "assets/apps/authy.png",
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/50/a5/88/50a58860-c32a-9cc1-845d-292d7a1b8dc6/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/128x128bb.png",
+    "evidence": "https://itunes.apple.com/lookup?id=494168017",
+    "publisher": "Authy Inc.",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 3617,
+    "sha256": "4484d435bed1fe0c043bff82d5fec84a249f0350ac3739037251dacd2d74c92e",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "aegis",
+    "name": "Aegis Authenticator",
+    "file": "assets/apps/aegis.png",
+    "source": "https://play-lh.googleusercontent.com/GhU7cN5VdtJP-mexJupSZoQdSnLeCXIymY1IaxnPS4VM-qD3bpH4Q63RJHblhrK1XWLR3zYLaUEUVt52cKFSOQ=w128-h128-rw",
+    "evidence": "https://play.google.com/store/apps/details?id=com.beemdevelopment.aegis&hl=en&gl=US",
+    "publisher": "Beem Development",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 7969,
+    "sha256": "d7010e2d3cd86a4ea8cf5f647029dad08a6342c1195843facdb8748ba39c2714",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "bitwarden",
+    "name": "Bitwarden",
+    "file": "assets/apps/bitwarden.png",
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7f/7a/e3/7f7ae3da-275c-afac-1311-e047618524c6/AppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.png/128x128bb.png",
+    "evidence": "https://itunes.apple.com/lookup?id=1137397744",
+    "publisher": "Bitwarden Inc",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 8969,
+    "sha256": "c3ca77d7d1257e9130688eb52357ed14bc09a2106db0a0b1626fe66cbc12910b",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "1password",
+    "name": "1Password",
+    "file": "assets/apps/1password.png",
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/32/86/4d/32864d15-d7db-8869-37dd-6f84c020d104/AppIcon-0-0-1x_U007epad-0-8-0-P3-85-220.png/128x128bb.png",
+    "evidence": "https://itunes.apple.com/lookup?id=1511601750",
+    "publisher": "AgileBits Inc.",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 19331,
+    "sha256": "d66833c1da7ed93dfe1a490ad8d928eabd6ac63b545176acaf1e181a4c6cce08",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "proton-pass",
+    "name": "Proton Pass",
+    "file": "assets/apps/proton-pass.png",
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e9/5d/09/e95d0931-2c06-112d-c1b7-ccb6d6609b53/AppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.png/128x128bb.png",
+    "evidence": "https://itunes.apple.com/lookup?id=6443490629",
+    "publisher": "Proton AG",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 8921,
+    "sha256": "a0d254518b207c974924dd42324a76c85c3deaf853907fbf854a9243d3a13288",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "proton-mail",
+    "name": "Proton Mail",
+    "file": "assets/apps/proton-mail.png",
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5e/32/89/5e3289e8-44e4-246e-1265-8b27a4d6dcd3/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/128x128bb.png",
+    "evidence": "https://itunes.apple.com/lookup?id=979659905",
+    "publisher": "Proton AG",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 2686,
+    "sha256": "90a640c4b923665e1133284eacf0ee31027d484fcf219f6b960763551b0c3ad6",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "proton-calendar",
+    "name": "Proton Calendar",
+    "file": "assets/apps/proton-calendar.png",
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/da/37/ad/da37ad52-6d2b-6f1a-2aa4-826881814d2e/AppIcon-Release-0-1x_U007epad-0-1-85-220-0.png/128x128bb.png",
+    "evidence": "https://itunes.apple.com/lookup?id=1514709943",
+    "publisher": "Proton AG",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 3775,
+    "sha256": "2f5d7a14bc44a4744c40367c870325429c9d389dfe6f3f29f2da0c1475dbc3ad",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "proton-drive",
+    "name": "Proton Drive",
+    "file": "assets/apps/proton-drive.png",
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/89/02/3a/89023a98-d4b4-dc75-c164-9b86eedc8d8e/AppIcon-Release-External-0-0-1x_U007epad-0-1-0-85-220.png/128x128bb.png",
+    "evidence": "https://itunes.apple.com/lookup?id=1509667851",
+    "publisher": "Proton AG",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 7934,
+    "sha256": "41965da62227515f4b339cffeda873b98c4b656a1ebf62e3ecc1fa5df7dc2bcd",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "proton-vpn",
+    "name": "Proton VPN",
+    "file": "assets/apps/proton-vpn.png",
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1a/96/44/1a96446b-b5f7-c3e0-89de-dfeab714d160/AppIcon-0-0-1x_U007epad-0-1-85-220.png/128x128bb.png",
+    "evidence": "https://itunes.apple.com/lookup?id=1437005085",
+    "publisher": "Proton AG",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 4989,
+    "sha256": "cee7baeee12104e78d6153e12b3d8765a59f442ac9ec39c286ad82a3ef3b8e64",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "signal",
+    "name": "Signal",
+    "file": "assets/apps/signal.png",
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/08/b2/76/08b27667-6942-11d8-4ca4-2be76cf7fd54/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-85-220.png/128x128bb.png",
+    "evidence": "https://itunes.apple.com/lookup?id=874139669",
+    "publisher": "Signal Messenger, LLC",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 14622,
+    "sha256": "c9572358497b0847a195823aac79e59852d67bc93358c1097061a16e5aa09603",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "element",
+    "name": "Element",
+    "file": "assets/apps/element.png",
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/84/95/48/849548a2-5eec-673c-dd9d-58f9afcbe1db/AppIcon-0-0-1x_U007epad-0-1-85-220.png/128x128bb.png",
+    "evidence": "https://itunes.apple.com/lookup?id=1631335820",
+    "publisher": "Vector Creations Limited",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 13806,
+    "sha256": "4cb697528760f7a09af4cc413f9f37c9f65e4d1a215685bf7132ff9c7bfcbaf6",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "viber",
+    "name": "Rakuten Viber",
+    "file": "assets/apps/viber.png",
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8e/29/28/8e292837-7e6e-2515-8664-987f7915bf07/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-0-85-220.png/128x128bb.png",
+    "evidence": "https://itunes.apple.com/lookup?id=382617920",
+    "publisher": "Viber Media SARL.",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 17793,
+    "sha256": "f4e17cb49f140b5f4d9047ad2d49de5a8465c0e0462f1726b00103a1b819aa6b",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "dropbox",
+    "name": "Dropbox",
+    "file": "assets/apps/dropbox.png",
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c5/09/5d/c5095d14-8710-55ec-a422-4ecbab969324/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/128x128bb.png",
+    "evidence": "https://itunes.apple.com/lookup?id=327630330",
+    "publisher": "Dropbox, Inc.",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 3909,
+    "sha256": "51445a1a40cbec2919f1a6fa7bf95817de59a78447163d5a1aaf87eb4ab3c4f1",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "mega",
+    "name": "MEGA",
+    "file": "assets/apps/mega.png",
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/78/98/b2/7898b2ff-32d4-c0f4-55e9-69a657d0169f/AppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.png/128x128bb.png",
+    "evidence": "https://itunes.apple.com/lookup?id=706857885",
+    "publisher": "Mega Networks LLC",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 14399,
+    "sha256": "0e957d6fa74a70325e43517e71159d3be56289deed7f5d53070e54f9711b452d",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "pcloud",
+    "name": "pCloud",
+    "file": "assets/apps/pcloud.png",
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/92/4e/c7/924ec7f7-b4b1-ea87-2d5f-b8d170450be5/app_icon_classic-0-0-1x_U007epad-0-1-P3-85-220.png/128x128bb.png",
+    "evidence": "https://itunes.apple.com/lookup?id=692002098",
+    "publisher": "PCLOUD LTD",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 11850,
+    "sha256": "021f325ad5c5333ed9f326d5374abb0dd328d3b47123cdb432607a8a2e919f02",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "nextcloud",
+    "name": "Nextcloud",
+    "file": "assets/apps/nextcloud.png",
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e8/d3/8e/e8d38e12-815d-43f1-d606-c416947b01e7/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/128x128bb.png",
+    "evidence": "https://itunes.apple.com/lookup?id=1125420102",
+    "publisher": "Nextcloud GmbH",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 12399,
+    "sha256": "ed88e4946af0352c2c84a342fd1b6e684c6f638da3fe1f2741c2319b4d5b148b",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "todoist",
+    "name": "Todoist",
+    "file": "assets/apps/todoist.png",
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1d/eb/a6/1deba659-d476-a9cb-ffe0-e9d91d790fd2/AppIcon-0-0-1x_U007epad-0-1-85-220.png/128x128bb.png",
+    "evidence": "https://itunes.apple.com/lookup?id=572688855",
+    "publisher": "Todoist Inc.",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 13118,
+    "sha256": "7c298bd1d0914f4b5dabdb99bb1fc9f19ad8a17e44845744834244643a2854a3",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "ticktick",
+    "name": "TickTick",
+    "file": "assets/apps/ticktick.png",
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/de/5d/64/de5d6426-bf7f-84af-389e-a0280e6359f1/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/128x128bb.png",
+    "evidence": "https://itunes.apple.com/lookup?id=626144601",
+    "publisher": "Appest Limited",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 13031,
+    "sha256": "b3c3a00b491b1956d9e11e17c63b0076d6d80cbc234fb27014e798766962212b",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "joplin",
+    "name": "Joplin",
+    "file": "assets/apps/joplin.png",
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/57/85/d3/5785d3ba-bf58-8912-de46-f1915869c709/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/128x128bb.png",
+    "evidence": "https://itunes.apple.com/lookup?id=1315599797",
+    "publisher": "Laurent Cozic",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 3965,
+    "sha256": "9c0b6889c7decda15d04902b71647852a6e568bfe91aeca917c4fca968e9060f",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "simplenote",
+    "name": "Simplenote",
+    "file": "assets/apps/simplenote.png",
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/70/45/67/7045673b-5e74-76ae-a026-af4b96071bed/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/128x128bb.png",
+    "evidence": "https://itunes.apple.com/lookup?id=289429962",
+    "publisher": "Automattic, Inc.",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 3959,
+    "sha256": "74d15aff5673e51a8c57c21b30c1d3c72813141030f876b9157780a40e522d12",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "standard-notes",
+    "name": "Standard Notes",
+    "file": "assets/apps/standard-notes.png",
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9d/a2/1c/9da21cf3-d126-8b3d-bb63-6cd880c381f9/Blue-0-0-1x_U007emarketing-0-8-0-85-220.png/128x128bb.png",
+    "evidence": "https://itunes.apple.com/lookup?id=1285392450",
+    "publisher": "Standard Notes Ltd.",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 507,
+    "sha256": "4bde944e84dfc201b644b09945829703c264ceb3078024d38c23037438ccd5b0",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "duolingo",
+    "name": "Duolingo",
+    "file": "assets/apps/duolingo.png",
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b4/4f/9e/b44f9eac-9cbc-23aa-89fe-e8e4fed3b751/AppIcon-0-0-1x_U007epad-0-1-85-220.png/128x128bb.png",
+    "evidence": "https://itunes.apple.com/lookup?id=570060128",
+    "publisher": "Duolingo, Inc",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 6327,
+    "sha256": "cf5d8bfd533f9db80e6eb68799cb7ee78bc5e414005a46b9e429a5f16710c42a",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "khan-academy",
+    "name": "Khan Academy",
+    "file": "assets/apps/khan-academy.png",
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/13/b3/37/13b337e2-3351-9147-ecee-b6b48674ed31/AppIconDefault-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/128x128bb.png",
+    "evidence": "https://itunes.apple.com/lookup?id=469863705",
+    "publisher": "Khan Academy",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 15603,
+    "sha256": "eece92ec66e35bf179742573ccf92efe6108cc7dc0eddbe80dc3dc0c75fe07a8",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "ankidroid",
+    "name": "AnkiDroid",
+    "file": "assets/apps/ankidroid.png",
+    "source": "https://play-lh.googleusercontent.com/P0vG3wxzsS8UxJgIMEKEAcqdGfrgNrK4tJAA5-Tp3SPn3_fSdiTYjTJIkDzlGPmU7YtPIYSndmd_zf_Askafpw=w128-h128-rw",
+    "evidence": "https://play.google.com/store/apps/details?id=com.ichi2.anki&hl=en&gl=US",
+    "publisher": "AnkiDroid Open Source Team",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 11882,
+    "sha256": "4cbcd0fb04660a39d7dbce1b45928b5d11573ae27233883d7945149969bf7858",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "canva",
+    "name": "Canva",
+    "file": "assets/apps/canva.png",
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/52/fb/83/52fb83b6-516d-8dc1-049a-1279a6e344c9/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/128x128bb.png",
+    "evidence": "https://itunes.apple.com/lookup?id=897446215",
+    "publisher": "Canva Pty Ltd",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 12567,
+    "sha256": "d47f3c2a27207c1a1bc395f5d7b3ab2c217cda8842286fa8c1b8d9ec7158cf3e",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "adobe-acrobat",
+    "name": "Adobe Acrobat",
+    "file": "assets/apps/adobe-acrobat.png",
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2e/fe/04/2efe04a3-7ebc-7716-cc31-14e996e11291/ReleaseAppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/128x128bb.png",
+    "evidence": "https://itunes.apple.com/lookup?id=469337564",
+    "publisher": "Adobe Inc.",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 5408,
+    "sha256": "a072b2f4f8f44aaf3279ca62f7b133af79ea6d7806561999a1d5ade11389b17c",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "lightroom",
+    "name": "Adobe Lightroom",
+    "file": "assets/apps/lightroom.png",
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/29/0d/17/290d17eb-8a8a-2ae7-93f4-a700883cc028/AppIcon-0-0-1x_U007ephone-0-1-0-0-85-220.png/128x128bb.png",
+    "evidence": "https://itunes.apple.com/lookup?id=878783582",
+    "publisher": "Adobe Inc.",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 1066,
+    "sha256": "3c949975ce2acc111c23bac39ad9c64e59e81392fc88e2f8a3f0f04a0a0d5880",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "snapseed",
+    "name": "Snapseed",
+    "file": "assets/apps/snapseed.png",
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/38/97/c9/3897c973-5090-b681-30d6-d6bb88a03e9b/ProdAppIcon-0-0-1x_U007epad-0-0-0-1-0-0-0-85-220.png/128x128bb.png",
+    "evidence": "https://itunes.apple.com/lookup?id=439438619",
+    "publisher": "Google LLC",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 11267,
+    "sha256": "7823f09426a1a8a789862bf15389cf844d0e028cf0bc6e7d3ead6db29da84cd8",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "capcut",
+    "name": "CapCut",
+    "file": "assets/apps/capcut.png",
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ef/eb/ab/efebab85-a422-d5da-1fab-23de4f2845ea/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/128x128bb.png",
+    "evidence": "https://itunes.apple.com/lookup?id=1500855883",
+    "publisher": "BYTEDANCE PTE. LTD.",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 2577,
+    "sha256": "e7878cdd838460e9fdeb7b55f2cf6e29473a867108c06d0b648e347f8926338f",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "inshot",
+    "name": "InShot",
+    "file": "assets/apps/inshot.png",
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e6/ca/b8/e6cab8f1-cb45-37de-7096-e5f09bc0c031/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/128x128bb.png",
+    "evidence": "https://itunes.apple.com/lookup?id=997362197",
+    "publisher": "SHANTANU PTE. LTD.",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 5930,
+    "sha256": "3b4d5cbdd99ecab9408f519dbffd7f6144b750b8e8dca3c799d98d88e97c1420",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "shazam",
+    "name": "Shazam",
+    "file": "assets/apps/shazam.png",
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a6/e3/8a/a6e38a72-31d3-fa19-8733-d71f38edcf62/AppIcon-0-0-1x_U007epad-0-1-85-220.png/128x128bb.png",
+    "evidence": "https://itunes.apple.com/lookup?id=284993459",
+    "publisher": "Apple Inc.",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 14387,
+    "sha256": "b75fba41c96a6a1b29fc078761c123e724f4aaf3215068040d4bb0cd658fcb3f",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "soundcloud",
+    "name": "SoundCloud",
+    "file": "assets/apps/soundcloud.png",
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d0/05/1c/d0051c08-f1d3-b566-d5f0-033ef8a07640/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/128x128bb.png",
+    "evidence": "https://itunes.apple.com/lookup?id=336353151",
+    "publisher": "SoundCloud Global Limited & Co KG",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 3558,
+    "sha256": "54466fa5477dd76ffe0a6c9943197760ba32d428d6dcaeca9a147f0b9a3e3ef8",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "twitch",
+    "name": "Twitch",
+    "file": "assets/apps/twitch.png",
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5d/f3/b3/5df3b369-b7d0-9b52-2182-7dde25a88285/TwitchAppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-0-0-0-85-220.png/128x128bb.png",
+    "evidence": "https://itunes.apple.com/lookup?id=460177396",
+    "publisher": "Twitch Interactive, Inc.",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 1386,
+    "sha256": "b0fe6e41d84f082e9be0feb7dccb94fcec7f52c437e7d705dd286f53866e1fc1",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "pocket-casts",
+    "name": "Pocket Casts",
+    "file": "assets/apps/pocket-casts.png",
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d5/90/13/d59013d5-4fe1-1551-184e-f3b5f292b093/AppIcon-0-0-1x_U007epad-0-1-0-0-0-85-220.png/128x128bb.png",
+    "evidence": "https://itunes.apple.com/lookup?id=414834813",
+    "publisher": "Automattic, Inc.",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 4886,
+    "sha256": "c7c55cfd55b4a10a60b0c207360b499a8da69fc34faed56aa8159a3a1386bb79",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "audible",
+    "name": "Audible",
+    "file": "assets/apps/audible.png",
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3b/f0/90/3bf090c8-d53a-a202-1e44-e364e98b30e4/AppIcon-0-0-1x_U007emarketing-0-0-0-8-0-0-0-85-220.png/128x128bb.png",
+    "evidence": "https://itunes.apple.com/lookup?id=379693831",
+    "publisher": "Audible, Inc.",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 9538,
+    "sha256": "a3b0b82cd151a18cda331a8484132f0fcecd110b3aaa2e001b702baa0361acca",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "kindle",
+    "name": "Amazon Kindle",
+    "file": "assets/apps/kindle.png",
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/64/44/df/6444dfe7-8c78-56f6-330e-181f5aa5dc52/AppIcon-0-0-1x_U007emarketing-0-7-0-sRGB-0-0-85-220.png/128x128bb.png",
+    "evidence": "https://itunes.apple.com/lookup?id=302584613",
+    "publisher": "AMZN Mobile LLC",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 14177,
+    "sha256": "bb829acf4459505cd7d1b4072980a784f881e3816beff13007cd239a6a1f5487",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "reddit",
+    "name": "Reddit",
+    "file": "assets/apps/reddit.png",
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d8/9c/e2/d89ce234-6d2e-58b4-58fd-daffc5032da3/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/128x128bb.png",
+    "evidence": "https://itunes.apple.com/lookup?id=1064216828",
+    "publisher": "REDDIT, INC.",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 7907,
+    "sha256": "71268ad81a5904d3a670b0969c865318dd724539389b64aeefa1bc2d43a9c291",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "pinterest",
+    "name": "Pinterest",
+    "file": "assets/apps/pinterest.png",
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3b/fc/31/3bfc319d-ecb2-b44c-3bff-db4086be2dc8/AppIcon-0-0-1x_U007epad-0-1-0-0-0-85-220.png/128x128bb.png",
+    "evidence": "https://itunes.apple.com/lookup?id=429047995",
+    "publisher": "Pinterest, Inc.",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 6577,
+    "sha256": "db68550da5310c0bda693e690aa9102edea9738ba679e1e8beeace0d39c35a10",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "instagram",
+    "name": "Instagram",
+    "file": "assets/apps/instagram.png",
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f7/5f/80/f75f80a8-4726-0c0d-783d-8bbf1d31da37/Prod-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/128x128bb.png",
+    "evidence": "https://itunes.apple.com/lookup?id=389801252",
+    "publisher": "Instagram, Inc.",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 20331,
+    "sha256": "94f968a9967e4be6208a56dbe0965bee24a8f9c36f8b75bade4da3c88e738761",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "tiktok",
+    "name": "TikTok",
+    "file": "assets/apps/tiktok.png",
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f7/8b/f0/f78bf0bc-f9f8-fd23-be94-fdd995ae1880/TikTok_AppIcon26-0-0-1x_U007epad-0-1-0-85-220.png/128x128bb.png",
+    "evidence": "https://itunes.apple.com/lookup?id=835599320",
+    "publisher": "TIKTOK PTE. LTD.",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 8192,
+    "sha256": "42cb87d5f00dd4d48935ca07321eb7df239dbf64b1985e9ce375cb262e95e705",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "ente-auth",
+    "name": "Ente Auth",
+    "file": "assets/apps/ente-auth.png",
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/56/c7/7c/56c77c06-76b6-311e-dce4-29d9e42c279f/IconDefault-0-0-1x_U007epad-0-1-85-220.png/128x128bb.png",
+    "evidence": "https://itunes.apple.com/lookup?id=6444121398",
+    "publisher": "Ente Technologies, Inc.",
+    "verifiedAt": "2026-11-16",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 6935,
+    "sha256": "321ef9284492b7f42d16838cfcbb367f456c5a08bff0ec066dcf89ccdd5eea69",
+    "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
   }
 ]

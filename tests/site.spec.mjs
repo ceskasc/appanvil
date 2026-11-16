@@ -1,9 +1,12 @@
 import {test,expect,devices} from '@playwright/test';
 import {readFile} from 'node:fs/promises';
+import {APPS} from '../data/catalog.mjs';
+
+const countFor = platform => APPS.filter(app=>app[platform]).length;
 
 test('original icons render locally for every Windows application',async({page})=>{
   await page.goto('/?platform=windows&lang=tr');
-  await expect(page.getByRole('checkbox')).toHaveCount(32);
+  await expect(page.getByRole('checkbox')).toHaveCount(countFor('windows'));
   const images=page.locator('#catalog .app-icon');
   await images.evaluateAll(nodes=>nodes.forEach(node=>node.loading='eager'));
   await expect.poll(()=>images.evaluateAll(nodes=>nodes.filter(node=>!node.complete||!node.naturalWidth).length)).toBe(0);
@@ -49,7 +52,7 @@ test('language and theme persist, filters recover from empty results',async({pag
   await expect(page.locator('html')).toHaveAttribute('lang','en');await page.locator('#themeButton').click();
   await page.reload();await expect(page.locator('html')).toHaveAttribute('data-theme','dark');
   await page.locator('#searchInput').fill('nonexistent-app-492');await expect(page.locator('#emptyState')).toBeVisible();
-  await page.locator('#resetFilters').click();await expect(page.getByRole('checkbox')).toHaveCount(32);
+  await page.locator('#resetFilters').click();await expect(page.getByRole('checkbox')).toHaveCount(countFor('windows'));
 });
 test('the clipboard fallback shows selectable commands',async({page})=>{
   await page.goto('/?platform=windows&lang=en');await page.getByRole('checkbox',{name:'Git',exact:true}).check();await page.locator('#prepareButton').click();
@@ -61,7 +64,7 @@ for(const [name,device,platform,host] of [['Android',devices['Pixel 7'],'android
     const {isMobile,...deviceOptions}=device;
     const context=await browser.newContext({...deviceOptions,...(browserName==='firefox'?{}:{isMobile}),baseURL});const page=await context.newPage();await page.goto('/?lang=tr');
     await expect(page.locator('html')).toHaveAttribute('data-platform',platform);
-    await expect(page.locator('#catalog .app-card')).toHaveCount(17);await expect(page.getByRole('checkbox')).toHaveCount(0);
+    await expect(page.locator('#catalog .app-card')).toHaveCount(countFor(platform));await expect(page.getByRole('checkbox')).toHaveCount(0);
     await expect(page.locator('#selectionPanel')).toBeHidden();await expect(page.locator('#mobileTray')).toBeHidden();
     const links=await page.locator('#catalog a').evaluateAll(nodes=>nodes.map(node=>node.href));expect(links.every(url=>new URL(url).hostname===host)).toBeTruthy();
     await expect(page.locator('#catalog')).not.toContainText('Visual Studio Code');await expect(page.locator('#catalog')).toContainText('GitHub Mobile');

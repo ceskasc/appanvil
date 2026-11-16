@@ -1,4 +1,4 @@
-import { APPS } from './data/catalog.mjs?v=2';
+import { APPS } from './data/catalog.mjs?v=4';
 import { PLATFORMS, isMobilePlatform, detectPlatform, filterApps, buildScript } from './data/model.mjs?v=2';
 
 const COPY = {
@@ -42,7 +42,7 @@ const COPY = {
     dialogNote:'App versions, licenses and required permissions are determined by the package source. AppAnvil does not repackage application installers.'
   }
 };
-const CATEGORIES = {all:['Tümü','All'],browsers:['Tarayıcı','Browsers'],utilities:['Araçlar','Utilities'],media:['Medya','Media'],communication:['İletişim','Communication'],developer:['Geliştirme','Development'],productivity:['Üretkenlik','Productivity'],gaming:['Oyun','Gaming'],internet:['İnternet','Internet']};
+const CATEGORIES = {all:['Tümü','All'],browsers:['Tarayıcı','Browsers'],utilities:['Araçlar','Utilities'],media:['Medya','Media'],communication:['İletişim','Communication'],developer:['Geliştirme','Development'],productivity:['Üretkenlik','Productivity'],gaming:['Oyun','Gaming'],internet:['İnternet','Internet'],design:['Tasarım','Design'],security:['Güvenlik','Security'],cloud:['Bulut','Cloud'],education:['Eğitim','Education']};
 const PLATFORM_NAMES = {windows:'Windows',macos:'macOS',linux:'Linux',android:'Android',ios:'iOS'};
 const $ = id => document.getElementById(id);
 const params = new URLSearchParams(location.search);

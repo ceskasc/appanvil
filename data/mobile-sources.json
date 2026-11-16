@@ -321,5 +321,1595 @@
     },
     "verifiedAt": "2026-11-16",
     "notes": ""
+  },
+  {
+    "id": "youtube",
+    "name": "YouTube",
+    "publisher": "Google LLC",
+    "android": "https://play.google.com/store/apps/details?id=com.google.android.youtube",
+    "androidPackage": "com.google.android.youtube",
+    "evidence": {
+      "android": "https://play.google.com/store/apps/details?id=com.google.android.youtube&hl=en&gl=US",
+      "ios": "https://itunes.apple.com/lookup?id=544007664"
+    },
+    "verifiedTitles": {
+      "android": "YouTube",
+      "ios": "YouTube"
+    },
+    "verifiedAt": "2026-11-16",
+    "notes": "",
+    "ios": "https://apps.apple.com/us/app/youtube/id544007664",
+    "iosBundleId": "com.google.ios.youtube",
+    "verifiedPublishers": {
+      "android": "Google LLC",
+      "ios": "Google LLC"
+    }
+  },
+  {
+    "id": "youtube-music",
+    "name": "YouTube Music",
+    "publisher": "Google LLC",
+    "android": "https://play.google.com/store/apps/details?id=com.google.android.apps.youtube.music",
+    "androidPackage": "com.google.android.apps.youtube.music",
+    "evidence": {
+      "android": "https://play.google.com/store/apps/details?id=com.google.android.apps.youtube.music&hl=en&gl=US",
+      "ios": "https://itunes.apple.com/lookup?id=1017492454"
+    },
+    "verifiedTitles": {
+      "android": "YouTube Music",
+      "ios": "YouTube Music"
+    },
+    "verifiedAt": "2026-11-16",
+    "notes": "",
+    "ios": "https://apps.apple.com/us/app/youtube-music/id1017492454",
+    "iosBundleId": "com.google.ios.youtubemusic",
+    "verifiedPublishers": {
+      "android": "Google LLC",
+      "ios": "Google LLC"
+    }
+  },
+  {
+    "id": "google-photos",
+    "name": "Google Photos",
+    "publisher": "Google LLC",
+    "android": "https://play.google.com/store/apps/details?id=com.google.android.apps.photos",
+    "androidPackage": "com.google.android.apps.photos",
+    "evidence": {
+      "android": "https://play.google.com/store/apps/details?id=com.google.android.apps.photos&hl=en&gl=US",
+      "ios": "https://itunes.apple.com/lookup?id=962194608"
+    },
+    "verifiedTitles": {
+      "android": "Google Photos",
+      "ios": "Google Photos: Backup & Edit"
+    },
+    "verifiedAt": "2026-11-16",
+    "notes": "",
+    "ios": "https://apps.apple.com/us/app/google-photos-backup-edit/id962194608",
+    "iosBundleId": "com.google.photos",
+    "verifiedPublishers": {
+      "android": "Google LLC",
+      "ios": "Google LLC"
+    }
+  },
+  {
+    "id": "google-drive",
+    "name": "Google Drive",
+    "publisher": "Google LLC",
+    "android": "https://play.google.com/store/apps/details?id=com.google.android.apps.docs",
+    "androidPackage": "com.google.android.apps.docs",
+    "evidence": {
+      "android": "https://play.google.com/store/apps/details?id=com.google.android.apps.docs&hl=en&gl=US",
+      "ios": "https://itunes.apple.com/lookup?id=507874739"
+    },
+    "verifiedTitles": {
+      "android": "Google Drive",
+      "ios": "Google Drive"
+    },
+    "verifiedAt": "2026-11-16",
+    "notes": "",
+    "ios": "https://apps.apple.com/us/app/google-drive/id507874739",
+    "iosBundleId": "com.google.Drive",
+    "verifiedPublishers": {
+      "android": "Google LLC",
+      "ios": "Google LLC"
+    }
+  },
+  {
+    "id": "google-maps",
+    "name": "Google Maps",
+    "publisher": "Google LLC",
+    "android": "https://play.google.com/store/apps/details?id=com.google.android.apps.maps",
+    "androidPackage": "com.google.android.apps.maps",
+    "evidence": {
+      "android": "https://play.google.com/store/apps/details?id=com.google.android.apps.maps&hl=en&gl=US",
+      "ios": "https://itunes.apple.com/lookup?id=585027354"
+    },
+    "verifiedTitles": {
+      "android": "Google Maps",
+      "ios": "Google Maps"
+    },
+    "verifiedAt": "2026-11-16",
+    "notes": "",
+    "ios": "https://apps.apple.com/us/app/google-maps/id585027354",
+    "iosBundleId": "com.google.Maps",
+    "verifiedPublishers": {
+      "android": "Google LLC",
+      "ios": "Google LLC"
+    }
+  },
+  {
+    "id": "waze",
+    "name": "Waze",
+    "publisher": "waze",
+    "android": "https://play.google.com/store/apps/details?id=com.waze",
+    "androidPackage": "com.waze",
+    "evidence": {
+      "android": "https://play.google.com/store/apps/details?id=com.waze&hl=en&gl=US",
+      "ios": "https://itunes.apple.com/lookup?id=323229106"
+    },
+    "verifiedTitles": {
+      "android": "Waze Navigation & Live Traffic",
+      "ios": "Waze Navigation & Live Traffic"
+    },
+    "verifiedAt": "2026-11-16",
+    "notes": "",
+    "ios": "https://apps.apple.com/us/app/waze-navigation-live-traffic/id323229106",
+    "iosBundleId": "com.waze.iphone",
+    "verifiedPublishers": {
+      "android": "Waze",
+      "ios": "waze"
+    }
+  },
+  {
+    "id": "google-translate",
+    "name": "Google Translate",
+    "publisher": "Google LLC",
+    "android": "https://play.google.com/store/apps/details?id=com.google.android.apps.translate",
+    "androidPackage": "com.google.android.apps.translate",
+    "evidence": {
+      "android": "https://play.google.com/store/apps/details?id=com.google.android.apps.translate&hl=en&gl=US",
+      "ios": "https://itunes.apple.com/lookup?id=414706506"
+    },
+    "verifiedTitles": {
+      "android": "Google Translate",
+      "ios": "Google Translate"
+    },
+    "verifiedAt": "2026-11-16",
+    "notes": "",
+    "ios": "https://apps.apple.com/us/app/google-translate/id414706506",
+    "iosBundleId": "com.google.Translate",
+    "verifiedPublishers": {
+      "android": "Google LLC",
+      "ios": "Google LLC"
+    }
+  },
+  {
+    "id": "google-keep",
+    "name": "Google Keep",
+    "publisher": "Google LLC",
+    "android": "https://play.google.com/store/apps/details?id=com.google.android.keep",
+    "androidPackage": "com.google.android.keep",
+    "evidence": {
+      "android": "https://play.google.com/store/apps/details?id=com.google.android.keep&hl=en&gl=US",
+      "ios": "https://itunes.apple.com/lookup?id=1029207872"
+    },
+    "verifiedTitles": {
+      "android": "Google Keep - Notes and lists",
+      "ios": "Google Keep - Notes and lists"
+    },
+    "verifiedAt": "2026-11-16",
+    "notes": "",
+    "ios": "https://apps.apple.com/us/app/google-keep-notes-and-lists/id1029207872",
+    "iosBundleId": "com.google.Keep",
+    "verifiedPublishers": {
+      "android": "Google LLC",
+      "ios": "Google LLC"
+    }
+  },
+  {
+    "id": "google-calendar",
+    "name": "Google Calendar",
+    "publisher": "Google LLC",
+    "android": "https://play.google.com/store/apps/details?id=com.google.android.calendar",
+    "androidPackage": "com.google.android.calendar",
+    "evidence": {
+      "android": "https://play.google.com/store/apps/details?id=com.google.android.calendar&hl=en&gl=US",
+      "ios": "https://itunes.apple.com/lookup?id=909319292"
+    },
+    "verifiedTitles": {
+      "android": "Google Calendar",
+      "ios": "Google Calendar: Get Organized"
+    },
+    "verifiedAt": "2026-11-16",
+    "notes": "",
+    "ios": "https://apps.apple.com/us/app/google-calendar-get-organized/id909319292",
+    "iosBundleId": "com.google.calendar",
+    "verifiedPublishers": {
+      "android": "Google LLC",
+      "ios": "Google LLC"
+    }
+  },
+  {
+    "id": "google-docs",
+    "name": "Google Docs",
+    "publisher": "Google LLC",
+    "android": "https://play.google.com/store/apps/details?id=com.google.android.apps.docs.editors.docs",
+    "androidPackage": "com.google.android.apps.docs.editors.docs",
+    "evidence": {
+      "android": "https://play.google.com/store/apps/details?id=com.google.android.apps.docs.editors.docs&hl=en&gl=US",
+      "ios": "https://itunes.apple.com/lookup?id=842842640"
+    },
+    "verifiedTitles": {
+      "android": "Google Docs",
+      "ios": "Google Docs"
+    },
+    "verifiedAt": "2026-11-16",
+    "notes": "",
+    "ios": "https://apps.apple.com/us/app/google-docs/id842842640",
+    "iosBundleId": "com.google.Docs",
+    "verifiedPublishers": {
+      "android": "Google LLC",
+      "ios": "Google LLC"
+    }
+  },
+  {
+    "id": "google-sheets",
+    "name": "Google Sheets",
+    "publisher": "Google LLC",
+    "android": "https://play.google.com/store/apps/details?id=com.google.android.apps.docs.editors.sheets",
+    "androidPackage": "com.google.android.apps.docs.editors.sheets",
+    "evidence": {
+      "android": "https://play.google.com/store/apps/details?id=com.google.android.apps.docs.editors.sheets&hl=en&gl=US",
+      "ios": "https://itunes.apple.com/lookup?id=842849113"
+    },
+    "verifiedTitles": {
+      "android": "Google Sheets",
+      "ios": "Google Sheets"
+    },
+    "verifiedAt": "2026-11-16",
+    "notes": "",
+    "ios": "https://apps.apple.com/us/app/google-sheets/id842849113",
+    "iosBundleId": "com.google.Sheets",
+    "verifiedPublishers": {
+      "android": "Google LLC",
+      "ios": "Google LLC"
+    }
+  },
+  {
+    "id": "google-slides",
+    "name": "Google Slides",
+    "publisher": "Google LLC",
+    "android": "https://play.google.com/store/apps/details?id=com.google.android.apps.docs.editors.slides",
+    "androidPackage": "com.google.android.apps.docs.editors.slides",
+    "evidence": {
+      "android": "https://play.google.com/store/apps/details?id=com.google.android.apps.docs.editors.slides&hl=en&gl=US",
+      "ios": "https://itunes.apple.com/lookup?id=879478102"
+    },
+    "verifiedTitles": {
+      "android": "Google Slides",
+      "ios": "Google Slides"
+    },
+    "verifiedAt": "2026-11-16",
+    "notes": "",
+    "ios": "https://apps.apple.com/us/app/google-slides/id879478102",
+    "iosBundleId": "com.google.Slides",
+    "verifiedPublishers": {
+      "android": "Google LLC",
+      "ios": "Google LLC"
+    }
+  },
+  {
+    "id": "gmail",
+    "name": "Gmail",
+    "publisher": "Google LLC",
+    "android": "https://play.google.com/store/apps/details?id=com.google.android.gm",
+    "androidPackage": "com.google.android.gm",
+    "evidence": {
+      "android": "https://play.google.com/store/apps/details?id=com.google.android.gm&hl=en&gl=US",
+      "ios": "https://itunes.apple.com/lookup?id=422689480"
+    },
+    "verifiedTitles": {
+      "android": "Gmail",
+      "ios": "Gmail - Email by Google"
+    },
+    "verifiedAt": "2026-11-16",
+    "notes": "",
+    "ios": "https://apps.apple.com/us/app/gmail-email-by-google/id422689480",
+    "iosBundleId": "com.google.Gmail",
+    "verifiedPublishers": {
+      "android": "Google LLC",
+      "ios": "Google LLC"
+    }
+  },
+  {
+    "id": "google-meet",
+    "name": "Google Meet",
+    "publisher": "Google LLC",
+    "android": "https://play.google.com/store/apps/details?id=com.google.android.apps.tachyon",
+    "androidPackage": "com.google.android.apps.tachyon",
+    "evidence": {
+      "android": "https://play.google.com/store/apps/details?id=com.google.android.apps.tachyon&hl=en&gl=US",
+      "ios": "https://itunes.apple.com/lookup?id=1096918571"
+    },
+    "verifiedTitles": {
+      "android": "Google Meet",
+      "ios": "Google Meet"
+    },
+    "verifiedAt": "2026-11-16",
+    "notes": "",
+    "ios": "https://apps.apple.com/us/app/google-meet/id1096918571",
+    "iosBundleId": "com.google.Tachyon",
+    "verifiedPublishers": {
+      "android": "Google LLC",
+      "ios": "Google LLC"
+    }
+  },
+  {
+    "id": "google-earth",
+    "name": "Google Earth",
+    "publisher": "Google LLC",
+    "android": "https://play.google.com/store/apps/details?id=com.google.earth",
+    "androidPackage": "com.google.earth",
+    "evidence": {
+      "android": "https://play.google.com/store/apps/details?id=com.google.earth&hl=en&gl=US",
+      "ios": "https://itunes.apple.com/lookup?id=293622097"
+    },
+    "verifiedTitles": {
+      "android": "Google Earth",
+      "ios": "Google Earth"
+    },
+    "verifiedAt": "2026-11-16",
+    "notes": "",
+    "ios": "https://apps.apple.com/us/app/google-earth/id293622097",
+    "iosBundleId": "com.google.b612",
+    "verifiedPublishers": {
+      "android": "Google LLC",
+      "ios": "Google LLC"
+    }
+  },
+  {
+    "id": "files-google",
+    "name": "Files by Google",
+    "publisher": "Google LLC",
+    "android": "https://play.google.com/store/apps/details?id=com.google.android.apps.nbu.files",
+    "androidPackage": "com.google.android.apps.nbu.files",
+    "evidence": {
+      "android": "https://play.google.com/store/apps/details?id=com.google.android.apps.nbu.files&hl=en&gl=US"
+    },
+    "verifiedTitles": {
+      "android": "Files by Google"
+    },
+    "verifiedAt": "2026-11-16",
+    "notes": "Android only; no iOS substitute is listed.",
+    "verifiedPublishers": {
+      "android": "Google LLC"
+    }
+  },
+  {
+    "id": "google-lens",
+    "name": "Google Lens",
+    "publisher": "Google LLC",
+    "android": "https://play.google.com/store/apps/details?id=com.google.ar.lens",
+    "androidPackage": "com.google.ar.lens",
+    "evidence": {
+      "android": "https://play.google.com/store/apps/details?id=com.google.ar.lens&hl=en&gl=US"
+    },
+    "verifiedTitles": {
+      "android": "Google Lens"
+    },
+    "verifiedAt": "2026-11-16",
+    "notes": "Android only; no iOS substitute is listed.",
+    "verifiedPublishers": {
+      "android": "Google LLC"
+    }
+  },
+  {
+    "id": "outlook",
+    "name": "Microsoft Outlook",
+    "publisher": "Microsoft Corporation",
+    "android": "https://play.google.com/store/apps/details?id=com.microsoft.office.outlook",
+    "androidPackage": "com.microsoft.office.outlook",
+    "evidence": {
+      "android": "https://play.google.com/store/apps/details?id=com.microsoft.office.outlook&hl=en&gl=US",
+      "ios": "https://itunes.apple.com/lookup?id=951937596"
+    },
+    "verifiedTitles": {
+      "android": "Microsoft Outlook",
+      "ios": "Microsoft Outlook"
+    },
+    "verifiedAt": "2026-11-16",
+    "notes": "",
+    "ios": "https://apps.apple.com/us/app/microsoft-outlook/id951937596",
+    "iosBundleId": "com.microsoft.Office.Outlook",
+    "verifiedPublishers": {
+      "android": "Microsoft Corporation",
+      "ios": "Microsoft Corporation"
+    }
+  },
+  {
+    "id": "word",
+    "name": "Microsoft Word",
+    "publisher": "Microsoft Corporation",
+    "android": "https://play.google.com/store/apps/details?id=com.microsoft.office.word",
+    "androidPackage": "com.microsoft.office.word",
+    "evidence": {
+      "android": "https://play.google.com/store/apps/details?id=com.microsoft.office.word&hl=en&gl=US",
+      "ios": "https://itunes.apple.com/lookup?id=586447913"
+    },
+    "verifiedTitles": {
+      "android": "Microsoft Word: Edit Documents",
+      "ios": "Microsoft Word"
+    },
+    "verifiedAt": "2026-11-16",
+    "notes": "",
+    "ios": "https://apps.apple.com/us/app/microsoft-word/id586447913",
+    "iosBundleId": "com.microsoft.Office.Word",
+    "verifiedPublishers": {
+      "android": "Microsoft Corporation",
+      "ios": "Microsoft Corporation"
+    }
+  },
+  {
+    "id": "excel",
+    "name": "Microsoft Excel",
+    "publisher": "Microsoft Corporation",
+    "android": "https://play.google.com/store/apps/details?id=com.microsoft.office.excel",
+    "androidPackage": "com.microsoft.office.excel",
+    "evidence": {
+      "android": "https://play.google.com/store/apps/details?id=com.microsoft.office.excel&hl=en&gl=US",
+      "ios": "https://itunes.apple.com/lookup?id=586683407"
+    },
+    "verifiedTitles": {
+      "android": "Microsoft Excel: Spreadsheets",
+      "ios": "Microsoft Excel"
+    },
+    "verifiedAt": "2026-11-16",
+    "notes": "",
+    "ios": "https://apps.apple.com/us/app/microsoft-excel/id586683407",
+    "iosBundleId": "com.microsoft.Office.Excel",
+    "verifiedPublishers": {
+      "android": "Microsoft Corporation",
+      "ios": "Microsoft Corporation"
+    }
+  },
+  {
+    "id": "powerpoint",
+    "name": "Microsoft PowerPoint",
+    "publisher": "Microsoft Corporation",
+    "android": "https://play.google.com/store/apps/details?id=com.microsoft.office.powerpoint",
+    "androidPackage": "com.microsoft.office.powerpoint",
+    "evidence": {
+      "android": "https://play.google.com/store/apps/details?id=com.microsoft.office.powerpoint&hl=en&gl=US",
+      "ios": "https://itunes.apple.com/lookup?id=586449534"
+    },
+    "verifiedTitles": {
+      "android": "Microsoft PowerPoint",
+      "ios": "Microsoft PowerPoint"
+    },
+    "verifiedAt": "2026-11-16",
+    "notes": "",
+    "ios": "https://apps.apple.com/us/app/microsoft-powerpoint/id586449534",
+    "iosBundleId": "com.microsoft.Office.Powerpoint",
+    "verifiedPublishers": {
+      "android": "Microsoft Corporation",
+      "ios": "Microsoft Corporation"
+    }
+  },
+  {
+    "id": "onedrive",
+    "name": "Microsoft OneDrive",
+    "publisher": "Microsoft Corporation",
+    "android": "https://play.google.com/store/apps/details?id=com.microsoft.skydrive",
+    "androidPackage": "com.microsoft.skydrive",
+    "evidence": {
+      "android": "https://play.google.com/store/apps/details?id=com.microsoft.skydrive&hl=en&gl=US",
+      "ios": "https://itunes.apple.com/lookup?id=477537958"
+    },
+    "verifiedTitles": {
+      "android": "Microsoft OneDrive",
+      "ios": "Microsoft OneDrive"
+    },
+    "verifiedAt": "2026-11-16",
+    "notes": "",
+    "ios": "https://apps.apple.com/us/app/microsoft-onedrive/id477537958",
+    "iosBundleId": "com.microsoft.skydrive",
+    "verifiedPublishers": {
+      "android": "Microsoft Corporation",
+      "ios": "Microsoft Corporation"
+    }
+  },
+  {
+    "id": "onenote",
+    "name": "Microsoft OneNote",
+    "publisher": "Microsoft Corporation",
+    "android": "https://play.google.com/store/apps/details?id=com.microsoft.office.onenote",
+    "androidPackage": "com.microsoft.office.onenote",
+    "evidence": {
+      "android": "https://play.google.com/store/apps/details?id=com.microsoft.office.onenote&hl=en&gl=US",
+      "ios": "https://itunes.apple.com/lookup?id=410395246"
+    },
+    "verifiedTitles": {
+      "android": "Microsoft OneNote: Save Notes",
+      "ios": "Microsoft OneNote"
+    },
+    "verifiedAt": "2026-11-16",
+    "notes": "",
+    "ios": "https://apps.apple.com/us/app/microsoft-onenote/id410395246",
+    "iosBundleId": "com.microsoft.onenote",
+    "verifiedPublishers": {
+      "android": "Microsoft Corporation",
+      "ios": "Microsoft Corporation"
+    }
+  },
+  {
+    "id": "microsoft-to-do",
+    "name": "Microsoft To Do",
+    "publisher": "Microsoft Corporation",
+    "android": "https://play.google.com/store/apps/details?id=com.microsoft.todos",
+    "androidPackage": "com.microsoft.todos",
+    "evidence": {
+      "android": "https://play.google.com/store/apps/details?id=com.microsoft.todos&hl=en&gl=US",
+      "ios": "https://itunes.apple.com/lookup?id=1212616790"
+    },
+    "verifiedTitles": {
+      "android": "Microsoft To Do: Lists & Tasks",
+      "ios": "Microsoft To Do"
+    },
+    "verifiedAt": "2026-11-16",
+    "notes": "",
+    "ios": "https://apps.apple.com/us/app/microsoft-to-do/id1212616790",
+    "iosBundleId": "com.microsoft.to-do",
+    "verifiedPublishers": {
+      "android": "Microsoft Corporation",
+      "ios": "Microsoft Corporation"
+    }
+  },
+  {
+    "id": "microsoft-authenticator",
+    "name": "Microsoft Authenticator",
+    "publisher": "Microsoft Corporation",
+    "android": "https://play.google.com/store/apps/details?id=com.azure.authenticator",
+    "androidPackage": "com.azure.authenticator",
+    "evidence": {
+      "android": "https://play.google.com/store/apps/details?id=com.azure.authenticator&hl=en&gl=US",
+      "ios": "https://itunes.apple.com/lookup?id=983156458"
+    },
+    "verifiedTitles": {
+      "android": "Microsoft Authenticator",
+      "ios": "Microsoft Authenticator"
+    },
+    "verifiedAt": "2026-11-16",
+    "notes": "",
+    "ios": "https://apps.apple.com/us/app/microsoft-authenticator/id983156458",
+    "iosBundleId": "com.microsoft.azureauthenticator",
+    "verifiedPublishers": {
+      "android": "Microsoft Corporation",
+      "ios": "Microsoft Corporation"
+    }
+  },
+  {
+    "id": "google-authenticator",
+    "name": "Google Authenticator",
+    "publisher": "Google LLC",
+    "android": "https://play.google.com/store/apps/details?id=com.google.android.apps.authenticator2",
+    "androidPackage": "com.google.android.apps.authenticator2",
+    "evidence": {
+      "android": "https://play.google.com/store/apps/details?id=com.google.android.apps.authenticator2&hl=en&gl=US",
+      "ios": "https://itunes.apple.com/lookup?id=388497605"
+    },
+    "verifiedTitles": {
+      "android": "Google Authenticator",
+      "ios": "Google Authenticator"
+    },
+    "verifiedAt": "2026-11-16",
+    "notes": "",
+    "ios": "https://apps.apple.com/us/app/google-authenticator/id388497605",
+    "iosBundleId": "com.google.Authenticator",
+    "verifiedPublishers": {
+      "android": "Google LLC",
+      "ios": "Google LLC"
+    }
+  },
+  {
+    "id": "2fas",
+    "name": "2FAS Auth",
+    "publisher": "Two Factor Authentication Service, Inc.",
+    "android": "https://play.google.com/store/apps/details?id=com.twofasapp",
+    "androidPackage": "com.twofasapp",
+    "evidence": {
+      "android": "https://play.google.com/store/apps/details?id=com.twofasapp&hl=en&gl=US",
+      "ios": "https://itunes.apple.com/lookup?id=1217793794"
+    },
+    "verifiedTitles": {
+      "android": "2FA Authenticator (2FAS)",
+      "ios": "2FA Authenticator (2FAS)"
+    },
+    "verifiedAt": "2026-11-16",
+    "notes": "",
+    "ios": "https://apps.apple.com/us/app/2fa-authenticator-2fas/id1217793794",
+    "iosBundleId": "com.twofas.org",
+    "verifiedPublishers": {
+      "android": "2FAS",
+      "ios": "Two Factor Authentication Service, Inc."
+    }
+  },
+  {
+    "id": "authy",
+    "name": "Authy",
+    "publisher": "Authy Inc.",
+    "android": "https://play.google.com/store/apps/details?id=com.authy.authy",
+    "androidPackage": "com.authy.authy",
+    "evidence": {
+      "android": "https://play.google.com/store/apps/details?id=com.authy.authy&hl=en&gl=US",
+      "ios": "https://itunes.apple.com/lookup?id=494168017"
+    },
+    "verifiedTitles": {
+      "android": "Twilio Authy Authenticator",
+      "ios": "Twilio Authy"
+    },
+    "verifiedAt": "2026-11-16",
+    "notes": "",
+    "ios": "https://apps.apple.com/us/app/twilio-authy/id494168017",
+    "iosBundleId": "com.authy",
+    "verifiedPublishers": {
+      "android": "Authy",
+      "ios": "Authy Inc."
+    }
+  },
+  {
+    "id": "aegis",
+    "name": "Aegis Authenticator",
+    "publisher": "Beem Development",
+    "android": "https://play.google.com/store/apps/details?id=com.beemdevelopment.aegis",
+    "androidPackage": "com.beemdevelopment.aegis",
+    "evidence": {
+      "android": "https://play.google.com/store/apps/details?id=com.beemdevelopment.aegis&hl=en&gl=US"
+    },
+    "verifiedTitles": {
+      "android": "Aegis Authenticator - 2FA App"
+    },
+    "verifiedAt": "2026-11-16",
+    "notes": "Android only; no iOS substitute is listed.",
+    "verifiedPublishers": {
+      "android": "Beem Development"
+    }
+  },
+  {
+    "id": "bitwarden",
+    "name": "Bitwarden",
+    "publisher": "Bitwarden Inc",
+    "android": "https://play.google.com/store/apps/details?id=com.x8bit.bitwarden",
+    "androidPackage": "com.x8bit.bitwarden",
+    "evidence": {
+      "android": "https://play.google.com/store/apps/details?id=com.x8bit.bitwarden&hl=en&gl=US",
+      "ios": "https://itunes.apple.com/lookup?id=1137397744"
+    },
+    "verifiedTitles": {
+      "android": "Bitwarden Password Manager",
+      "ios": "Bitwarden Password Manager"
+    },
+    "verifiedAt": "2026-11-16",
+    "notes": "",
+    "ios": "https://apps.apple.com/us/app/bitwarden-password-manager/id1137397744",
+    "iosBundleId": "com.8bit.bitwarden",
+    "verifiedPublishers": {
+      "android": "Bitwarden Inc.",
+      "ios": "Bitwarden Inc"
+    }
+  },
+  {
+    "id": "1password",
+    "name": "1Password",
+    "publisher": "AgileBits Inc.",
+    "android": "https://play.google.com/store/apps/details?id=com.onepassword.android",
+    "androidPackage": "com.onepassword.android",
+    "evidence": {
+      "android": "https://play.google.com/store/apps/details?id=com.onepassword.android&hl=en&gl=US",
+      "ios": "https://itunes.apple.com/lookup?id=1511601750"
+    },
+    "verifiedTitles": {
+      "android": "1Password: Password Manager",
+      "ios": "1Password: Password Manager"
+    },
+    "verifiedAt": "2026-11-16",
+    "notes": "",
+    "ios": "https://apps.apple.com/us/app/1password-password-manager/id1511601750",
+    "iosBundleId": "com.1password.1password",
+    "verifiedPublishers": {
+      "android": "AgileBits",
+      "ios": "AgileBits Inc."
+    }
+  },
+  {
+    "id": "proton-pass",
+    "name": "Proton Pass",
+    "publisher": "Proton AG",
+    "android": "https://play.google.com/store/apps/details?id=proton.android.pass",
+    "androidPackage": "proton.android.pass",
+    "evidence": {
+      "android": "https://play.google.com/store/apps/details?id=proton.android.pass&hl=en&gl=US",
+      "ios": "https://itunes.apple.com/lookup?id=6443490629"
+    },
+    "verifiedTitles": {
+      "android": "Password Manager - Proton Pass",
+      "ios": "Proton Pass - Password Manager"
+    },
+    "verifiedAt": "2026-11-16",
+    "notes": "",
+    "ios": "https://apps.apple.com/us/app/proton-pass-password-manager/id6443490629",
+    "iosBundleId": "me.proton.pass.ios",
+    "verifiedPublishers": {
+      "android": "Proton AG",
+      "ios": "Proton AG"
+    }
+  },
+  {
+    "id": "proton-mail",
+    "name": "Proton Mail",
+    "publisher": "Proton AG",
+    "android": "https://play.google.com/store/apps/details?id=ch.protonmail.android",
+    "androidPackage": "ch.protonmail.android",
+    "evidence": {
+      "android": "https://play.google.com/store/apps/details?id=ch.protonmail.android&hl=en&gl=US",
+      "ios": "https://itunes.apple.com/lookup?id=979659905"
+    },
+    "verifiedTitles": {
+      "android": "Proton Mail: Encrypted Email",
+      "ios": "Encrypted Email - Proton Mail"
+    },
+    "verifiedAt": "2026-11-16",
+    "notes": "",
+    "ios": "https://apps.apple.com/us/app/encrypted-email-proton-mail/id979659905",
+    "iosBundleId": "ch.protonmail.protonmail",
+    "verifiedPublishers": {
+      "android": "Proton AG",
+      "ios": "Proton AG"
+    }
+  },
+  {
+    "id": "proton-calendar",
+    "name": "Proton Calendar",
+    "publisher": "Proton AG",
+    "android": "https://play.google.com/store/apps/details?id=me.proton.android.calendar",
+    "androidPackage": "me.proton.android.calendar",
+    "evidence": {
+      "android": "https://play.google.com/store/apps/details?id=me.proton.android.calendar&hl=en&gl=US",
+      "ios": "https://itunes.apple.com/lookup?id=1514709943"
+    },
+    "verifiedTitles": {
+      "android": "Proton Calendar: Secure Events",
+      "ios": "Proton Calendar: Secure Events"
+    },
+    "verifiedAt": "2026-11-16",
+    "notes": "",
+    "ios": "https://apps.apple.com/us/app/proton-calendar-secure-events/id1514709943",
+    "iosBundleId": "ch.protonmail.calendar",
+    "verifiedPublishers": {
+      "android": "Proton AG",
+      "ios": "Proton AG"
+    }
+  },
+  {
+    "id": "proton-drive",
+    "name": "Proton Drive",
+    "publisher": "Proton AG",
+    "android": "https://play.google.com/store/apps/details?id=me.proton.android.drive",
+    "androidPackage": "me.proton.android.drive",
+    "evidence": {
+      "android": "https://play.google.com/store/apps/details?id=me.proton.android.drive&hl=en&gl=US",
+      "ios": "https://itunes.apple.com/lookup?id=1509667851"
+    },
+    "verifiedTitles": {
+      "android": "Proton Drive: Cloud Storage",
+      "ios": "Proton Drive: Cloud Storage"
+    },
+    "verifiedAt": "2026-11-16",
+    "notes": "",
+    "ios": "https://apps.apple.com/us/app/proton-drive-cloud-storage/id1509667851",
+    "iosBundleId": "ch.protonmail.drive",
+    "verifiedPublishers": {
+      "android": "Proton AG",
+      "ios": "Proton AG"
+    }
+  },
+  {
+    "id": "proton-vpn",
+    "name": "Proton VPN",
+    "publisher": "Proton AG",
+    "android": "https://play.google.com/store/apps/details?id=ch.protonvpn.android",
+    "androidPackage": "ch.protonvpn.android",
+    "evidence": {
+      "android": "https://play.google.com/store/apps/details?id=ch.protonvpn.android&hl=en&gl=US",
+      "ios": "https://itunes.apple.com/lookup?id=1437005085"
+    },
+    "verifiedTitles": {
+      "android": "Proton VPN: Secure & Fast VPN",
+      "ios": "Proton VPN: Fast & Secure"
+    },
+    "verifiedAt": "2026-11-16",
+    "notes": "",
+    "ios": "https://apps.apple.com/us/app/proton-vpn-fast-secure/id1437005085",
+    "iosBundleId": "ch.protonmail.vpn",
+    "verifiedPublishers": {
+      "android": "Proton AG",
+      "ios": "Proton AG"
+    }
+  },
+  {
+    "id": "signal",
+    "name": "Signal",
+    "publisher": "Signal Messenger, LLC",
+    "android": "https://play.google.com/store/apps/details?id=org.thoughtcrime.securesms",
+    "androidPackage": "org.thoughtcrime.securesms",
+    "evidence": {
+      "android": "https://play.google.com/store/apps/details?id=org.thoughtcrime.securesms&hl=en&gl=US",
+      "ios": "https://itunes.apple.com/lookup?id=874139669"
+    },
+    "verifiedTitles": {
+      "android": "Signal Private Messenger",
+      "ios": "Signal - Private Messenger"
+    },
+    "verifiedAt": "2026-11-16",
+    "notes": "",
+    "ios": "https://apps.apple.com/us/app/signal-private-messenger/id874139669",
+    "iosBundleId": "org.whispersystems.signal",
+    "verifiedPublishers": {
+      "android": "Signal Foundation",
+      "ios": "Signal Messenger, LLC"
+    }
+  },
+  {
+    "id": "element",
+    "name": "Element",
+    "publisher": "Vector Creations Limited",
+    "android": "https://play.google.com/store/apps/details?id=io.element.android.x",
+    "androidPackage": "io.element.android.x",
+    "evidence": {
+      "android": "https://play.google.com/store/apps/details?id=io.element.android.x&hl=en&gl=US",
+      "ios": "https://itunes.apple.com/lookup?id=1631335820"
+    },
+    "verifiedTitles": {
+      "android": "Element X - Secure Chat & Call",
+      "ios": "Element X - Secure Chat & Call"
+    },
+    "verifiedAt": "2026-11-16",
+    "notes": "Element X is the official mobile Matrix client; the desktop application is named Element.",
+    "ios": "https://apps.apple.com/us/app/element-x-secure-chat-call/id1631335820",
+    "iosBundleId": "io.element.elementx",
+    "verifiedPublishers": {
+      "android": "Element Creations Limited",
+      "ios": "Vector Creations Limited"
+    }
+  },
+  {
+    "id": "viber",
+    "name": "Rakuten Viber",
+    "publisher": "Viber Media SARL.",
+    "android": "https://play.google.com/store/apps/details?id=com.viber.voip",
+    "androidPackage": "com.viber.voip",
+    "evidence": {
+      "android": "https://play.google.com/store/apps/details?id=com.viber.voip&hl=en&gl=US",
+      "ios": "https://itunes.apple.com/lookup?id=382617920"
+    },
+    "verifiedTitles": {
+      "android": "Rakuten Viber Messenger",
+      "ios": "Rakuten Viber Messenger"
+    },
+    "verifiedAt": "2026-11-16",
+    "notes": "",
+    "ios": "https://apps.apple.com/us/app/rakuten-viber-messenger/id382617920",
+    "iosBundleId": "com.viber",
+    "verifiedPublishers": {
+      "android": "Viber Media",
+      "ios": "Viber Media SARL."
+    }
+  },
+  {
+    "id": "dropbox",
+    "name": "Dropbox",
+    "publisher": "Dropbox, Inc.",
+    "android": "https://play.google.com/store/apps/details?id=com.dropbox.android",
+    "androidPackage": "com.dropbox.android",
+    "evidence": {
+      "android": "https://play.google.com/store/apps/details?id=com.dropbox.android&hl=en&gl=US",
+      "ios": "https://itunes.apple.com/lookup?id=327630330"
+    },
+    "verifiedTitles": {
+      "android": "Dropbox: Secure Cloud Storage",
+      "ios": "Dropbox: Cloud Storage Backup"
+    },
+    "verifiedAt": "2026-11-16",
+    "notes": "",
+    "ios": "https://apps.apple.com/us/app/dropbox-cloud-storage-backup/id327630330",
+    "iosBundleId": "com.getdropbox.Dropbox",
+    "verifiedPublishers": {
+      "android": "Dropbox, Inc.",
+      "ios": "Dropbox, Inc."
+    }
+  },
+  {
+    "id": "mega",
+    "name": "MEGA",
+    "publisher": "Mega Networks LLC",
+    "android": "https://play.google.com/store/apps/details?id=mega.privacy.android.app",
+    "androidPackage": "mega.privacy.android.app",
+    "evidence": {
+      "android": "https://play.google.com/store/apps/details?id=mega.privacy.android.app&hl=en&gl=US",
+      "ios": "https://itunes.apple.com/lookup?id=706857885"
+    },
+    "verifiedTitles": {
+      "android": "MEGA",
+      "ios": "MEGA: Encrypted Cloud Storage"
+    },
+    "verifiedAt": "2026-11-16",
+    "notes": "",
+    "ios": "https://apps.apple.com/us/app/mega-encrypted-cloud-storage/id706857885",
+    "iosBundleId": "mega.ios",
+    "verifiedPublishers": {
+      "android": "Mega Networks LLC",
+      "ios": "Mega Networks LLC"
+    }
+  },
+  {
+    "id": "pcloud",
+    "name": "pCloud",
+    "publisher": "PCLOUD LTD",
+    "android": "https://play.google.com/store/apps/details?id=com.pcloud.pcloud",
+    "androidPackage": "com.pcloud.pcloud",
+    "evidence": {
+      "android": "https://play.google.com/store/apps/details?id=com.pcloud.pcloud&hl=en&gl=US",
+      "ios": "https://itunes.apple.com/lookup?id=692002098"
+    },
+    "verifiedTitles": {
+      "android": "pCloud: Cloud Storage",
+      "ios": "pCloud - Cloud Storage"
+    },
+    "verifiedAt": "2026-11-16",
+    "notes": "",
+    "ios": "https://apps.apple.com/us/app/pcloud-cloud-storage/id692002098",
+    "iosBundleId": "com.pcloud.pcloud",
+    "verifiedPublishers": {
+      "android": "pCloud LTD",
+      "ios": "PCLOUD LTD"
+    }
+  },
+  {
+    "id": "nextcloud",
+    "name": "Nextcloud",
+    "publisher": "Nextcloud GmbH",
+    "android": "https://play.google.com/store/apps/details?id=com.nextcloud.client",
+    "androidPackage": "com.nextcloud.client",
+    "evidence": {
+      "android": "https://play.google.com/store/apps/details?id=com.nextcloud.client&hl=en&gl=US",
+      "ios": "https://itunes.apple.com/lookup?id=1125420102"
+    },
+    "verifiedTitles": {
+      "android": "Nextcloud",
+      "ios": "Nextcloud"
+    },
+    "verifiedAt": "2026-11-16",
+    "notes": "",
+    "ios": "https://apps.apple.com/us/app/nextcloud/id1125420102",
+    "iosBundleId": "it.twsweb.Nextcloud",
+    "verifiedPublishers": {
+      "android": "Nextcloud",
+      "ios": "Nextcloud GmbH"
+    }
+  },
+  {
+    "id": "todoist",
+    "name": "Todoist",
+    "publisher": "Todoist Inc.",
+    "android": "https://play.google.com/store/apps/details?id=com.todoist",
+    "androidPackage": "com.todoist",
+    "evidence": {
+      "android": "https://play.google.com/store/apps/details?id=com.todoist&hl=en&gl=US",
+      "ios": "https://itunes.apple.com/lookup?id=572688855"
+    },
+    "verifiedTitles": {
+      "android": "Todoist: To Do List & Calendar",
+      "ios": "Todoist: To Do List & Calendar"
+    },
+    "verifiedAt": "2026-11-16",
+    "notes": "",
+    "ios": "https://apps.apple.com/us/app/todoist-to-do-list-calendar/id572688855",
+    "iosBundleId": "com.todoist.ios",
+    "verifiedPublishers": {
+      "android": "Todoist Inc.",
+      "ios": "Todoist Inc."
+    }
+  },
+  {
+    "id": "ticktick",
+    "name": "TickTick",
+    "publisher": "Appest Limited",
+    "android": "https://play.google.com/store/apps/details?id=com.ticktick.task",
+    "androidPackage": "com.ticktick.task",
+    "evidence": {
+      "android": "https://play.google.com/store/apps/details?id=com.ticktick.task&hl=en&gl=US",
+      "ios": "https://itunes.apple.com/lookup?id=626144601"
+    },
+    "verifiedTitles": {
+      "android": "TickTick:To Do List & Calendar",
+      "ios": "TickTick:To-Do List & Calendar"
+    },
+    "verifiedAt": "2026-11-16",
+    "notes": "",
+    "ios": "https://apps.apple.com/us/app/ticktick-to-do-list-calendar/id626144601",
+    "iosBundleId": "com.TickTick.task",
+    "verifiedPublishers": {
+      "android": "TickTick Limited",
+      "ios": "Appest Limited"
+    }
+  },
+  {
+    "id": "joplin",
+    "name": "Joplin",
+    "publisher": "Laurent Cozic",
+    "android": "https://play.google.com/store/apps/details?id=net.cozic.joplin",
+    "androidPackage": "net.cozic.joplin",
+    "evidence": {
+      "android": "https://play.google.com/store/apps/details?id=net.cozic.joplin&hl=en&gl=US",
+      "ios": "https://itunes.apple.com/lookup?id=1315599797"
+    },
+    "verifiedTitles": {
+      "android": "Joplin",
+      "ios": "Joplin"
+    },
+    "verifiedAt": "2026-11-16",
+    "notes": "",
+    "ios": "https://apps.apple.com/us/app/joplin/id1315599797",
+    "iosBundleId": "net.cozic.joplin",
+    "verifiedPublishers": {
+      "android": "Laurent Cozic",
+      "ios": "Laurent Cozic"
+    }
+  },
+  {
+    "id": "simplenote",
+    "name": "Simplenote",
+    "publisher": "Automattic, Inc.",
+    "android": "https://play.google.com/store/apps/details?id=com.automattic.simplenote",
+    "androidPackage": "com.automattic.simplenote",
+    "evidence": {
+      "android": "https://play.google.com/store/apps/details?id=com.automattic.simplenote&hl=en&gl=US",
+      "ios": "https://itunes.apple.com/lookup?id=289429962"
+    },
+    "verifiedTitles": {
+      "android": "Simplenote",
+      "ios": "Simplenote"
+    },
+    "verifiedAt": "2026-11-16",
+    "notes": "",
+    "ios": "https://apps.apple.com/us/app/simplenote/id289429962",
+    "iosBundleId": "com.codality.NotationalFlow",
+    "verifiedPublishers": {
+      "android": "Automattic, Inc",
+      "ios": "Automattic, Inc."
+    }
+  },
+  {
+    "id": "standard-notes",
+    "name": "Standard Notes",
+    "publisher": "Standard Notes Ltd.",
+    "android": "https://play.google.com/store/apps/details?id=com.standardnotes",
+    "androidPackage": "com.standardnotes",
+    "evidence": {
+      "android": "https://play.google.com/store/apps/details?id=com.standardnotes&hl=en&gl=US",
+      "ios": "https://itunes.apple.com/lookup?id=1285392450"
+    },
+    "verifiedTitles": {
+      "android": "Standard Notes",
+      "ios": "Standard Notes"
+    },
+    "verifiedAt": "2026-11-16",
+    "notes": "",
+    "ios": "https://apps.apple.com/us/app/standard-notes/id1285392450",
+    "iosBundleId": "com.standardnotes.standardnotes",
+    "verifiedPublishers": {
+      "android": "Standard Notes",
+      "ios": "Standard Notes Ltd."
+    }
+  },
+  {
+    "id": "duolingo",
+    "name": "Duolingo",
+    "publisher": "Duolingo, Inc",
+    "android": "https://play.google.com/store/apps/details?id=com.duolingo",
+    "androidPackage": "com.duolingo",
+    "evidence": {
+      "android": "https://play.google.com/store/apps/details?id=com.duolingo&hl=en&gl=US",
+      "ios": "https://itunes.apple.com/lookup?id=570060128"
+    },
+    "verifiedTitles": {
+      "android": "Duolingo: Learn Languages",
+      "ios": "Duolingo: Learn Languages"
+    },
+    "verifiedAt": "2026-11-16",
+    "notes": "",
+    "ios": "https://apps.apple.com/us/app/duolingo-learn-languages/id570060128",
+    "iosBundleId": "com.duolingo.DuolingoMobile",
+    "verifiedPublishers": {
+      "android": "Duolingo",
+      "ios": "Duolingo, Inc"
+    }
+  },
+  {
+    "id": "khan-academy",
+    "name": "Khan Academy",
+    "publisher": "Khan Academy",
+    "android": "https://play.google.com/store/apps/details?id=org.khanacademy.android",
+    "androidPackage": "org.khanacademy.android",
+    "evidence": {
+      "android": "https://play.google.com/store/apps/details?id=org.khanacademy.android&hl=en&gl=US",
+      "ios": "https://itunes.apple.com/lookup?id=469863705"
+    },
+    "verifiedTitles": {
+      "android": "Khan Academy",
+      "ios": "Khan Academy"
+    },
+    "verifiedAt": "2026-11-16",
+    "notes": "",
+    "ios": "https://apps.apple.com/us/app/khan-academy/id469863705",
+    "iosBundleId": "org.khanacademy.Khan-Academy",
+    "verifiedPublishers": {
+      "android": "Khan Academy",
+      "ios": "Khan Academy"
+    }
+  },
+  {
+    "id": "ankidroid",
+    "name": "AnkiDroid",
+    "publisher": "AnkiDroid Open Source Team",
+    "android": "https://play.google.com/store/apps/details?id=com.ichi2.anki",
+    "androidPackage": "com.ichi2.anki",
+    "evidence": {
+      "android": "https://play.google.com/store/apps/details?id=com.ichi2.anki&hl=en&gl=US"
+    },
+    "verifiedTitles": {
+      "android": "AnkiDroid Flashcards"
+    },
+    "verifiedAt": "2026-11-16",
+    "notes": "Android only; no iOS substitute is listed.",
+    "verifiedPublishers": {
+      "android": "AnkiDroid Open Source Team"
+    }
+  },
+  {
+    "id": "canva",
+    "name": "Canva",
+    "publisher": "Canva Pty Ltd",
+    "android": "https://play.google.com/store/apps/details?id=com.canva.editor",
+    "androidPackage": "com.canva.editor",
+    "evidence": {
+      "android": "https://play.google.com/store/apps/details?id=com.canva.editor&hl=en&gl=US",
+      "ios": "https://itunes.apple.com/lookup?id=897446215"
+    },
+    "verifiedTitles": {
+      "android": "Canva: AI Photo & Video Editor",
+      "ios": "Canva AI Photo & Video Editor"
+    },
+    "verifiedAt": "2026-11-16",
+    "notes": "",
+    "ios": "https://apps.apple.com/us/app/canva-ai-photo-video-editor/id897446215",
+    "iosBundleId": "com.canva.canvaeditor",
+    "verifiedPublishers": {
+      "android": "Canva",
+      "ios": "Canva Pty Ltd"
+    }
+  },
+  {
+    "id": "adobe-acrobat",
+    "name": "Adobe Acrobat",
+    "publisher": "Adobe Inc.",
+    "android": "https://play.google.com/store/apps/details?id=com.adobe.reader",
+    "androidPackage": "com.adobe.reader",
+    "evidence": {
+      "android": "https://play.google.com/store/apps/details?id=com.adobe.reader&hl=en&gl=US",
+      "ios": "https://itunes.apple.com/lookup?id=469337564"
+    },
+    "verifiedTitles": {
+      "android": "Acrobat Reader: PDF Converter",
+      "ios": "Acrobat Reader: PDF Editor"
+    },
+    "verifiedAt": "2026-11-16",
+    "notes": "",
+    "ios": "https://apps.apple.com/us/app/acrobat-reader-pdf-editor/id469337564",
+    "iosBundleId": "com.adobe.Adobe-Reader",
+    "verifiedPublishers": {
+      "android": "Adobe",
+      "ios": "Adobe Inc."
+    }
+  },
+  {
+    "id": "lightroom",
+    "name": "Adobe Lightroom",
+    "publisher": "Adobe Inc.",
+    "android": "https://play.google.com/store/apps/details?id=com.adobe.lrmobile",
+    "androidPackage": "com.adobe.lrmobile",
+    "evidence": {
+      "android": "https://play.google.com/store/apps/details?id=com.adobe.lrmobile&hl=en&gl=US",
+      "ios": "https://itunes.apple.com/lookup?id=878783582"
+    },
+    "verifiedTitles": {
+      "android": "Lightroom Photo Editor & Video",
+      "ios": "Lightroom Photo Editor & Video"
+    },
+    "verifiedAt": "2026-11-16",
+    "notes": "",
+    "ios": "https://apps.apple.com/us/app/lightroom-photo-editor-video/id878783582",
+    "iosBundleId": "com.adobe.lrmobilephone",
+    "verifiedPublishers": {
+      "android": "Adobe",
+      "ios": "Adobe Inc."
+    }
+  },
+  {
+    "id": "snapseed",
+    "name": "Snapseed",
+    "publisher": "Google LLC",
+    "android": "https://play.google.com/store/apps/details?id=com.niksoftware.snapseed",
+    "androidPackage": "com.niksoftware.snapseed",
+    "evidence": {
+      "android": "https://play.google.com/store/apps/details?id=com.niksoftware.snapseed&hl=en&gl=US",
+      "ios": "https://itunes.apple.com/lookup?id=439438619"
+    },
+    "verifiedTitles": {
+      "android": "Snapseed",
+      "ios": "Snapseed: Photo Editor, Camera"
+    },
+    "verifiedAt": "2026-11-16",
+    "notes": "",
+    "ios": "https://apps.apple.com/us/app/snapseed-photo-editor-camera/id439438619",
+    "iosBundleId": "com.niksoftware.snapseedforipad",
+    "verifiedPublishers": {
+      "android": "Google LLC",
+      "ios": "Google LLC"
+    }
+  },
+  {
+    "id": "capcut",
+    "name": "CapCut",
+    "publisher": "BYTEDANCE PTE. LTD.",
+    "android": "https://play.google.com/store/apps/details?id=com.lemon.lvoverseas",
+    "androidPackage": "com.lemon.lvoverseas",
+    "evidence": {
+      "android": "https://play.google.com/store/apps/details?id=com.lemon.lvoverseas&hl=en&gl=US",
+      "ios": "https://itunes.apple.com/lookup?id=1500855883"
+    },
+    "verifiedTitles": {
+      "android": "CapCut - Video Editor",
+      "ios": "CapCut: Photo & Video Editor"
+    },
+    "verifiedAt": "2026-11-16",
+    "notes": "",
+    "ios": "https://apps.apple.com/us/app/capcut-photo-video-editor/id1500855883",
+    "iosBundleId": "com.lemon.lvoverseas",
+    "verifiedPublishers": {
+      "android": "Bytedance Pte. Ltd.",
+      "ios": "BYTEDANCE PTE. LTD."
+    }
+  },
+  {
+    "id": "inshot",
+    "name": "InShot",
+    "publisher": "SHANTANU PTE. LTD.",
+    "android": "https://play.google.com/store/apps/details?id=com.camerasideas.instashot",
+    "androidPackage": "com.camerasideas.instashot",
+    "evidence": {
+      "android": "https://play.google.com/store/apps/details?id=com.camerasideas.instashot&hl=en&gl=US",
+      "ios": "https://itunes.apple.com/lookup?id=997362197"
+    },
+    "verifiedTitles": {
+      "android": "Video Editor & Maker - InShot",
+      "ios": "InShot - Video Editor"
+    },
+    "verifiedAt": "2026-11-16",
+    "notes": "",
+    "ios": "https://apps.apple.com/us/app/inshot-video-editor/id997362197",
+    "iosBundleId": "com.camerasideas.InstaShot",
+    "verifiedPublishers": {
+      "android": "InShot Video Editor",
+      "ios": "SHANTANU PTE. LTD."
+    }
+  },
+  {
+    "id": "shazam",
+    "name": "Shazam",
+    "publisher": "Apple Inc.",
+    "android": "https://play.google.com/store/apps/details?id=com.shazam.android",
+    "androidPackage": "com.shazam.android",
+    "evidence": {
+      "android": "https://play.google.com/store/apps/details?id=com.shazam.android&hl=en&gl=US",
+      "ios": "https://itunes.apple.com/lookup?id=284993459"
+    },
+    "verifiedTitles": {
+      "android": "Shazam: Find Music & Concerts",
+      "ios": "Shazam: Find Music & Concerts"
+    },
+    "verifiedAt": "2026-11-16",
+    "notes": "",
+    "ios": "https://apps.apple.com/us/app/shazam-find-music-concerts/id284993459",
+    "iosBundleId": "com.shazam.Shazam",
+    "verifiedPublishers": {
+      "android": "Apple Inc.",
+      "ios": "Apple Inc."
+    }
+  },
+  {
+    "id": "soundcloud",
+    "name": "SoundCloud",
+    "publisher": "SoundCloud Global Limited & Co KG",
+    "android": "https://play.google.com/store/apps/details?id=com.soundcloud.android",
+    "androidPackage": "com.soundcloud.android",
+    "evidence": {
+      "android": "https://play.google.com/store/apps/details?id=com.soundcloud.android&hl=en&gl=US",
+      "ios": "https://itunes.apple.com/lookup?id=336353151"
+    },
+    "verifiedTitles": {
+      "android": "SoundCloud: Discover Music",
+      "ios": "SoundCloud: Discover New Music"
+    },
+    "verifiedAt": "2026-11-16",
+    "notes": "",
+    "ios": "https://apps.apple.com/us/app/soundcloud-discover-new-music/id336353151",
+    "iosBundleId": "com.soundcloud.TouchApp",
+    "verifiedPublishers": {
+      "android": "SoundCloud",
+      "ios": "SoundCloud Global Limited & Co KG"
+    }
+  },
+  {
+    "id": "twitch",
+    "name": "Twitch",
+    "publisher": "Twitch Interactive, Inc.",
+    "android": "https://play.google.com/store/apps/details?id=tv.twitch.android.app",
+    "androidPackage": "tv.twitch.android.app",
+    "evidence": {
+      "android": "https://play.google.com/store/apps/details?id=tv.twitch.android.app&hl=en&gl=US",
+      "ios": "https://itunes.apple.com/lookup?id=460177396"
+    },
+    "verifiedTitles": {
+      "android": "Twitch: Live Streaming",
+      "ios": "Twitch: Live Streaming"
+    },
+    "verifiedAt": "2026-11-16",
+    "notes": "",
+    "ios": "https://apps.apple.com/us/app/twitch-live-streaming/id460177396",
+    "iosBundleId": "tv.twitch",
+    "verifiedPublishers": {
+      "android": "Twitch Interactive, Inc.",
+      "ios": "Twitch Interactive, Inc."
+    }
+  },
+  {
+    "id": "pocket-casts",
+    "name": "Pocket Casts",
+    "publisher": "Automattic, Inc.",
+    "android": "https://play.google.com/store/apps/details?id=au.com.shiftyjelly.pocketcasts",
+    "androidPackage": "au.com.shiftyjelly.pocketcasts",
+    "evidence": {
+      "android": "https://play.google.com/store/apps/details?id=au.com.shiftyjelly.pocketcasts&hl=en&gl=US",
+      "ios": "https://itunes.apple.com/lookup?id=414834813"
+    },
+    "verifiedTitles": {
+      "android": "Pocket Casts - Podcast App",
+      "ios": "Pocket Casts: Podcast Player"
+    },
+    "verifiedAt": "2026-11-16",
+    "notes": "",
+    "ios": "https://apps.apple.com/us/app/pocket-casts-podcast-player/id414834813",
+    "iosBundleId": "au.com.shiftyjelly.podcasts",
+    "verifiedPublishers": {
+      "android": "Automattic, Inc",
+      "ios": "Automattic, Inc."
+    }
+  },
+  {
+    "id": "audible",
+    "name": "Audible",
+    "publisher": "Audible, Inc.",
+    "android": "https://play.google.com/store/apps/details?id=com.audible.application",
+    "androidPackage": "com.audible.application",
+    "evidence": {
+      "android": "https://play.google.com/store/apps/details?id=com.audible.application&hl=en&gl=US",
+      "ios": "https://itunes.apple.com/lookup?id=379693831"
+    },
+    "verifiedTitles": {
+      "android": "Audible: Audiobooks & Podcasts",
+      "ios": "Audible: Audiobooks & Podcasts"
+    },
+    "verifiedAt": "2026-11-16",
+    "notes": "",
+    "ios": "https://apps.apple.com/us/app/audible-audiobooks-podcasts/id379693831",
+    "iosBundleId": "com.audible.iphone",
+    "verifiedPublishers": {
+      "android": "Audible, Inc.",
+      "ios": "Audible, Inc."
+    }
+  },
+  {
+    "id": "kindle",
+    "name": "Amazon Kindle",
+    "publisher": "AMZN Mobile LLC",
+    "android": "https://play.google.com/store/apps/details?id=com.amazon.kindle",
+    "androidPackage": "com.amazon.kindle",
+    "evidence": {
+      "android": "https://play.google.com/store/apps/details?id=com.amazon.kindle&hl=en&gl=US",
+      "ios": "https://itunes.apple.com/lookup?id=302584613"
+    },
+    "verifiedTitles": {
+      "android": "Amazon Kindle: Reading App",
+      "ios": "Amazon Kindle: Reading App"
+    },
+    "verifiedAt": "2026-11-16",
+    "notes": "",
+    "ios": "https://apps.apple.com/us/app/amazon-kindle-reading-app/id302584613",
+    "iosBundleId": "com.amazon.Lassen",
+    "verifiedPublishers": {
+      "android": "Amazon Mobile LLC",
+      "ios": "AMZN Mobile LLC"
+    }
+  },
+  {
+    "id": "reddit",
+    "name": "Reddit",
+    "publisher": "REDDIT, INC.",
+    "android": "https://play.google.com/store/apps/details?id=com.reddit.frontpage",
+    "androidPackage": "com.reddit.frontpage",
+    "evidence": {
+      "android": "https://play.google.com/store/apps/details?id=com.reddit.frontpage&hl=en&gl=US",
+      "ios": "https://itunes.apple.com/lookup?id=1064216828"
+    },
+    "verifiedTitles": {
+      "android": "Reddit",
+      "ios": "Reddit"
+    },
+    "verifiedAt": "2026-11-16",
+    "notes": "",
+    "ios": "https://apps.apple.com/us/app/reddit/id1064216828",
+    "iosBundleId": "com.reddit.Reddit",
+    "verifiedPublishers": {
+      "android": "reddit Inc.",
+      "ios": "REDDIT, INC."
+    }
+  },
+  {
+    "id": "pinterest",
+    "name": "Pinterest",
+    "publisher": "Pinterest, Inc.",
+    "android": "https://play.google.com/store/apps/details?id=com.pinterest",
+    "androidPackage": "com.pinterest",
+    "evidence": {
+      "android": "https://play.google.com/store/apps/details?id=com.pinterest&hl=en&gl=US",
+      "ios": "https://itunes.apple.com/lookup?id=429047995"
+    },
+    "verifiedTitles": {
+      "android": "Pinterest",
+      "ios": "Pinterest"
+    },
+    "verifiedAt": "2026-11-16",
+    "notes": "",
+    "ios": "https://apps.apple.com/us/app/pinterest/id429047995",
+    "iosBundleId": "pinterest",
+    "verifiedPublishers": {
+      "android": "Pinterest",
+      "ios": "Pinterest, Inc."
+    }
+  },
+  {
+    "id": "instagram",
+    "name": "Instagram",
+    "publisher": "Instagram, Inc.",
+    "android": "https://play.google.com/store/apps/details?id=com.instagram.android",
+    "androidPackage": "com.instagram.android",
+    "evidence": {
+      "android": "https://play.google.com/store/apps/details?id=com.instagram.android&hl=en&gl=US",
+      "ios": "https://itunes.apple.com/lookup?id=389801252"
+    },
+    "verifiedTitles": {
+      "android": "Instagram",
+      "ios": "Instagram"
+    },
+    "verifiedAt": "2026-11-16",
+    "notes": "",
+    "ios": "https://apps.apple.com/us/app/instagram/id389801252",
+    "iosBundleId": "com.burbn.instagram",
+    "verifiedPublishers": {
+      "android": "Instagram",
+      "ios": "Instagram, Inc."
+    }
+  },
+  {
+    "id": "tiktok",
+    "name": "TikTok",
+    "publisher": "TIKTOK PTE. LTD.",
+    "android": "https://play.google.com/store/apps/details?id=com.zhiliaoapp.musically",
+    "androidPackage": "com.zhiliaoapp.musically",
+    "evidence": {
+      "android": "https://play.google.com/store/apps/details?id=com.zhiliaoapp.musically&hl=en&gl=US",
+      "ios": "https://itunes.apple.com/lookup?id=835599320"
+    },
+    "verifiedTitles": {
+      "android": "TikTok - Videos, Shop & LIVE",
+      "ios": "TikTok - Videos, Shop & LIVE"
+    },
+    "verifiedAt": "2026-11-16",
+    "notes": "",
+    "ios": "https://apps.apple.com/us/app/tiktok-videos-shop-live/id835599320",
+    "iosBundleId": "com.zhiliaoapp.musically",
+    "verifiedPublishers": {
+      "android": "TikTok Pte. Ltd.",
+      "ios": "TIKTOK PTE. LTD."
+    }
+  },
+  {
+    "id": "ente-auth",
+    "name": "Ente Auth",
+    "publisher": "Ente Technologies, Inc.",
+    "android": "https://play.google.com/store/apps/details?id=io.ente.auth",
+    "androidPackage": "io.ente.auth",
+    "evidence": {
+      "android": "https://play.google.com/store/apps/details?id=io.ente.auth&hl=en&gl=US",
+      "ios": "https://itunes.apple.com/lookup?id=6444121398"
+    },
+    "verifiedTitles": {
+      "android": "Ente Auth - 2FA Authenticator",
+      "ios": "Ente Auth - 2FA Authenticator"
+    },
+    "verifiedAt": "2026-11-16",
+    "notes": "",
+    "ios": "https://apps.apple.com/us/app/ente-auth-2fa-authenticator/id6444121398",
+    "iosBundleId": "io.ente.auth",
+    "verifiedPublishers": {
+      "android": "Ente Technologies, Inc.",
+      "ios": "Ente Technologies, Inc."
+    }
+  },
+  {
+    "id": "localsend",
+    "name": "LocalSend",
+    "publisher": "Tien Do Nam",
+    "android": "https://play.google.com/store/apps/details?id=org.localsend.localsend_app",
+    "androidPackage": "org.localsend.localsend_app",
+    "evidence": {
+      "android": "https://play.google.com/store/apps/details?id=org.localsend.localsend_app&hl=en&gl=US",
+      "ios": "https://itunes.apple.com/lookup?id=1661733229"
+    },
+    "verifiedTitles": {
+      "android": "LocalSend: Transfer Files",
+      "ios": "LocalSend"
+    },
+    "verifiedAt": "2026-11-16",
+    "notes": "",
+    "ios": "https://apps.apple.com/us/app/localsend/id1661733229",
+    "iosBundleId": "org.localsend.localsendApp",
+    "verifiedPublishers": {
+      "android": "Tien Nam Do",
+      "ios": "Tien Do Nam"
+    }
+  },
+  {
+    "id": "kde-connect",
+    "name": "KDE Connect",
+    "publisher": "K Desktop Environment e.V.",
+    "android": "https://play.google.com/store/apps/details?id=org.kde.kdeconnect_tp",
+    "androidPackage": "org.kde.kdeconnect_tp",
+    "evidence": {
+      "android": "https://play.google.com/store/apps/details?id=org.kde.kdeconnect_tp&hl=en&gl=US",
+      "ios": "https://itunes.apple.com/lookup?id=1580245991"
+    },
+    "verifiedTitles": {
+      "android": "KDE Connect",
+      "ios": "KDE Connect"
+    },
+    "verifiedAt": "2026-11-16",
+    "notes": "",
+    "ios": "https://apps.apple.com/us/app/kde-connect/id1580245991",
+    "iosBundleId": "org.kde.kdeconnect",
+    "verifiedPublishers": {
+      "android": "KDE Community",
+      "ios": "K Desktop Environment e.V."
+    }
   }
 ]

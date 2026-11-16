@@ -1,4 +1,4 @@
-// Package IDs and mobile store links are maintained explicitly.
+// Explicit package identifiers and verified official mobile store links.
 export const APPS = [
   {
     "id": "chrome",
@@ -511,5 +511,2196 @@ export const APPS = [
     "icon": "assets/apps/github-mobile.png",
     "android": "https://play.google.com/store/apps/details?id=com.github.android",
     "ios": "https://apps.apple.com/us/app/github/id1477376905"
+  },
+  {
+    "id": "edge",
+    "name": "Microsoft Edge",
+    "category": "browsers",
+    "description": {
+      "tr": "Microsoft'un web tarayıcısı",
+      "en": "Microsoft's cross-platform web browser."
+    },
+    "icon": "assets/apps/edge.png",
+    "windows": "Microsoft.Edge",
+    "macos": {
+      "kind": "cask",
+      "id": "microsoft-edge"
+    },
+    "linux": "com.microsoft.Edge"
+  },
+  {
+    "id": "vivaldi",
+    "name": "Vivaldi",
+    "category": "browsers",
+    "description": {
+      "tr": "Özelleştirilebilir web tarayıcısı",
+      "en": "Customizable browser with built-in productivity tools."
+    },
+    "icon": "assets/apps/vivaldi.png",
+    "windows": "Vivaldi.Vivaldi",
+    "macos": {
+      "kind": "cask",
+      "id": "vivaldi"
+    },
+    "linux": "com.vivaldi.Vivaldi"
+  },
+  {
+    "id": "operagx",
+    "name": "Opera GX",
+    "category": "browsers",
+    "description": {
+      "tr": "Oyuncular için web tarayıcısı",
+      "en": "Gaming browser with resource controls."
+    },
+    "icon": "assets/apps/operagx.png",
+    "windows": "Opera.OperaGX",
+    "macos": {
+      "kind": "cask",
+      "id": "opera-gx"
+    }
+  },
+  {
+    "id": "librewolf",
+    "name": "LibreWolf",
+    "category": "browsers",
+    "description": {
+      "tr": "Gizlilik odaklı Firefox türevi",
+      "en": "Independent Firefox-based browser focused on privacy."
+    },
+    "icon": "assets/apps/librewolf.png",
+    "windows": "LibreWolf.LibreWolf",
+    "macos": {
+      "kind": "cask",
+      "id": "librewolf"
+    },
+    "linux": "io.gitlab.librewolf-community"
+  },
+  {
+    "id": "tor-browser",
+    "name": "Tor Browser",
+    "category": "browsers",
+    "description": {
+      "tr": "Tor ağıyla özel tarama",
+      "en": "Private browsing through the Tor network."
+    },
+    "icon": "assets/apps/tor-browser.png",
+    "windows": "TorProject.TorBrowser",
+    "macos": {
+      "kind": "cask",
+      "id": "tor-browser"
+    },
+    "linux": "org.torproject.torbrowser-launcher"
+  },
+  {
+    "id": "paintnet",
+    "name": "paint.net",
+    "category": "design",
+    "description": {
+      "tr": "Hafif fotoğraf ve görsel düzenleme",
+      "en": "Lightweight image and photo editor for Windows."
+    },
+    "icon": "assets/apps/paintnet.png",
+    "windows": "dotPDN.PaintDotNet"
+  },
+  {
+    "id": "gimp",
+    "name": "GIMP",
+    "category": "design",
+    "description": {
+      "tr": "Gelişmiş görsel düzenleme",
+      "en": "Open-source image editing and photo retouching."
+    },
+    "icon": "assets/apps/gimp.png",
+    "windows": "GIMP.GIMP.3",
+    "macos": {
+      "kind": "cask",
+      "id": "gimp"
+    },
+    "linux": "org.gimp.GIMP"
+  },
+  {
+    "id": "krita",
+    "name": "Krita",
+    "category": "design",
+    "description": {
+      "tr": "Dijital çizim ve boyama",
+      "en": "Professional digital painting and illustration."
+    },
+    "icon": "assets/apps/krita.png",
+    "windows": "KDE.Krita",
+    "macos": {
+      "kind": "cask",
+      "id": "krita"
+    },
+    "linux": "org.kde.krita"
+  },
+  {
+    "id": "inkscape",
+    "name": "Inkscape",
+    "category": "design",
+    "description": {
+      "tr": "Vektörel çizim ve tasarım",
+      "en": "Open-source vector graphics editor."
+    },
+    "icon": "assets/apps/inkscape.png",
+    "windows": "Inkscape.Inkscape",
+    "macos": {
+      "kind": "cask",
+      "id": "inkscape"
+    },
+    "linux": "org.inkscape.Inkscape"
+  },
+  {
+    "id": "blender",
+    "name": "Blender",
+    "category": "design",
+    "description": {
+      "tr": "3B modelleme ve animasyon",
+      "en": "3D modeling, animation and rendering."
+    },
+    "icon": "assets/apps/blender.png",
+    "windows": "BlenderFoundation.Blender",
+    "macos": {
+      "kind": "cask",
+      "id": "blender"
+    },
+    "linux": "org.blender.Blender"
+  },
+  {
+    "id": "figma",
+    "name": "Figma",
+    "category": "design",
+    "description": {
+      "tr": "Arayüz ve prototip tasarımı",
+      "en": "Collaborative interface design and prototyping."
+    },
+    "icon": "assets/apps/figma.png",
+    "windows": "Figma.Figma",
+    "macos": {
+      "kind": "cask",
+      "id": "figma"
+    }
+  },
+  {
+    "id": "freecad",
+    "name": "FreeCAD",
+    "category": "design",
+    "description": {
+      "tr": "Parametrik 3B CAD tasarımı",
+      "en": "Parametric 3D CAD modeling."
+    },
+    "icon": "assets/apps/freecad.png",
+    "windows": "FreeCAD.FreeCAD",
+    "macos": {
+      "kind": "cask",
+      "id": "freecad"
+    },
+    "linux": "org.freecad.FreeCAD"
+  },
+  {
+    "id": "openscad",
+    "name": "OpenSCAD",
+    "category": "design",
+    "description": {
+      "tr": "Kodla 3B model tasarımı",
+      "en": "Create precise 3D models with code."
+    },
+    "icon": "assets/apps/openscad.png",
+    "windows": "OpenSCAD.OpenSCAD",
+    "linux": "org.openscad.OpenSCAD"
+  },
+  {
+    "id": "kicad",
+    "name": "KiCad",
+    "category": "design",
+    "description": {
+      "tr": "Elektronik devre ve PCB tasarımı",
+      "en": "Electronic schematic and PCB design."
+    },
+    "icon": "assets/apps/kicad.png",
+    "windows": "KiCad.KiCad",
+    "macos": {
+      "kind": "cask",
+      "id": "kicad"
+    },
+    "linux": "org.kicad.KiCad"
+  },
+  {
+    "id": "prusaslicer",
+    "name": "PrusaSlicer",
+    "category": "design",
+    "description": {
+      "tr": "3B yazıcı için dilimleme",
+      "en": "Prepare models for 3D printing."
+    },
+    "icon": "assets/apps/prusaslicer.png",
+    "windows": "Prusa3D.PrusaSlicer",
+    "macos": {
+      "kind": "cask",
+      "id": "prusaslicer"
+    },
+    "linux": "com.prusa3d.PrusaSlicer"
+  },
+  {
+    "id": "orcaslicer",
+    "name": "OrcaSlicer",
+    "category": "design",
+    "description": {
+      "tr": "3B baskı hazırlama ve dilimleme",
+      "en": "Advanced model slicing for 3D printers."
+    },
+    "icon": "assets/apps/orcaslicer.png",
+    "windows": "SoftFever.OrcaSlicer",
+    "macos": {
+      "kind": "cask",
+      "id": "orcaslicer"
+    }
+  },
+  {
+    "id": "cura",
+    "name": "UltiMaker Cura",
+    "category": "design",
+    "description": {
+      "tr": "3B yazıcı modeli hazırlama",
+      "en": "Accessible slicing software for 3D printing."
+    },
+    "icon": "assets/apps/cura.png",
+    "windows": "Ultimaker.Cura",
+    "macos": {
+      "kind": "cask",
+      "id": "ultimaker-cura"
+    },
+    "linux": "com.ultimaker.cura"
+  },
+  {
+    "id": "darktable",
+    "name": "darktable",
+    "category": "design",
+    "description": {
+      "tr": "RAW fotoğraf iş akışı",
+      "en": "Non-destructive RAW photography workflow."
+    },
+    "icon": "assets/apps/darktable.png",
+    "windows": "darktable.darktable",
+    "linux": "org.darktable.Darktable"
+  },
+  {
+    "id": "rawtherapee",
+    "name": "RawTherapee",
+    "category": "design",
+    "description": {
+      "tr": "RAW fotoğraf düzenleme",
+      "en": "Advanced RAW photo processing."
+    },
+    "icon": "assets/apps/rawtherapee.png",
+    "windows": "RawTherapee.RawTherapee",
+    "macos": {
+      "kind": "cask",
+      "id": "rawtherapee"
+    },
+    "linux": "com.rawtherapee.RawTherapee"
+  },
+  {
+    "id": "obs-studio",
+    "name": "OBS Studio",
+    "category": "media",
+    "description": {
+      "tr": "Canlı yayın ve ekran kaydı",
+      "en": "Live streaming and screen recording."
+    },
+    "icon": "assets/apps/obs-studio.png",
+    "windows": "OBSProject.OBSStudio",
+    "macos": {
+      "kind": "cask",
+      "id": "obs"
+    },
+    "linux": "com.obsproject.Studio"
+  },
+  {
+    "id": "audacity",
+    "name": "Audacity",
+    "category": "media",
+    "description": {
+      "tr": "Ses kaydı ve düzenleme",
+      "en": "Multi-track audio recording and editing."
+    },
+    "icon": "assets/apps/audacity.png",
+    "windows": "Audacity.Audacity",
+    "macos": {
+      "kind": "cask",
+      "id": "audacity"
+    },
+    "linux": "org.audacityteam.Audacity"
+  },
+  {
+    "id": "handbrake",
+    "name": "HandBrake",
+    "category": "media",
+    "description": {
+      "tr": "Video dönüştürme ve sıkıştırma",
+      "en": "Open-source video transcoding and compression."
+    },
+    "icon": "assets/apps/handbrake.png",
+    "windows": "HandBrake.HandBrake",
+    "macos": {
+      "kind": "cask",
+      "id": "handbrake-app"
+    },
+    "linux": "fr.handbrake.ghb"
+  },
+  {
+    "id": "kdenlive",
+    "name": "Kdenlive",
+    "category": "media",
+    "description": {
+      "tr": "Çok kanallı video düzenleme",
+      "en": "Non-linear multi-track video editing."
+    },
+    "icon": "assets/apps/kdenlive.png",
+    "windows": "KDE.Kdenlive",
+    "macos": {
+      "kind": "cask",
+      "id": "kdenlive"
+    },
+    "linux": "org.kde.kdenlive"
+  },
+  {
+    "id": "shotcut",
+    "name": "Shotcut",
+    "category": "media",
+    "description": {
+      "tr": "Esnek video düzenleme",
+      "en": "Cross-platform video editing."
+    },
+    "icon": "assets/apps/shotcut.png",
+    "windows": "Meltytech.Shotcut",
+    "macos": {
+      "kind": "cask",
+      "id": "shotcut"
+    },
+    "linux": "org.shotcut.Shotcut"
+  },
+  {
+    "id": "openshot",
+    "name": "OpenShot",
+    "category": "media",
+    "description": {
+      "tr": "Kolay video düzenleme",
+      "en": "Approachable open-source video editor."
+    },
+    "icon": "assets/apps/openshot.png",
+    "windows": "OpenShot.OpenShot",
+    "macos": {
+      "kind": "cask",
+      "id": "openshot-video-editor"
+    },
+    "linux": "org.openshot.OpenShot"
+  },
+  {
+    "id": "aimp",
+    "name": "AIMP",
+    "category": "media",
+    "description": {
+      "tr": "Hafif müzik oynatıcı",
+      "en": "Lightweight audio player with library tools."
+    },
+    "icon": "assets/apps/aimp.png",
+    "windows": "AIMP.AIMP"
+  },
+  {
+    "id": "foobar2000",
+    "name": "foobar2000",
+    "category": "media",
+    "description": {
+      "tr": "Özelleştirilebilir ses oynatıcı",
+      "en": "Advanced customizable audio player."
+    },
+    "icon": "assets/apps/foobar2000.png",
+    "windows": "PeterPawlowski.foobar2000",
+    "macos": {
+      "kind": "cask",
+      "id": "foobar2000"
+    }
+  },
+  {
+    "id": "jellyfin",
+    "name": "Jellyfin Media Player",
+    "category": "media",
+    "description": {
+      "tr": "Kişisel medya sunucusu istemcisi",
+      "en": "Desktop player for your Jellyfin media server."
+    },
+    "icon": "assets/apps/jellyfin.png",
+    "windows": "Jellyfin.JellyfinMediaPlayer",
+    "macos": {
+      "kind": "cask",
+      "id": "jellyfin-media-player"
+    }
+  },
+  {
+    "id": "stremio",
+    "name": "Stremio",
+    "category": "media",
+    "description": {
+      "tr": "Medya kütüphanesi ve oynatıcı",
+      "en": "Organize and watch media in one place."
+    },
+    "icon": "assets/apps/stremio.png",
+    "windows": "Stremio.Stremio",
+    "macos": {
+      "kind": "cask",
+      "id": "stremio"
+    },
+    "linux": "com.stremio.Stremio"
+  },
+  {
+    "id": "sublime-text",
+    "name": "Sublime Text",
+    "category": "developer",
+    "description": {
+      "tr": "Hızlı metin ve kod editörü",
+      "en": "Fast, extensible text and source code editor."
+    },
+    "icon": "assets/apps/sublime-text.png",
+    "windows": "SublimeHQ.SublimeText.4",
+    "macos": {
+      "kind": "cask",
+      "id": "sublime-text"
+    }
+  },
+  {
+    "id": "zed",
+    "name": "Zed",
+    "category": "developer",
+    "description": {
+      "tr": "Hızlı ve ortak çalışılan kod editörü",
+      "en": "High-performance collaborative code editor."
+    },
+    "icon": "assets/apps/zed.png",
+    "windows": "ZedIndustries.Zed",
+    "macos": {
+      "kind": "cask",
+      "id": "zed"
+    },
+    "linux": "dev.zed.Zed"
+  },
+  {
+    "id": "cursor",
+    "name": "Cursor",
+    "category": "developer",
+    "description": {
+      "tr": "Yapay zekâ destekli kod editörü",
+      "en": "AI-assisted code editor."
+    },
+    "icon": "assets/apps/cursor.png",
+    "windows": "Anysphere.Cursor",
+    "macos": {
+      "kind": "cask",
+      "id": "cursor"
+    }
+  },
+  {
+    "id": "vscodium",
+    "name": "VSCodium",
+    "category": "developer",
+    "description": {
+      "tr": "Açık kaynak kod editörü",
+      "en": "Community-driven open-source code editor."
+    },
+    "icon": "assets/apps/vscodium.png",
+    "windows": "VSCodium.VSCodium",
+    "macos": {
+      "kind": "cask",
+      "id": "vscodium"
+    },
+    "linux": "com.vscodium.codium"
+  },
+  {
+    "id": "android-studio",
+    "name": "Android Studio",
+    "category": "developer",
+    "description": {
+      "tr": "Android uygulama geliştirme",
+      "en": "Official IDE for Android application development."
+    },
+    "icon": "assets/apps/android-studio.png",
+    "windows": "Google.AndroidStudio",
+    "macos": {
+      "kind": "cask",
+      "id": "android-studio"
+    },
+    "linux": "com.google.AndroidStudio"
+  },
+  {
+    "id": "intellij-idea",
+    "name": "IntelliJ IDEA",
+    "category": "developer",
+    "description": {
+      "tr": "Java ve Kotlin geliştirme ortamı",
+      "en": "Development environment for Java and Kotlin."
+    },
+    "icon": "assets/apps/intellij-idea.png",
+    "windows": "JetBrains.IntelliJIDEA.Community",
+    "macos": {
+      "kind": "cask",
+      "id": "intellij-idea-ce"
+    },
+    "linux": "com.jetbrains.IntelliJ-IDEA-Community"
+  },
+  {
+    "id": "pycharm",
+    "name": "PyCharm",
+    "category": "developer",
+    "description": {
+      "tr": "Python geliştirme ortamı",
+      "en": "Python development environment."
+    },
+    "icon": "assets/apps/pycharm.png",
+    "windows": "JetBrains.PyCharm.Community",
+    "macos": {
+      "kind": "cask",
+      "id": "pycharm-ce"
+    },
+    "linux": "com.jetbrains.PyCharm-Community"
+  },
+  {
+    "id": "postman",
+    "name": "Postman",
+    "category": "developer",
+    "description": {
+      "tr": "API geliştirme ve test",
+      "en": "Build, test and collaborate on APIs."
+    },
+    "icon": "assets/apps/postman.png",
+    "windows": "Postman.Postman",
+    "macos": {
+      "kind": "cask",
+      "id": "postman"
+    },
+    "linux": "com.getpostman.Postman"
+  },
+  {
+    "id": "insomnia",
+    "name": "Insomnia",
+    "category": "developer",
+    "description": {
+      "tr": "API istemcisi ve test araçları",
+      "en": "API client for development and testing."
+    },
+    "icon": "assets/apps/insomnia.png",
+    "windows": "Insomnia.Insomnia",
+    "macos": {
+      "kind": "cask",
+      "id": "insomnia"
+    },
+    "linux": "rest.insomnia.Insomnia"
+  },
+  {
+    "id": "dbeaver",
+    "name": "DBeaver Community",
+    "category": "developer",
+    "description": {
+      "tr": "Veritabanı yönetimi",
+      "en": "Universal database management application."
+    },
+    "icon": "assets/apps/dbeaver.png",
+    "windows": "DBeaver.DBeaver.Community",
+    "macos": {
+      "kind": "cask",
+      "id": "dbeaver-community"
+    },
+    "linux": "io.dbeaver.DBeaverCommunity"
+  },
+  {
+    "id": "sqlite-browser",
+    "name": "DB Browser for SQLite",
+    "category": "developer",
+    "description": {
+      "tr": "SQLite veritabanı düzenleme",
+      "en": "Visual editor for SQLite databases."
+    },
+    "icon": "assets/apps/sqlite-browser.png",
+    "windows": "DBBrowserForSQLite.DBBrowserForSQLite",
+    "macos": {
+      "kind": "cask",
+      "id": "db-browser-for-sqlite"
+    },
+    "linux": "org.sqlitebrowser.sqlitebrowser"
+  },
+  {
+    "id": "putty",
+    "name": "PuTTY",
+    "category": "developer",
+    "description": {
+      "tr": "SSH ve terminal bağlantıları",
+      "en": "SSH, serial and terminal connection client."
+    },
+    "icon": "assets/apps/putty.png",
+    "windows": "PuTTY.PuTTY",
+    "linux": "uk.org.greenend.chiark.sgtatham.putty"
+  },
+  {
+    "id": "winscp",
+    "name": "WinSCP",
+    "category": "developer",
+    "description": {
+      "tr": "SFTP ve FTP dosya aktarımı",
+      "en": "Secure SFTP and FTP file transfer for Windows."
+    },
+    "icon": "assets/apps/winscp.png",
+    "windows": "WinSCP.WinSCP"
+  },
+  {
+    "id": "filezilla",
+    "name": "FileZilla",
+    "category": "developer",
+    "description": {
+      "tr": "FTP ve SFTP istemcisi",
+      "en": "Cross-platform FTP and SFTP client."
+    },
+    "icon": "assets/apps/filezilla.png",
+    "linux": "org.filezillaproject.Filezilla"
+  },
+  {
+    "id": "windows-terminal",
+    "name": "Windows Terminal",
+    "category": "developer",
+    "description": {
+      "tr": "Modern Windows terminali",
+      "en": "Modern multi-tab terminal for Windows."
+    },
+    "icon": "assets/apps/windows-terminal.png",
+    "windows": "Microsoft.WindowsTerminal"
+  },
+  {
+    "id": "rufus",
+    "name": "Rufus",
+    "category": "utilities",
+    "description": {
+      "tr": "Önyüklenebilir USB hazırlama",
+      "en": "Create bootable USB drives."
+    },
+    "icon": "assets/apps/rufus.png",
+    "windows": "Rufus.Rufus"
+  },
+  {
+    "id": "balena-etcher",
+    "name": "balenaEtcher",
+    "category": "utilities",
+    "description": {
+      "tr": "USB ve SD karta imaj yazma",
+      "en": "Flash OS images to USB drives and SD cards."
+    },
+    "icon": "assets/apps/balena-etcher.png",
+    "windows": "Balena.Etcher",
+    "macos": {
+      "kind": "cask",
+      "id": "balenaetcher"
+    }
+  },
+  {
+    "id": "ventoy",
+    "name": "Ventoy",
+    "category": "utilities",
+    "description": {
+      "tr": "Çoklu işletim sistemli USB",
+      "en": "Boot multiple operating system images from one USB."
+    },
+    "icon": "assets/apps/ventoy.png",
+    "windows": "Ventoy.Ventoy"
+  },
+  {
+    "id": "peazip",
+    "name": "PeaZip",
+    "category": "utilities",
+    "description": {
+      "tr": "Arşiv oluşturma ve açma",
+      "en": "Open-source file archiver and compression tool."
+    },
+    "icon": "assets/apps/peazip.png",
+    "windows": "Giorgiotani.Peazip",
+    "linux": "io.github.peazip.PeaZip"
+  },
+  {
+    "id": "nanazip",
+    "name": "NanaZip",
+    "category": "utilities",
+    "description": {
+      "tr": "Windows için modern arşiv yöneticisi",
+      "en": "Modern file archiver integrated with Windows."
+    },
+    "icon": "assets/apps/nanazip.png",
+    "windows": "M2Team.NanaZip"
+  },
+  {
+    "id": "bulk-crap-uninstaller",
+    "name": "Bulk Crap Uninstaller",
+    "category": "utilities",
+    "description": {
+      "tr": "Toplu program kaldırma",
+      "en": "Remove many unwanted programs in one workflow."
+    },
+    "icon": "assets/apps/bulk-crap-uninstaller.png",
+    "windows": "Klocman.BulkCrapUninstaller"
+  },
+  {
+    "id": "unigetui",
+    "name": "UniGetUI",
+    "category": "utilities",
+    "description": {
+      "tr": "Paket yöneticileri için görsel arayüz",
+      "en": "Graphical manager for multiple package sources."
+    },
+    "icon": "assets/apps/unigetui.png",
+    "windows": "Devolutions.UniGetUI"
+  },
+  {
+    "id": "hwinfo",
+    "name": "HWiNFO",
+    "category": "utilities",
+    "description": {
+      "tr": "Donanım bilgisi ve sensör takibi",
+      "en": "Hardware information and sensor monitoring."
+    },
+    "icon": "assets/apps/hwinfo.png",
+    "windows": "REALiX.HWiNFO"
+  },
+  {
+    "id": "wiztree",
+    "name": "WizTree",
+    "category": "utilities",
+    "description": {
+      "tr": "Hızlı disk alanı analizi",
+      "en": "Fast disk space analysis for Windows."
+    },
+    "icon": "assets/apps/wiztree.png",
+    "windows": "AntibodySoftware.WizTree"
+  },
+  {
+    "id": "freefilesync",
+    "name": "FreeFileSync",
+    "category": "utilities",
+    "description": {
+      "tr": "Klasör eşitleme ve yedekleme",
+      "en": "Folder synchronization and backup."
+    },
+    "icon": "assets/apps/freefilesync.png",
+    "macos": {
+      "kind": "cask",
+      "id": "freefilesync"
+    },
+    "linux": "org.freefilesync.FreeFileSync"
+  },
+  {
+    "id": "localsend",
+    "name": "LocalSend",
+    "category": "utilities",
+    "description": {
+      "tr": "Yerel ağda dosya paylaşımı",
+      "en": "Share files directly across devices on your network."
+    },
+    "icon": "assets/apps/localsend.png",
+    "windows": "LocalSend.LocalSend",
+    "macos": {
+      "kind": "cask",
+      "id": "localsend"
+    },
+    "linux": "org.localsend.localsend_app",
+    "mobileDescription": {
+      "tr": "Yerel ağda dosya paylaşımı",
+      "en": "Share files over your local network"
+    },
+    "android": "https://play.google.com/store/apps/details?id=org.localsend.localsend_app",
+    "ios": "https://apps.apple.com/us/app/localsend/id1661733229",
+    "aliases": [
+      "dosya paylaşımı",
+      "file transfer"
+    ]
+  },
+  {
+    "id": "kde-connect",
+    "name": "KDE Connect",
+    "category": "utilities",
+    "description": {
+      "tr": "Telefon ve bilgisayarı bağlama",
+      "en": "Connect your phone and desktop devices."
+    },
+    "icon": "assets/apps/kde-connect.png",
+    "windows": "KDE.KDEConnect",
+    "mobileDescription": {
+      "tr": "Telefon ve bilgisayar bağlantısı",
+      "en": "Connect your phone and computer"
+    },
+    "android": "https://play.google.com/store/apps/details?id=org.kde.kdeconnect_tp",
+    "ios": "https://apps.apple.com/us/app/kde-connect/id1580245991",
+    "aliases": [
+      "KDEConnect"
+    ]
+  },
+  {
+    "id": "rustdesk",
+    "name": "RustDesk",
+    "category": "utilities",
+    "description": {
+      "tr": "Açık kaynak uzak masaüstü",
+      "en": "Open-source remote desktop application."
+    },
+    "icon": "assets/apps/rustdesk.png",
+    "macos": {
+      "kind": "cask",
+      "id": "rustdesk"
+    },
+    "linux": "com.rustdesk.RustDesk"
+  },
+  {
+    "id": "espanso",
+    "name": "Espanso",
+    "category": "utilities",
+    "description": {
+      "tr": "Metin kısayolları ve genişletme",
+      "en": "Text expansion and reusable typing shortcuts."
+    },
+    "icon": "assets/apps/espanso.png",
+    "windows": "Espanso.Espanso",
+    "macos": {
+      "kind": "cask",
+      "id": "espanso"
+    }
+  },
+  {
+    "id": "keepassxc",
+    "name": "KeePassXC",
+    "category": "security",
+    "description": {
+      "tr": "Yerel parola kasası",
+      "en": "Secure offline password manager."
+    },
+    "icon": "assets/apps/keepassxc.png",
+    "windows": "KeePassXCTeam.KeePassXC",
+    "macos": {
+      "kind": "cask",
+      "id": "keepassxc"
+    },
+    "linux": "org.keepassxc.KeePassXC"
+  },
+  {
+    "id": "veracrypt",
+    "name": "VeraCrypt",
+    "category": "security",
+    "description": {
+      "tr": "Dosya ve disk şifreleme",
+      "en": "Encrypt drives, volumes and files."
+    },
+    "icon": "assets/apps/veracrypt.png",
+    "windows": "IDRIX.VeraCrypt",
+    "macos": {
+      "kind": "cask",
+      "id": "veracrypt"
+    }
+  },
+  {
+    "id": "cryptomator",
+    "name": "Cryptomator",
+    "category": "security",
+    "description": {
+      "tr": "Bulut dosyalarını şifreleme",
+      "en": "Encrypt your files before uploading them to the cloud."
+    },
+    "icon": "assets/apps/cryptomator.png",
+    "windows": "Cryptomator.Cryptomator",
+    "macos": {
+      "kind": "cask",
+      "id": "cryptomator"
+    },
+    "linux": "org.cryptomator.Cryptomator"
+  },
+  {
+    "id": "heroic",
+    "name": "Heroic Games Launcher",
+    "category": "gaming",
+    "description": {
+      "tr": "Epic ve GOG oyun istemcisi",
+      "en": "Open-source launcher for Epic, GOG and more."
+    },
+    "icon": "assets/apps/heroic.png",
+    "windows": "HeroicGamesLauncher.HeroicGamesLauncher",
+    "macos": {
+      "kind": "cask",
+      "id": "heroic"
+    },
+    "linux": "com.heroicgameslauncher.hgl"
+  },
+  {
+    "id": "lutris",
+    "name": "Lutris",
+    "category": "gaming",
+    "description": {
+      "tr": "Linux oyun kütüphanesi",
+      "en": "Manage and launch games on Linux."
+    },
+    "icon": "assets/apps/lutris.png",
+    "linux": "net.lutris.Lutris"
+  },
+  {
+    "id": "playnite",
+    "name": "Playnite",
+    "category": "gaming",
+    "description": {
+      "tr": "Birleşik oyun kütüphanesi",
+      "en": "Unify your games in one desktop library."
+    },
+    "icon": "assets/apps/playnite.png",
+    "windows": "Playnite.Playnite"
+  },
+  {
+    "id": "prism-launcher",
+    "name": "Prism Launcher",
+    "category": "gaming",
+    "description": {
+      "tr": "Minecraft sürüm ve mod yönetimi",
+      "en": "Manage Minecraft instances and mod packs."
+    },
+    "icon": "assets/apps/prism-launcher.png",
+    "windows": "PrismLauncher.PrismLauncher",
+    "macos": {
+      "kind": "cask",
+      "id": "prismlauncher"
+    },
+    "linux": "org.prismlauncher.PrismLauncher"
+  },
+  {
+    "id": "itch",
+    "name": "itch",
+    "category": "gaming",
+    "description": {
+      "tr": "Bağımsız oyun keşfi ve yönetimi",
+      "en": "Discover and manage independent games."
+    },
+    "icon": "assets/apps/itch.png",
+    "windows": "ItchIo.Itch",
+    "macos": {
+      "kind": "cask",
+      "id": "itch"
+    },
+    "linux": "io.itch.itch"
+  },
+  {
+    "id": "ubisoft-connect",
+    "name": "Ubisoft Connect",
+    "category": "gaming",
+    "description": {
+      "tr": "Ubisoft oyun istemcisi",
+      "en": "Ubisoft game launcher and library."
+    },
+    "icon": "assets/apps/ubisoft-connect.png",
+    "windows": "Ubisoft.Connect"
+  },
+  {
+    "id": "calibre",
+    "name": "calibre",
+    "category": "productivity",
+    "description": {
+      "tr": "E-kitap arşivi ve dönüştürme",
+      "en": "Manage, read and convert e-books."
+    },
+    "icon": "assets/apps/calibre.png",
+    "windows": "calibre.calibre",
+    "macos": {
+      "kind": "cask",
+      "id": "calibre"
+    },
+    "linux": "com.calibre_ebook.calibre"
+  },
+  {
+    "id": "zotero",
+    "name": "Zotero",
+    "category": "education",
+    "description": {
+      "tr": "Kaynak ve araştırma yönetimi",
+      "en": "Collect, organize and cite research sources."
+    },
+    "icon": "assets/apps/zotero.png",
+    "windows": "DigitalScholar.Zotero",
+    "macos": {
+      "kind": "cask",
+      "id": "zotero"
+    },
+    "linux": "org.zotero.Zotero"
+  },
+  {
+    "id": "anki",
+    "name": "Anki",
+    "category": "education",
+    "description": {
+      "tr": "Aralıklı tekrar ve bilgi kartları",
+      "en": "Spaced repetition and study flashcards."
+    },
+    "icon": "assets/apps/anki.png",
+    "windows": "Anki.Anki",
+    "macos": {
+      "kind": "cask",
+      "id": "anki"
+    },
+    "linux": "net.ankiweb.Anki"
+  },
+  {
+    "id": "sumatrapdf",
+    "name": "SumatraPDF",
+    "category": "productivity",
+    "description": {
+      "tr": "Hafif PDF ve e-kitap okuyucu",
+      "en": "Lightweight PDF and e-book reader."
+    },
+    "icon": "assets/apps/sumatrapdf.png",
+    "windows": "SumatraPDF.SumatraPDF"
+  },
+  {
+    "id": "pdfsam",
+    "name": "PDFsam Basic",
+    "category": "productivity",
+    "description": {
+      "tr": "PDF bölme ve birleştirme",
+      "en": "Split and merge PDF documents."
+    },
+    "icon": "assets/apps/pdfsam.png",
+    "windows": "PDFsam.PDFsam",
+    "macos": {
+      "kind": "cask",
+      "id": "pdfsam-basic"
+    }
+  },
+  {
+    "id": "pdf24",
+    "name": "PDF24 Creator",
+    "category": "productivity",
+    "description": {
+      "tr": "PDF oluşturma ve düzenleme",
+      "en": "Create, convert and edit PDF documents."
+    },
+    "icon": "assets/apps/pdf24.png",
+    "windows": "geeksoftwareGmbH.PDF24Creator"
+  },
+  {
+    "id": "thunderbird",
+    "name": "Thunderbird",
+    "category": "communication",
+    "description": {
+      "tr": "E-posta ve takvim istemcisi",
+      "en": "Email, calendar and contacts on your desktop."
+    },
+    "icon": "assets/apps/thunderbird.png",
+    "windows": "Mozilla.Thunderbird",
+    "macos": {
+      "kind": "cask",
+      "id": "thunderbird"
+    }
+  },
+  {
+    "id": "bruno",
+    "name": "Bruno",
+    "category": "developer",
+    "description": {
+      "tr": "Yerel dosyalı API istemcisi",
+      "en": "Offline-first API client with local collections."
+    },
+    "icon": "assets/apps/bruno.png",
+    "windows": "Bruno.Bruno",
+    "macos": {
+      "kind": "cask",
+      "id": "bruno"
+    },
+    "linux": "com.usebruno.Bruno"
+  },
+  {
+    "id": "revo-uninstaller",
+    "name": "Revo Uninstaller",
+    "category": "utilities",
+    "description": {
+      "tr": "Program ve artık dosya kaldırma",
+      "en": "Remove programs and leftover files."
+    },
+    "icon": "assets/apps/revo-uninstaller.png",
+    "windows": "RevoUninstaller.RevoUninstaller"
+  },
+  {
+    "id": "powershell",
+    "name": "PowerShell",
+    "category": "developer",
+    "description": {
+      "tr": "Komut satırı ve otomasyon",
+      "en": "Cross-platform shell and automation tools."
+    },
+    "icon": "assets/apps/powershell.png",
+    "windows": "Microsoft.PowerShell"
+  },
+  {
+    "id": "autohotkey",
+    "name": "AutoHotkey",
+    "category": "utilities",
+    "description": {
+      "tr": "Klavye kısayolu ve otomasyon",
+      "en": "Keyboard shortcuts and desktop automation."
+    },
+    "icon": "assets/apps/autohotkey.png",
+    "windows": "AutoHotkey.AutoHotkey"
+  },
+  {
+    "id": "youtube",
+    "name": "YouTube",
+    "category": "media",
+    "description": {
+      "tr": "Video ve kanallar",
+      "en": "Videos and channels"
+    },
+    "icon": "assets/apps/youtube.png",
+    "android": "https://play.google.com/store/apps/details?id=com.google.android.youtube",
+    "ios": "https://apps.apple.com/us/app/youtube/id544007664"
+  },
+  {
+    "id": "youtube-music",
+    "name": "YouTube Music",
+    "category": "media",
+    "description": {
+      "tr": "Müzik ve çalma listeleri",
+      "en": "Music and playlists"
+    },
+    "icon": "assets/apps/youtube-music.png",
+    "android": "https://play.google.com/store/apps/details?id=com.google.android.apps.youtube.music",
+    "ios": "https://apps.apple.com/us/app/youtube-music/id1017492454"
+  },
+  {
+    "id": "google-photos",
+    "name": "Google Photos",
+    "category": "cloud",
+    "description": {
+      "tr": "Fotoğraf ve video yedekleme",
+      "en": "Photo and video backup"
+    },
+    "icon": "assets/apps/google-photos.png",
+    "android": "https://play.google.com/store/apps/details?id=com.google.android.apps.photos",
+    "ios": "https://apps.apple.com/us/app/google-photos-backup-edit/id962194608",
+    "aliases": [
+      "Google Fotoğraflar",
+      "fotoğraf yedekleme"
+    ]
+  },
+  {
+    "id": "google-drive",
+    "name": "Google Drive",
+    "category": "cloud",
+    "description": {
+      "tr": "Bulut dosyaları ve paylaşım",
+      "en": "Cloud files and sharing"
+    },
+    "icon": "assets/apps/google-drive.png",
+    "android": "https://play.google.com/store/apps/details?id=com.google.android.apps.docs",
+    "ios": "https://apps.apple.com/us/app/google-drive/id507874739",
+    "windows": "Google.GoogleDrive",
+    "macos": {
+      "kind": "cask",
+      "id": "google-drive"
+    }
+  },
+  {
+    "id": "google-maps",
+    "name": "Google Maps",
+    "category": "internet",
+    "description": {
+      "tr": "Harita ve navigasyon",
+      "en": "Maps and navigation"
+    },
+    "icon": "assets/apps/google-maps.png",
+    "android": "https://play.google.com/store/apps/details?id=com.google.android.apps.maps",
+    "ios": "https://apps.apple.com/us/app/google-maps/id585027354",
+    "aliases": [
+      "Google Haritalar",
+      "navigasyon"
+    ]
+  },
+  {
+    "id": "waze",
+    "name": "Waze",
+    "category": "internet",
+    "description": {
+      "tr": "Trafik ve yol tarifi",
+      "en": "Traffic and directions"
+    },
+    "icon": "assets/apps/waze.png",
+    "android": "https://play.google.com/store/apps/details?id=com.waze",
+    "ios": "https://apps.apple.com/us/app/waze-navigation-live-traffic/id323229106"
+  },
+  {
+    "id": "google-translate",
+    "name": "Google Translate",
+    "category": "education",
+    "description": {
+      "tr": "Metin, ses ve kamera çevirisi",
+      "en": "Text, voice and camera translation"
+    },
+    "icon": "assets/apps/google-translate.png",
+    "android": "https://play.google.com/store/apps/details?id=com.google.android.apps.translate",
+    "ios": "https://apps.apple.com/us/app/google-translate/id414706506",
+    "aliases": [
+      "Google Çeviri",
+      "çeviri",
+      "translate"
+    ]
+  },
+  {
+    "id": "google-keep",
+    "name": "Google Keep",
+    "category": "productivity",
+    "description": {
+      "tr": "Hızlı notlar ve listeler",
+      "en": "Quick notes and lists"
+    },
+    "icon": "assets/apps/google-keep.png",
+    "android": "https://play.google.com/store/apps/details?id=com.google.android.keep",
+    "ios": "https://apps.apple.com/us/app/google-keep-notes-and-lists/id1029207872",
+    "aliases": [
+      "not",
+      "notes"
+    ]
+  },
+  {
+    "id": "google-calendar",
+    "name": "Google Calendar",
+    "category": "productivity",
+    "description": {
+      "tr": "Takvim ve planlama",
+      "en": "Calendar and planning"
+    },
+    "icon": "assets/apps/google-calendar.png",
+    "android": "https://play.google.com/store/apps/details?id=com.google.android.calendar",
+    "ios": "https://apps.apple.com/us/app/google-calendar-get-organized/id909319292",
+    "aliases": [
+      "Google Takvim"
+    ]
+  },
+  {
+    "id": "google-docs",
+    "name": "Google Docs",
+    "category": "productivity",
+    "description": {
+      "tr": "Belge yazma ve paylaşma",
+      "en": "Write and share documents"
+    },
+    "icon": "assets/apps/google-docs.png",
+    "android": "https://play.google.com/store/apps/details?id=com.google.android.apps.docs.editors.docs",
+    "ios": "https://apps.apple.com/us/app/google-docs/id842842640",
+    "aliases": [
+      "Google Dokümanlar",
+      "belge"
+    ]
+  },
+  {
+    "id": "google-sheets",
+    "name": "Google Sheets",
+    "category": "productivity",
+    "description": {
+      "tr": "E-tablolar ve hesaplamalar",
+      "en": "Spreadsheets and calculations"
+    },
+    "icon": "assets/apps/google-sheets.png",
+    "android": "https://play.google.com/store/apps/details?id=com.google.android.apps.docs.editors.sheets",
+    "ios": "https://apps.apple.com/us/app/google-sheets/id842849113",
+    "aliases": [
+      "Google E-Tablolar",
+      "tablo"
+    ]
+  },
+  {
+    "id": "google-slides",
+    "name": "Google Slides",
+    "category": "productivity",
+    "description": {
+      "tr": "Sunum hazırlama",
+      "en": "Create presentations"
+    },
+    "icon": "assets/apps/google-slides.png",
+    "android": "https://play.google.com/store/apps/details?id=com.google.android.apps.docs.editors.slides",
+    "ios": "https://apps.apple.com/us/app/google-slides/id879478102",
+    "aliases": [
+      "Google Slaytlar",
+      "sunum"
+    ]
+  },
+  {
+    "id": "gmail",
+    "name": "Gmail",
+    "category": "communication",
+    "description": {
+      "tr": "E-posta ve gelen kutusu",
+      "en": "Email and inbox"
+    },
+    "icon": "assets/apps/gmail.png",
+    "android": "https://play.google.com/store/apps/details?id=com.google.android.gm",
+    "ios": "https://apps.apple.com/us/app/gmail-email-by-google/id422689480"
+  },
+  {
+    "id": "google-meet",
+    "name": "Google Meet",
+    "category": "communication",
+    "description": {
+      "tr": "Görüntülü görüşme ve toplantı",
+      "en": "Video calls and meetings"
+    },
+    "icon": "assets/apps/google-meet.png",
+    "android": "https://play.google.com/store/apps/details?id=com.google.android.apps.tachyon",
+    "ios": "https://apps.apple.com/us/app/google-meet/id1096918571"
+  },
+  {
+    "id": "google-earth",
+    "name": "Google Earth Pro",
+    "category": "education",
+    "description": {
+      "tr": "Dünyayı üç boyutlu keşfet",
+      "en": "Explore the world in 3D"
+    },
+    "icon": "assets/apps/google-earth.png",
+    "android": "https://play.google.com/store/apps/details?id=com.google.earth",
+    "ios": "https://apps.apple.com/us/app/google-earth/id293622097",
+    "windows": "Google.EarthPro",
+    "macos": {
+      "kind": "cask",
+      "id": "google-earth-pro"
+    },
+    "mobileName": "Google Earth",
+    "mobileDescription": {
+      "tr": "Dünyayı üç boyutlu keşfet",
+      "en": "Explore the world in 3D"
+    }
+  },
+  {
+    "id": "files-google",
+    "name": "Files by Google",
+    "category": "utilities",
+    "description": {
+      "tr": "Dosya yönetimi ve alan temizleme",
+      "en": "File management and storage cleanup"
+    },
+    "icon": "assets/apps/files-google.png",
+    "android": "https://play.google.com/store/apps/details?id=com.google.android.apps.nbu.files",
+    "aliases": [
+      "Google Dosyalar",
+      "dosya"
+    ]
+  },
+  {
+    "id": "google-lens",
+    "name": "Google Lens",
+    "category": "utilities",
+    "description": {
+      "tr": "Kamera ile arama ve metin tarama",
+      "en": "Visual search and text scanning"
+    },
+    "icon": "assets/apps/google-lens.png",
+    "android": "https://play.google.com/store/apps/details?id=com.google.ar.lens",
+    "aliases": [
+      "Google Lens",
+      "kamera arama"
+    ]
+  },
+  {
+    "id": "outlook",
+    "name": "Microsoft Outlook",
+    "category": "communication",
+    "description": {
+      "tr": "E-posta ve takvim",
+      "en": "Email and calendar"
+    },
+    "icon": "assets/apps/outlook.png",
+    "android": "https://play.google.com/store/apps/details?id=com.microsoft.office.outlook",
+    "ios": "https://apps.apple.com/us/app/microsoft-outlook/id951937596",
+    "windows": "Microsoft.Outlook",
+    "macos": {
+      "kind": "cask",
+      "id": "microsoft-outlook"
+    }
+  },
+  {
+    "id": "word",
+    "name": "Microsoft Word",
+    "category": "productivity",
+    "description": {
+      "tr": "Belge yazma ve düzenleme",
+      "en": "Write and edit documents"
+    },
+    "icon": "assets/apps/word.png",
+    "android": "https://play.google.com/store/apps/details?id=com.microsoft.office.word",
+    "ios": "https://apps.apple.com/us/app/microsoft-word/id586447913"
+  },
+  {
+    "id": "excel",
+    "name": "Microsoft Excel",
+    "category": "productivity",
+    "description": {
+      "tr": "E-tablolar ve veri analizi",
+      "en": "Spreadsheets and data analysis"
+    },
+    "icon": "assets/apps/excel.png",
+    "android": "https://play.google.com/store/apps/details?id=com.microsoft.office.excel",
+    "ios": "https://apps.apple.com/us/app/microsoft-excel/id586683407"
+  },
+  {
+    "id": "powerpoint",
+    "name": "Microsoft PowerPoint",
+    "category": "productivity",
+    "description": {
+      "tr": "Sunum oluşturma ve düzenleme",
+      "en": "Create and edit presentations"
+    },
+    "icon": "assets/apps/powerpoint.png",
+    "android": "https://play.google.com/store/apps/details?id=com.microsoft.office.powerpoint",
+    "ios": "https://apps.apple.com/us/app/microsoft-powerpoint/id586449534"
+  },
+  {
+    "id": "onedrive",
+    "name": "Microsoft OneDrive",
+    "category": "cloud",
+    "description": {
+      "tr": "Dosya ve fotoğraf yedekleme",
+      "en": "File and photo backup"
+    },
+    "icon": "assets/apps/onedrive.png",
+    "android": "https://play.google.com/store/apps/details?id=com.microsoft.skydrive",
+    "ios": "https://apps.apple.com/us/app/microsoft-onedrive/id477537958",
+    "windows": "Microsoft.OneDrive",
+    "macos": {
+      "kind": "cask",
+      "id": "onedrive"
+    }
+  },
+  {
+    "id": "onenote",
+    "name": "Microsoft OneNote",
+    "category": "productivity",
+    "description": {
+      "tr": "Dijital not defteri",
+      "en": "Digital notebook"
+    },
+    "icon": "assets/apps/onenote.png",
+    "android": "https://play.google.com/store/apps/details?id=com.microsoft.office.onenote",
+    "ios": "https://apps.apple.com/us/app/microsoft-onenote/id410395246",
+    "aliases": [
+      "One Note"
+    ],
+    "macos": {
+      "kind": "cask",
+      "id": "microsoft-onenote"
+    }
+  },
+  {
+    "id": "microsoft-to-do",
+    "name": "Microsoft To Do",
+    "category": "productivity",
+    "description": {
+      "tr": "Görevler ve hatırlatmalar",
+      "en": "Tasks and reminders"
+    },
+    "icon": "assets/apps/microsoft-to-do.png",
+    "android": "https://play.google.com/store/apps/details?id=com.microsoft.todos",
+    "ios": "https://apps.apple.com/us/app/microsoft-to-do/id1212616790",
+    "aliases": [
+      "Microsoft ToDo",
+      "görev"
+    ]
+  },
+  {
+    "id": "microsoft-authenticator",
+    "name": "Microsoft Authenticator",
+    "category": "security",
+    "description": {
+      "tr": "İki aşamalı hesap doğrulama",
+      "en": "Two-factor account authentication"
+    },
+    "icon": "assets/apps/microsoft-authenticator.png",
+    "android": "https://play.google.com/store/apps/details?id=com.azure.authenticator",
+    "ios": "https://apps.apple.com/us/app/microsoft-authenticator/id983156458",
+    "aliases": [
+      "2FA",
+      "doğrulama"
+    ]
+  },
+  {
+    "id": "google-authenticator",
+    "name": "Google Authenticator",
+    "category": "security",
+    "description": {
+      "tr": "Tek kullanımlık doğrulama kodları",
+      "en": "One-time verification codes"
+    },
+    "icon": "assets/apps/google-authenticator.png",
+    "android": "https://play.google.com/store/apps/details?id=com.google.android.apps.authenticator2",
+    "ios": "https://apps.apple.com/us/app/google-authenticator/id388497605",
+    "aliases": [
+      "2FA",
+      "doğrulama"
+    ]
+  },
+  {
+    "id": "2fas",
+    "name": "2FAS Auth",
+    "category": "security",
+    "description": {
+      "tr": "İki aşamalı doğrulama kodları",
+      "en": "Two-factor authentication codes"
+    },
+    "icon": "assets/apps/2fas.png",
+    "android": "https://play.google.com/store/apps/details?id=com.twofasapp",
+    "ios": "https://apps.apple.com/us/app/2fa-authenticator-2fas/id1217793794",
+    "aliases": [
+      "2FA",
+      "doğrulama"
+    ]
+  },
+  {
+    "id": "authy",
+    "name": "Authy",
+    "category": "security",
+    "description": {
+      "tr": "Hesap doğrulama kodları",
+      "en": "Account authentication codes"
+    },
+    "icon": "assets/apps/authy.png",
+    "android": "https://play.google.com/store/apps/details?id=com.authy.authy",
+    "ios": "https://apps.apple.com/us/app/twilio-authy/id494168017"
+  },
+  {
+    "id": "aegis",
+    "name": "Aegis Authenticator",
+    "category": "security",
+    "description": {
+      "tr": "Açık kaynak doğrulama kodları",
+      "en": "Open-source authentication codes"
+    },
+    "icon": "assets/apps/aegis.png",
+    "android": "https://play.google.com/store/apps/details?id=com.beemdevelopment.aegis",
+    "aliases": [
+      "2FA",
+      "doğrulama"
+    ]
+  },
+  {
+    "id": "bitwarden",
+    "name": "Bitwarden",
+    "category": "security",
+    "description": {
+      "tr": "Parola ve geçiş anahtarı kasası",
+      "en": "Password and passkey vault"
+    },
+    "icon": "assets/apps/bitwarden.png",
+    "android": "https://play.google.com/store/apps/details?id=com.x8bit.bitwarden",
+    "ios": "https://apps.apple.com/us/app/bitwarden-password-manager/id1137397744",
+    "windows": "Bitwarden.Bitwarden",
+    "macos": {
+      "kind": "cask",
+      "id": "bitwarden"
+    },
+    "linux": "com.bitwarden.desktop"
+  },
+  {
+    "id": "1password",
+    "name": "1Password",
+    "category": "security",
+    "description": {
+      "tr": "Parola ve hesap güvenliği",
+      "en": "Passwords and account security"
+    },
+    "icon": "assets/apps/1password.png",
+    "android": "https://play.google.com/store/apps/details?id=com.onepassword.android",
+    "ios": "https://apps.apple.com/us/app/1password-password-manager/id1511601750",
+    "windows": "AgileBits.1Password",
+    "macos": {
+      "kind": "cask",
+      "id": "1password"
+    },
+    "linux": "com.onepassword.OnePassword"
+  },
+  {
+    "id": "proton-pass",
+    "name": "Proton Pass",
+    "category": "security",
+    "description": {
+      "tr": "Şifreli parola yöneticisi",
+      "en": "Encrypted password manager"
+    },
+    "icon": "assets/apps/proton-pass.png",
+    "android": "https://play.google.com/store/apps/details?id=proton.android.pass",
+    "ios": "https://apps.apple.com/us/app/proton-pass-password-manager/id6443490629",
+    "aliases": [
+      "ProtonPass"
+    ],
+    "windows": "Proton.ProtonPass",
+    "macos": {
+      "kind": "cask",
+      "id": "proton-pass"
+    },
+    "linux": "me.proton.Pass"
+  },
+  {
+    "id": "proton-mail",
+    "name": "Proton Mail",
+    "category": "communication",
+    "description": {
+      "tr": "Şifreli e-posta",
+      "en": "Encrypted email"
+    },
+    "icon": "assets/apps/proton-mail.png",
+    "android": "https://play.google.com/store/apps/details?id=ch.protonmail.android",
+    "ios": "https://apps.apple.com/us/app/encrypted-email-proton-mail/id979659905",
+    "aliases": [
+      "ProtonMail"
+    ],
+    "windows": "Proton.ProtonMail",
+    "macos": {
+      "kind": "cask",
+      "id": "proton-mail"
+    },
+    "linux": "me.proton.Mail"
+  },
+  {
+    "id": "proton-calendar",
+    "name": "Proton Calendar",
+    "category": "productivity",
+    "description": {
+      "tr": "Gizlilik odaklı takvim",
+      "en": "Privacy-focused calendar"
+    },
+    "icon": "assets/apps/proton-calendar.png",
+    "android": "https://play.google.com/store/apps/details?id=me.proton.android.calendar",
+    "ios": "https://apps.apple.com/us/app/proton-calendar-secure-events/id1514709943"
+  },
+  {
+    "id": "proton-drive",
+    "name": "Proton Drive",
+    "category": "cloud",
+    "description": {
+      "tr": "Şifreli bulut depolama",
+      "en": "Encrypted cloud storage"
+    },
+    "icon": "assets/apps/proton-drive.png",
+    "android": "https://play.google.com/store/apps/details?id=me.proton.android.drive",
+    "ios": "https://apps.apple.com/us/app/proton-drive-cloud-storage/id1509667851",
+    "aliases": [
+      "ProtonDrive"
+    ],
+    "windows": "Proton.ProtonDrive",
+    "macos": {
+      "kind": "cask",
+      "id": "proton-drive"
+    }
+  },
+  {
+    "id": "proton-vpn",
+    "name": "Proton VPN",
+    "category": "security",
+    "description": {
+      "tr": "Gizlilik odaklı VPN",
+      "en": "Privacy-focused VPN"
+    },
+    "icon": "assets/apps/proton-vpn.png",
+    "android": "https://play.google.com/store/apps/details?id=ch.protonvpn.android",
+    "ios": "https://apps.apple.com/us/app/proton-vpn-fast-secure/id1437005085",
+    "aliases": [
+      "ProtonVPN"
+    ],
+    "windows": "Proton.ProtonVPN",
+    "macos": {
+      "kind": "cask",
+      "id": "protonvpn"
+    },
+    "linux": "com.protonvpn.www"
+  },
+  {
+    "id": "signal",
+    "name": "Signal",
+    "category": "communication",
+    "description": {
+      "tr": "Uçtan uca şifreli mesajlaşma",
+      "en": "End-to-end encrypted messaging"
+    },
+    "icon": "assets/apps/signal.png",
+    "android": "https://play.google.com/store/apps/details?id=org.thoughtcrime.securesms",
+    "ios": "https://apps.apple.com/us/app/signal-private-messenger/id874139669",
+    "windows": "OpenWhisperSystems.Signal",
+    "macos": {
+      "kind": "cask",
+      "id": "signal"
+    },
+    "linux": "org.signal.Signal"
+  },
+  {
+    "id": "element",
+    "name": "Element",
+    "category": "communication",
+    "description": {
+      "tr": "Matrix ile şifreli iletişim",
+      "en": "Encrypted communication with Matrix"
+    },
+    "icon": "assets/apps/element.png",
+    "android": "https://play.google.com/store/apps/details?id=io.element.android.x",
+    "ios": "https://apps.apple.com/us/app/element-x-secure-chat-call/id1631335820",
+    "mobileName": "Element X",
+    "windows": "Element.Element",
+    "macos": {
+      "kind": "cask",
+      "id": "element"
+    },
+    "linux": "im.riot.Riot"
+  },
+  {
+    "id": "viber",
+    "name": "Rakuten Viber",
+    "category": "communication",
+    "description": {
+      "tr": "Mesajlaşma ve arama",
+      "en": "Messaging and calls"
+    },
+    "icon": "assets/apps/viber.png",
+    "android": "https://play.google.com/store/apps/details?id=com.viber.voip",
+    "ios": "https://apps.apple.com/us/app/rakuten-viber-messenger/id382617920",
+    "windows": "Rakuten.Viber",
+    "macos": {
+      "kind": "cask",
+      "id": "viber"
+    },
+    "linux": "com.viber.Viber"
+  },
+  {
+    "id": "dropbox",
+    "name": "Dropbox",
+    "category": "cloud",
+    "description": {
+      "tr": "Dosya eşitleme ve paylaşım",
+      "en": "File sync and sharing"
+    },
+    "icon": "assets/apps/dropbox.png",
+    "android": "https://play.google.com/store/apps/details?id=com.dropbox.android",
+    "ios": "https://apps.apple.com/us/app/dropbox-cloud-storage-backup/id327630330",
+    "windows": "Dropbox.Dropbox",
+    "macos": {
+      "kind": "cask",
+      "id": "dropbox"
+    },
+    "linux": "com.dropbox.Client"
+  },
+  {
+    "id": "mega",
+    "name": "MEGA",
+    "category": "cloud",
+    "description": {
+      "tr": "Şifreli dosya depolama",
+      "en": "Encrypted file storage"
+    },
+    "icon": "assets/apps/mega.png",
+    "android": "https://play.google.com/store/apps/details?id=mega.privacy.android.app",
+    "ios": "https://apps.apple.com/us/app/mega-encrypted-cloud-storage/id706857885",
+    "windows": "Mega.MEGASync",
+    "macos": {
+      "kind": "cask",
+      "id": "megasync"
+    }
+  },
+  {
+    "id": "pcloud",
+    "name": "pCloud",
+    "category": "cloud",
+    "description": {
+      "tr": "Bulut dosyaları ve yedekleme",
+      "en": "Cloud files and backup"
+    },
+    "icon": "assets/apps/pcloud.png",
+    "android": "https://play.google.com/store/apps/details?id=com.pcloud.pcloud",
+    "ios": "https://apps.apple.com/us/app/pcloud-cloud-storage/id692002098",
+    "windows": "pCloudAG.pCloudDrive"
+  },
+  {
+    "id": "nextcloud",
+    "name": "Nextcloud",
+    "category": "cloud",
+    "description": {
+      "tr": "Kendi sunucunda dosya eşitleme",
+      "en": "File sync with your own server"
+    },
+    "icon": "assets/apps/nextcloud.png",
+    "android": "https://play.google.com/store/apps/details?id=com.nextcloud.client",
+    "ios": "https://apps.apple.com/us/app/nextcloud/id1125420102",
+    "windows": "Nextcloud.NextcloudDesktop",
+    "macos": {
+      "kind": "cask",
+      "id": "nextcloud"
+    },
+    "linux": "com.nextcloud.desktopclient.nextcloud"
+  },
+  {
+    "id": "todoist",
+    "name": "Todoist",
+    "category": "productivity",
+    "description": {
+      "tr": "Görev ve proje planlama",
+      "en": "Task and project planning"
+    },
+    "icon": "assets/apps/todoist.png",
+    "android": "https://play.google.com/store/apps/details?id=com.todoist",
+    "ios": "https://apps.apple.com/us/app/todoist-to-do-list-calendar/id572688855",
+    "windows": "Doist.Todoist",
+    "macos": {
+      "kind": "cask",
+      "id": "todoist-app"
+    },
+    "linux": "com.todoist.Todoist"
+  },
+  {
+    "id": "ticktick",
+    "name": "TickTick",
+    "category": "productivity",
+    "description": {
+      "tr": "Görev, alışkanlık ve takvim",
+      "en": "Tasks, habits and calendar"
+    },
+    "icon": "assets/apps/ticktick.png",
+    "android": "https://play.google.com/store/apps/details?id=com.ticktick.task",
+    "ios": "https://apps.apple.com/us/app/ticktick-to-do-list-calendar/id626144601",
+    "windows": "Appest.TickTick",
+    "macos": {
+      "kind": "cask",
+      "id": "ticktick"
+    },
+    "linux": "com.ticktick.TickTick"
+  },
+  {
+    "id": "joplin",
+    "name": "Joplin",
+    "category": "productivity",
+    "description": {
+      "tr": "Açık kaynak not defteri",
+      "en": "Open-source notebook"
+    },
+    "icon": "assets/apps/joplin.png",
+    "android": "https://play.google.com/store/apps/details?id=net.cozic.joplin",
+    "ios": "https://apps.apple.com/us/app/joplin/id1315599797",
+    "windows": "Joplin.Joplin",
+    "macos": {
+      "kind": "cask",
+      "id": "joplin"
+    },
+    "linux": "net.cozic.joplin_desktop"
+  },
+  {
+    "id": "simplenote",
+    "name": "Simplenote",
+    "category": "productivity",
+    "description": {
+      "tr": "Sade ve eşitlenen notlar",
+      "en": "Simple synced notes"
+    },
+    "icon": "assets/apps/simplenote.png",
+    "android": "https://play.google.com/store/apps/details?id=com.automattic.simplenote",
+    "ios": "https://apps.apple.com/us/app/simplenote/id289429962",
+    "windows": "Automattic.Simplenote",
+    "macos": {
+      "kind": "cask",
+      "id": "simplenote"
+    },
+    "linux": "com.simplenote.Simplenote"
+  },
+  {
+    "id": "standard-notes",
+    "name": "Standard Notes",
+    "category": "productivity",
+    "description": {
+      "tr": "Şifreli notlar",
+      "en": "Encrypted notes"
+    },
+    "icon": "assets/apps/standard-notes.png",
+    "android": "https://play.google.com/store/apps/details?id=com.standardnotes",
+    "ios": "https://apps.apple.com/us/app/standard-notes/id1285392450",
+    "windows": "StandardNotes.StandardNotes",
+    "macos": {
+      "kind": "cask",
+      "id": "standard-notes"
+    },
+    "linux": "org.standardnotes.standardnotes"
+  },
+  {
+    "id": "duolingo",
+    "name": "Duolingo",
+    "category": "education",
+    "description": {
+      "tr": "Günlük dil öğrenimi",
+      "en": "Daily language learning"
+    },
+    "icon": "assets/apps/duolingo.png",
+    "android": "https://play.google.com/store/apps/details?id=com.duolingo",
+    "ios": "https://apps.apple.com/us/app/duolingo-learn-languages/id570060128"
+  },
+  {
+    "id": "khan-academy",
+    "name": "Khan Academy",
+    "category": "education",
+    "description": {
+      "tr": "Dersler ve alıştırmalar",
+      "en": "Lessons and practice"
+    },
+    "icon": "assets/apps/khan-academy.png",
+    "android": "https://play.google.com/store/apps/details?id=org.khanacademy.android",
+    "ios": "https://apps.apple.com/us/app/khan-academy/id469863705"
+  },
+  {
+    "id": "ankidroid",
+    "name": "AnkiDroid",
+    "category": "education",
+    "description": {
+      "tr": "Aralıklı tekrar kartları",
+      "en": "Spaced-repetition flashcards"
+    },
+    "icon": "assets/apps/ankidroid.png",
+    "android": "https://play.google.com/store/apps/details?id=com.ichi2.anki"
+  },
+  {
+    "id": "canva",
+    "name": "Canva",
+    "category": "design",
+    "description": {
+      "tr": "Grafik ve sunum tasarımı",
+      "en": "Graphic and presentation design"
+    },
+    "icon": "assets/apps/canva.png",
+    "android": "https://play.google.com/store/apps/details?id=com.canva.editor",
+    "ios": "https://apps.apple.com/us/app/canva-ai-photo-video-editor/id897446215",
+    "windows": "Canva.Canva",
+    "macos": {
+      "kind": "cask",
+      "id": "canva"
+    }
+  },
+  {
+    "id": "adobe-acrobat",
+    "name": "Adobe Acrobat Reader",
+    "category": "productivity",
+    "description": {
+      "tr": "PDF okuma ve düzenleme",
+      "en": "Read and edit PDFs"
+    },
+    "icon": "assets/apps/adobe-acrobat.png",
+    "android": "https://play.google.com/store/apps/details?id=com.adobe.reader",
+    "ios": "https://apps.apple.com/us/app/acrobat-reader-pdf-editor/id469337564",
+    "aliases": [
+      "Acrobat Reader",
+      "PDF"
+    ],
+    "windows": "Adobe.Acrobat.Reader.64-bit",
+    "macos": {
+      "kind": "cask",
+      "id": "adobe-acrobat-reader"
+    },
+    "mobileName": "Adobe Acrobat",
+    "mobileDescription": {
+      "tr": "PDF okuma ve düzenleme",
+      "en": "Read and edit PDFs"
+    }
+  },
+  {
+    "id": "lightroom",
+    "name": "Adobe Lightroom",
+    "category": "design",
+    "description": {
+      "tr": "Fotoğraf düzenleme",
+      "en": "Photo editing"
+    },
+    "icon": "assets/apps/lightroom.png",
+    "android": "https://play.google.com/store/apps/details?id=com.adobe.lrmobile",
+    "ios": "https://apps.apple.com/us/app/lightroom-photo-editor-video/id878783582"
+  },
+  {
+    "id": "snapseed",
+    "name": "Snapseed",
+    "category": "design",
+    "description": {
+      "tr": "Fotoğraf düzenleme araçları",
+      "en": "Photo editing tools"
+    },
+    "icon": "assets/apps/snapseed.png",
+    "android": "https://play.google.com/store/apps/details?id=com.niksoftware.snapseed",
+    "ios": "https://apps.apple.com/us/app/snapseed-photo-editor-camera/id439438619"
+  },
+  {
+    "id": "capcut",
+    "name": "CapCut",
+    "category": "design",
+    "description": {
+      "tr": "Video düzenleme",
+      "en": "Video editing"
+    },
+    "icon": "assets/apps/capcut.png",
+    "android": "https://play.google.com/store/apps/details?id=com.lemon.lvoverseas",
+    "ios": "https://apps.apple.com/us/app/capcut-photo-video-editor/id1500855883",
+    "windows": "ByteDance.CapCut",
+    "macos": {
+      "kind": "cask",
+      "id": "capcut"
+    }
+  },
+  {
+    "id": "inshot",
+    "name": "InShot",
+    "category": "design",
+    "description": {
+      "tr": "Video ve fotoğraf düzenleme",
+      "en": "Video and photo editing"
+    },
+    "icon": "assets/apps/inshot.png",
+    "android": "https://play.google.com/store/apps/details?id=com.camerasideas.instashot",
+    "ios": "https://apps.apple.com/us/app/inshot-video-editor/id997362197"
+  },
+  {
+    "id": "shazam",
+    "name": "Shazam",
+    "category": "media",
+    "description": {
+      "tr": "Çalan şarkıyı bul",
+      "en": "Identify songs playing nearby"
+    },
+    "icon": "assets/apps/shazam.png",
+    "android": "https://play.google.com/store/apps/details?id=com.shazam.android",
+    "ios": "https://apps.apple.com/us/app/shazam-find-music-concerts/id284993459"
+  },
+  {
+    "id": "soundcloud",
+    "name": "SoundCloud",
+    "category": "media",
+    "description": {
+      "tr": "Müzik ve bağımsız sanatçılar",
+      "en": "Music and independent artists"
+    },
+    "icon": "assets/apps/soundcloud.png",
+    "android": "https://play.google.com/store/apps/details?id=com.soundcloud.android",
+    "ios": "https://apps.apple.com/us/app/soundcloud-discover-new-music/id336353151"
+  },
+  {
+    "id": "twitch",
+    "name": "Twitch",
+    "category": "media",
+    "description": {
+      "tr": "Canlı yayınlar ve topluluklar",
+      "en": "Live streams and communities"
+    },
+    "icon": "assets/apps/twitch.png",
+    "android": "https://play.google.com/store/apps/details?id=tv.twitch.android.app",
+    "ios": "https://apps.apple.com/us/app/twitch-live-streaming/id460177396"
+  },
+  {
+    "id": "pocket-casts",
+    "name": "Pocket Casts",
+    "category": "media",
+    "description": {
+      "tr": "Podcast dinleme",
+      "en": "Podcast listening"
+    },
+    "icon": "assets/apps/pocket-casts.png",
+    "android": "https://play.google.com/store/apps/details?id=au.com.shiftyjelly.pocketcasts",
+    "ios": "https://apps.apple.com/us/app/pocket-casts-podcast-player/id414834813",
+    "aliases": [
+      "podcast"
+    ]
+  },
+  {
+    "id": "audible",
+    "name": "Audible",
+    "category": "media",
+    "description": {
+      "tr": "Sesli kitap ve podcast",
+      "en": "Audiobooks and podcasts"
+    },
+    "icon": "assets/apps/audible.png",
+    "android": "https://play.google.com/store/apps/details?id=com.audible.application",
+    "ios": "https://apps.apple.com/us/app/audible-audiobooks-podcasts/id379693831"
+  },
+  {
+    "id": "kindle",
+    "name": "Amazon Kindle",
+    "category": "education",
+    "description": {
+      "tr": "Dijital kitap okuma",
+      "en": "Read digital books"
+    },
+    "icon": "assets/apps/kindle.png",
+    "android": "https://play.google.com/store/apps/details?id=com.amazon.kindle",
+    "ios": "https://apps.apple.com/us/app/amazon-kindle-reading-app/id302584613",
+    "aliases": [
+      "e-kitap",
+      "ebook"
+    ],
+    "windows": "Amazon.Kindle"
+  },
+  {
+    "id": "reddit",
+    "name": "Reddit",
+    "category": "communication",
+    "description": {
+      "tr": "Topluluklar ve tartışmalar",
+      "en": "Communities and discussions"
+    },
+    "icon": "assets/apps/reddit.png",
+    "android": "https://play.google.com/store/apps/details?id=com.reddit.frontpage",
+    "ios": "https://apps.apple.com/us/app/reddit/id1064216828"
+  },
+  {
+    "id": "pinterest",
+    "name": "Pinterest",
+    "category": "design",
+    "description": {
+      "tr": "Fikir ve görsel koleksiyonları",
+      "en": "Ideas and visual collections"
+    },
+    "icon": "assets/apps/pinterest.png",
+    "android": "https://play.google.com/store/apps/details?id=com.pinterest",
+    "ios": "https://apps.apple.com/us/app/pinterest/id429047995"
+  },
+  {
+    "id": "instagram",
+    "name": "Instagram",
+    "category": "communication",
+    "description": {
+      "tr": "Fotoğraf ve video paylaşımı",
+      "en": "Photo and video sharing"
+    },
+    "icon": "assets/apps/instagram.png",
+    "android": "https://play.google.com/store/apps/details?id=com.instagram.android",
+    "ios": "https://apps.apple.com/us/app/instagram/id389801252"
+  },
+  {
+    "id": "tiktok",
+    "name": "TikTok",
+    "category": "media",
+    "description": {
+      "tr": "Kısa videolar",
+      "en": "Short-form videos"
+    },
+    "icon": "assets/apps/tiktok.png",
+    "android": "https://play.google.com/store/apps/details?id=com.zhiliaoapp.musically",
+    "ios": "https://apps.apple.com/us/app/tiktok-videos-shop-live/id835599320"
+  },
+  {
+    "id": "ente-auth",
+    "name": "Ente Auth",
+    "category": "security",
+    "description": {
+      "tr": "Şifreli doğrulama kodu yedekleri",
+      "en": "Encrypted authentication code backups"
+    },
+    "icon": "assets/apps/ente-auth.png",
+    "android": "https://play.google.com/store/apps/details?id=io.ente.auth",
+    "ios": "https://apps.apple.com/us/app/ente-auth-2fa-authenticator/id6444121398",
+    "aliases": [
+      "2FA",
+      "doğrulama"
+    ],
+    "macos": {
+      "kind": "cask",
+      "id": "ente-auth"
+    },
+    "linux": "io.ente.auth"
   }
 ];
