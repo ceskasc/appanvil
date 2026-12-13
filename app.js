@@ -15,12 +15,14 @@ import {generateSetup,planSetup} from './data/setup.mjs';
 
 import {initInventory} from './inventory-ui.js';
 import {initUpdates} from './updates-ui.js';
+import {recommendWorkspace} from './data/recommend.mjs';
 
 let setupManager='flatpak';
 let nativeManagers=[],nativeBusy=false;
 const nativeHistory=[];
 const COPY = {
   tr: {
+    recommendTitle:'Akıllı çalışma ortamı',recommendNote:'Amacını yaz; yerel, kural tabanlı öneriler oluştur. Yapay zekâ modeli kullanılmaz.',recommendLabel:'Çalışma amacın',recommendRun:'Öneri oluştur',recommendAdd:'Önerileri listeme ekle',recommendEmpty:'Eşleşme bulunamadı. Yazılım, oyun, tasarım veya ofis gibi kelimeler dene.',recommendFound:'Önerilen uygulamalar:',
     nativePending:'Bekliyor',nativeRunning:'Kuruluyor',nativeHistory:'Bu oturumun kurulum geçmişi',nativeClear:'Geçmişi temizle',nativeInstall:'Bu cihazda kur (deneysel)',nativeBusy:'Kurulum sürüyor. Pencereyi açık tut.',nativeDone:'Kurulum sonuçları:',nativeError:'Kurulum başlatılamadı veya tamamlanamadı.',nativeInstalled:'Kuruldu',nativeSkipped:'Zaten kurulu',nativeFailed:'Başarısız',nativeCancelled:'İptal edildi',
     queueTitle:'Kurulum planı',queueNote:'Sıradaki paketler. Bu önizleme kurulum başlatmaz.',
     previewSelect:'Uygulamalarını seç',previewReview:'Kurulum planını incele',previewRun:'Kendi cihazında çalıştır',browseApps:'Kataloğu keşfet',sourceCode:'Kaynak kodu ↗',statApps:'Uygulama',statPlatforms:'Platform',statManagers:'Paket yöneticisi',statProfiles:'Kurulum profili',
@@ -50,6 +52,7 @@ const COPY = {
     dialogNote:'Kurulum sürümleri, uygulamaların lisansları ve gerekli izinler paket kaynağına göre belirlenir. AppAnvil uygulama dosyalarını yeniden paketlemez.'
   },
   en: {
+    recommendTitle:'Smart workspace',recommendNote:'Describe your goal for local, rule-based suggestions. No AI model is used.',recommendLabel:'Your workspace goal',recommendRun:'Generate suggestions',recommendAdd:'Add suggestions to selection',recommendEmpty:'No match. Try coding, gaming, design or office.',recommendFound:'Recommended applications:',
     nativePending:'Pending',nativeRunning:'Installing',nativeHistory:'Installation history for this session',nativeClear:'Clear history',nativeInstall:'Install on this device (experimental)',nativeBusy:'Installation running. Keep this window open.',nativeDone:'Installation results:',nativeError:'Installation could not start or complete.',nativeInstalled:'Installed',nativeSkipped:'Already installed',nativeFailed:'Failed',nativeCancelled:'Cancelled',
     queueTitle:'Installation plan',queueNote:'Packages in the plan. This preview does not start installations.',
     previewSelect:'Select your apps',previewReview:'Review your setup plan',previewRun:'Run on your device',browseApps:'Explore catalog',sourceCode:'Source code ↗',statApps:'Applications',statPlatforms:'Platforms',statManagers:'Package managers',statProfiles:'Setup profiles',
@@ -159,11 +162,12 @@ function renderSelection() {
   $('exportWorkspace').disabled=apps.length===0 || mobile();
   $('selectionPanel').hidden=mobile();
   $('mobileTray').hidden=mobile() || apps.length===0;
-  $('quickPicks').hidden=mobile();
+  $('quickPicks').hidden=mobile();$('recommendPanel').hidden=mobile();
   $('workspaceGrid').classList.toggle('is-mobile',mobile());
   document.body.classList.toggle('has-tray',!mobile() && apps.length>0);
 }
 function updatePlatform() {
+  clearRecommendations();
   document.documentElement.dataset.platform=state.platform;
   $('platformSelect').value=state.platform;
   document.querySelectorAll('.platform-button').forEach(button=>{
@@ -214,6 +218,26 @@ function openSetup(trigger) {
 }
 function resetFilters() {state.search='';state.category='all';state.manager='all';state.sort='default';$('searchInput').value='';renderCategories();renderCatalog();}
 
+let suggestedIds=[];
+function clearRecommendations(){
+ suggestedIds=[];$('recommendResults').replaceChildren();$('recommendStatus').textContent='';$('recommendApply').hidden=true;
+}
+$('recommendQuery').addEventListener('input',clearRecommendations);
+$('recommendButton').addEventListener('click',()=>{
+ clearRecommendations();if(mobile())return;
+ const result=recommendWorkspace(APPS,state.platform,$('recommendQuery').value);
+ suggestedIds=result.ids;
+ $('recommendStatus').textContent=suggestedIds.length?t('recommendFound')+' '+suggestedIds.length:t('recommendEmpty');
+ $('recommendResults').replaceChildren(...suggestedIds.map(id=>{
+  const li=document.createElement('li');li.textContent=APPS.find(a=>a.id===id).name;return li;
+ }));
+ $('recommendApply').hidden=!suggestedIds.length;
+});
+$('recommendApply').addEventListener('click',()=>{
+ if(mobile())return;
+ for(const id of suggestedIds)if(APPS.some(a=>a.id===id&&a[state.platform]))state.selected[state.platform].add(id);
+ clearRecommendations();resetFilters();renderSelection();save();
+});
 $('catalogManager').addEventListener('change',event=>{state.manager=event.target.value;renderCatalog();});
 $('catalogSort').addEventListener('change',event=>{state.sort=event.target.value;renderCatalog();});
 $('catalog').addEventListener('click',event=>{
@@ -349,7 +373,7 @@ $('themeButton').addEventListener('click',()=>{
   updateThemeLabel();
 });
 $('languageButton').addEventListener('click',()=>{
-  state.locale=state.locale==='tr'?'en':'tr';const url=new URL(location.href);url.searchParams.set('lang',state.locale);history.replaceState(null,'',url.href);
+  clearRecommendations();state.locale=state.locale==='tr'?'en':'tr';const url=new URL(location.href);url.searchParams.set('lang',state.locale);history.replaceState(null,'',url.href);
   renderCopy();renderCategories();renderCatalog();renderSelection();if($('setupDialog').open)populateDialog();save();
 });
 document.addEventListener('keydown',event=>{
