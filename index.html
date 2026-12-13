@@ -30,7 +30,7 @@
   <link rel="preload" as="font" type="font/woff" href="./assets/space-grotesk.woff" crossorigin>
   <script src="./theme.js"></script>
   <link rel="stylesheet" href="./styles.css?v=4">
-  <script type="module" src="./app.js?v=5"></script>
+  <script type="module" src="./app.js?v=6"></script>
 </head>
 <body>
   <a class="skip-link" href="#apps" data-i18n="skip">Uygulamalara geç</a>
@@ -114,6 +114,7 @@
     <div class="dialog-header"><div><p class="eyebrow" id="setupPlatform"></p><h2 id="setupTitle" data-i18n="setupTitle">Kurulumun hazır.</h2></div><button class="icon-button close-button" id="closeDialog" type="button" aria-label="Kapat">×</button></div>
     <p class="dialog-intro" id="setupIntro"></p>
     <div class="setup-summary" id="setupSummary"></div>
+    <div id="linuxManager" hidden><label for="managerSelect" data-i18n="managerTitle">Paket yöneticisi</label> <select id="managerSelect"><option value="flatpak">Flatpak</option><option value="apt">APT (Debian 13)</option></select><p id="managerNote" role="status"></p></div>
     <ol class="setup-steps" id="setupSteps"></ol>
     <div class="dialog-actions"><button class="button-primary" id="downloadButton" type="button" data-i18n="download">Dosyayı indir ↓</button><button class="button-outline" id="copyButton" type="button" data-i18n="copyCommands">Komutları kopyala</button></div>
     <details class="script-details"><summary data-i18n="showScript">Komutları incele</summary><pre id="scriptPreview" tabindex="0"></pre></details>

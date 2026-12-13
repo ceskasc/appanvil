@@ -3,8 +3,12 @@ import { PLATFORMS, isMobilePlatform, detectPlatform, filterApps, buildScript } 
 
 import { presetIds, exportWorkspace, importWorkspace } from './data/workspace.mjs';
 
+import { aptCompatibility, buildAptScript } from './data/apt.mjs';
+
+let setupManager='flatpak';
 const COPY = {
   tr: {
+    managerTitle:'Paket yöneticisi',aptAvailable:'APT yalnızca Debian 13 için doğrulanmıştır. Mevcut paket kaynakların kullanılır.',aptUnavailable:'APT seçilen uygulamaların tamamını desteklemiyor. Flatpak kullanabilir veya seçimlerini değiştirebilirsin.',aptIntro:'Debian paketleri mevcut APT kaynaklarından kurulur. Yönetici yetkisi ve kurulum onayı gerekebilir.',aptSteps:['Debian 13 kullandığını ve APT’nin hazır olduğunu doğrula.','Komutları incele ve Terminal’de çalıştır.','Paket yöneticisinin istediği kurulum onaylarını değerlendir.'],
     gaming:'Oyun',design:'Tasarım',student:'Öğrenci',privacy:'Gizlilik',creator:'İçerik üretimi',workspaceTitle:'Çalışma ortamı',workspaceNote:'Listeni yedekle veya başka cihazdan içe aktar.',exportWorkspace:'.anvil indir',importWorkspace:'İçe aktar',workspaceSaved:'Çalışma ortamı indirildi.',workspaceImported:'Çalışma ortamı listene eklendi.',workspaceError:'Dosya geçersiz veya katalogla uyumsuz.',
     skip:'Uygulamalara geç',portfolio:'Portfolyo ↗',eyebrow:'CESKACAN / DİJİTAL ARAÇLAR',title:'Seç. Kur. Başla.',
     introDesktop:'Uygulamalarını seç. Bilgisayarın için tek bir kurulum dosyası hazırla. Sade, hızlı ve sana göre.',
@@ -27,6 +31,7 @@ const COPY = {
     dialogNote:'Kurulum sürümleri, uygulamaların lisansları ve gerekli izinler paket kaynağına göre belirlenir. AppAnvil uygulama dosyalarını yeniden paketlemez.'
   },
   en: {
+    managerTitle:'Package manager',aptAvailable:'APT mappings are verified for Debian 13 only. Your existing package sources are used.',aptUnavailable:'APT does not cover all selected apps. Use Flatpak or change your selection.',aptIntro:'Debian packages are installed from your existing APT sources. Administrator privileges and confirmation may be required.',aptSteps:['Confirm you use Debian 13 and have APT installed.','Review the commands and run them in Terminal.','Review any installation confirmations from the package manager.'],
     gaming:'Gaming',design:'Design',student:'Student',privacy:'Privacy',creator:'Content creation',workspaceTitle:'Workspace',workspaceNote:'Back up your selection or import it from another device.',exportWorkspace:'Export .anvil',importWorkspace:'Import',workspaceSaved:'Workspace downloaded.',workspaceImported:'Workspace merged into your selection.',workspaceError:'Invalid or incompatible workspace file.',
     skip:'Skip to apps',portfolio:'Portfolio ↗',eyebrow:'CESKACAN / DIGITAL TOOLS',title:'Pick. Install. Begin.',
     introDesktop:'Choose your apps. Prepare one setup file for your computer. Simple, quick and entirely yours.',
@@ -145,18 +150,24 @@ function toggleSelection(id,checked) {
   if(input){input.checked=checked;input.closest('.app-card').classList.toggle('is-selected',checked);}
   renderSelection();save();
 }
+function currentScript(){const ids=chosen().map(app=>app.id);return state.platform==='linux'&&setupManager==='apt'?buildAptScript(APPS,ids):buildScript(APPS,state.platform,ids);}
 function populateDialog() {
   const apps=chosen();
+  const linux=state.platform==='linux';const compatible=linux&&aptCompatibility(APPS,apps.map(app=>app.id));
+  if(!compatible)setupManager='flatpak';
+  $('linuxManager').hidden=!linux;$('managerSelect').options[1].disabled=!compatible;$('managerSelect').value=setupManager;
+  $('managerNote').textContent=t(compatible?'aptAvailable':'aptUnavailable');
+  const apt=linux&&setupManager==='apt';
   $('setupPlatform').textContent=PLATFORM_NAMES[state.platform]+' / '+apps.length+' '+t('available');
-  $('setupIntro').textContent=t('dialogIntro');
+  $('setupIntro').textContent=t(apt?'aptIntro':'dialogIntro');
   $('setupSummary').innerHTML=apps.map(app=>`<img src="./${app.icon}" width="30" height="30" alt="${escape(app.name)}" title="${escape(app.name)}">`).join('');
-  $('setupSteps').innerHTML=t(state.platform+'Steps').map(step=>'<li>'+escape(step)+'</li>').join('');
-  $('scriptPreview').textContent=buildScript(APPS,state.platform,apps.map(app=>app.id));
+  $('setupSteps').innerHTML=t(apt?'aptSteps':state.platform+'Steps').map(step=>'<li>'+escape(step)+'</li>').join('');
+  $('scriptPreview').textContent=currentScript();
   $('dialogNote').textContent=t('dialogNote');
 }
 function openSetup(trigger) {
   if(mobile() || !chosen().length)return;
-  dialogTrigger=trigger;populateDialog();$('setupDialog').showModal();
+  setupManager='flatpak';dialogTrigger=trigger;populateDialog();$('setupDialog').showModal();
 }
 function resetFilters() {state.search='';state.category='all';$('searchInput').value='';renderCategories();renderCatalog();}
 
@@ -207,13 +218,14 @@ $('viewSelectionButton').addEventListener('click',()=>$('selectionPanel').scroll
 $('closeDialog').addEventListener('click',()=>$('setupDialog').close());
 $('setupDialog').addEventListener('click',event=>{if(event.target!==$('setupDialog'))return;const box=event.target.getBoundingClientRect();if(event.clientX<box.left||event.clientX>box.right||event.clientY<box.top||event.clientY>box.bottom)event.target.close();});
 $('setupDialog').addEventListener('close',()=>dialogTrigger?.focus());
+$('managerSelect').addEventListener('change',event=>{setupManager=event.target.value==='apt'?'apt':'flatpak';populateDialog();});
 $('downloadButton').addEventListener('click',()=>{
   if(!chosen().length || mobile())return;
-  const script=buildScript(APPS,state.platform,chosen().map(app=>app.id));
+  const script=currentScript();
   const windows=state.platform==='windows';
   const blob=new Blob([windows?'\ufeff':'',script],{type:'text/plain;charset=utf-8'});
   const url=URL.createObjectURL(blob);const link=document.createElement('a');
-  link.href=url;link.download=`appanvil-${state.platform}-setup.${windows?'ps1':'sh'}`;
+  link.href=url;link.download=`appanvil-${state.platform}${state.platform==='linux'&&setupManager==='apt'?'-apt':''}-setup.${windows?'ps1':'sh'}`;
   document.body.append(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(url),1500);toast(t('downloadStarted'));
 });
 $('copyButton').addEventListener('click',async()=>{
