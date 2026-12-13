@@ -23,5 +23,8 @@ for(const file of ['index.html','styles.css','app.js','inventory-ui.js','updates
 }
 await mkdir(resolve(root,'dist/api/v1'),{recursive:true});
 await writeFile(resolve(root,'dist/api/v1/catalog.json'),JSON.stringify(catalogDocument(APPS),null,2)+'\n');
+const packageMeta=JSON.parse(await readFile(resolve(root,'package.json'),'utf8'));
+const commit=/^[0-9a-f]{40}$/.test(process.env.GITHUB_SHA||'')?process.env.GITHUB_SHA:null;
+await writeFile(resolve(root,'dist/api/v1/build.json'),JSON.stringify({version:packageMeta.version,commit,appCount:APPS.length},null,2)+'\n');
 await writeFile(resolve(root,'dist/.nojekyll'),'');
 console.log(`Built AppAnvil: ${APPS.length} applications, local assets and five platforms.`);
