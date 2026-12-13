@@ -2715,7 +2715,8 @@ export const APPS = [
     "macos": {
       "kind": "formula",
       "id": "jq"
-    }
+    },
+    "windows": "jqlang.jq"
   },
   {
     "id": "ripgrep",
@@ -2729,7 +2730,8 @@ export const APPS = [
     "macos": {
       "kind": "formula",
       "id": "ripgrep"
-    }
+    },
+    "windows": "BurntSushi.ripgrep.MSVC"
   },
   {
     "id": "fzf",
@@ -2743,7 +2745,8 @@ export const APPS = [
     "macos": {
       "kind": "formula",
       "id": "fzf"
-    }
+    },
+    "windows": "junegunn.fzf"
   },
   {
     "id": "fd",
@@ -2757,7 +2760,8 @@ export const APPS = [
     "macos": {
       "kind": "formula",
       "id": "fd"
-    }
+    },
+    "windows": "sharkdp.fd"
   },
   {
     "id": "bat",
@@ -2771,7 +2775,8 @@ export const APPS = [
     "macos": {
       "kind": "formula",
       "id": "bat"
-    }
+    },
+    "windows": "sharkdp.bat"
   },
   {
     "id": "neovim",
@@ -2785,7 +2790,8 @@ export const APPS = [
     "macos": {
       "kind": "formula",
       "id": "neovim"
-    }
+    },
+    "windows": "Neovim.Neovim"
   },
   {
     "id": "ffmpeg",
@@ -2799,7 +2805,8 @@ export const APPS = [
     "macos": {
       "kind": "formula",
       "id": "ffmpeg"
-    }
+    },
+    "windows": "Gyan.FFmpeg"
   },
   {
     "id": "rclone",
@@ -2813,7 +2820,8 @@ export const APPS = [
     "macos": {
       "kind": "formula",
       "id": "rclone"
-    }
+    },
+    "windows": "Rclone.Rclone"
   },
   {
     "id": "restic",
@@ -2827,7 +2835,8 @@ export const APPS = [
     "macos": {
       "kind": "formula",
       "id": "restic"
-    }
+    },
+    "windows": "restic.restic"
   },
   {
     "id": "starship",
@@ -2841,7 +2850,8 @@ export const APPS = [
     "macos": {
       "kind": "formula",
       "id": "starship"
-    }
+    },
+    "windows": "Starship.Starship"
   },
   {
     "id": "uv",
@@ -2855,7 +2865,8 @@ export const APPS = [
     "macos": {
       "kind": "formula",
       "id": "uv"
-    }
+    },
+    "windows": "astral-sh.uv"
   },
   {
     "id": "deno",
@@ -2869,7 +2880,8 @@ export const APPS = [
     "macos": {
       "kind": "formula",
       "id": "deno"
-    }
+    },
+    "windows": "DenoLand.Deno"
   },
   {
     "id": "bun",
@@ -2883,7 +2895,8 @@ export const APPS = [
     "macos": {
       "kind": "formula",
       "id": "bun"
-    }
+    },
+    "windows": "Oven-sh.Bun"
   },
   {
     "id": "go",
@@ -2897,7 +2910,8 @@ export const APPS = [
     "macos": {
       "kind": "formula",
       "id": "go"
-    }
+    },
+    "windows": "GoLang.Go"
   },
   {
     "id": "zoxide",
@@ -2911,7 +2925,8 @@ export const APPS = [
     "macos": {
       "kind": "formula",
       "id": "zoxide"
-    }
+    },
+    "windows": "ajeetdsouza.zoxide"
   },
   {
     "id": "eza",
@@ -2925,6 +2940,7 @@ export const APPS = [
     "macos": {
       "kind": "formula",
       "id": "eza"
-    }
+    },
+    "windows": "eza-community.eza"
   }
 ];
