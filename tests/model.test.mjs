@@ -50,13 +50,13 @@ test('unsupported and empty selections cannot generate installers',()=>{
   assert.throws(()=>buildScript(APPS,'windows',[]));
   assert.throws(()=>buildScript(APPS,'macos',['7zip']));
 });
-test('every application has a local original icon with a recorded source',async()=>{
+test('every application has a local icon with a recorded source',async()=>{
   const sources=JSON.parse(await readFile(new URL('../assets/icon-sources.json',import.meta.url),'utf8'));
   assert.equal(new Set(APPS.map(app=>app.id)).size,APPS.length);
   for(const app of APPS){
     const source=sources.find(source=>source.id===app.id);assert(source?.source,app.id);assert.equal(source.file,app.icon);
     const icon=await readFile(new URL('../'+app.icon,import.meta.url));assert(icon.length>100);
-    assert.equal(createHash('sha256').update(icon).digest('hex'),source.sha256,app.id+' original icon hash');
+    assert.equal(createHash('sha256').update(icon).digest('hex'),source.sha256,app.id+' icon hash');
   }
 });
 test('expanded catalog keeps every package and store identity unique',async()=>{
