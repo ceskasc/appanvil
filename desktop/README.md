@@ -45,3 +45,7 @@ Available for Linux user-scope Flatpak/Flathub and macOS Homebrew. The user expl
 ### Experimental Flatpak updates
 
 After an explicit scan, select up to ten catalog apps. Rust independently rechecks reported updates, installed user-scope Flathub origin, exact application refs and configured remote, then requests native confirmation. A shared busy lock prevents overlapping native installs and updates. Results indicate command completion/failure/cancellation, not verified version changes. Dependencies may change. Homebrew remains read-only; WinGet discovery and native smoke tests remain pending.
+
+## Downloadable development artifacts
+
+The desktop CI job packages the compiled executable, SHA256SUMS.txt, PREVIEW.txt (OS, architecture and commit), and the resolved Cargo.lock as a seven-day GitHub Actions artifact. The SHA-256 checksum detects accidental corruption, not publisher identity. These are unsigned development executables, not signed installers or stable releases. Native smoke tests and platform distribution review remain required.

@@ -16,12 +16,14 @@ import {generateSetup,planSetup} from './data/setup.mjs';
 import {initInventory} from './inventory-ui.js';
 import {initUpdates} from './updates-ui.js';
 import {recommendWorkspace} from './data/recommend.mjs';
+import {shareLink,readShare} from './data/share.mjs';
 
 let setupManager='flatpak';
 let nativeManagers=[],nativeBusy=false;
 const nativeHistory=[];
 const COPY = {
   tr: {
+    shareWorkspace:'Bağlantı oluştur',shareNote:'Bağlantı platformu ve seçili uygulama kimliklerini içerir. Bağlantıyı gören herkes listeyi okuyabilir.',copyShare:'Bağlantıyı kopyala',sharedTitle:'Paylaşılan çalışma ortamı',sharedAccept:'Listeme ekle',sharedDismiss:'Vazgeç',sharedError:'Paylaşılan çalışma ortamı geçersiz.',sharedCopied:'Bağlantı kopyalandı.',
     recommendTitle:'Akıllı çalışma ortamı',recommendNote:'Amacını yaz; yerel, kural tabanlı öneriler oluştur. Yapay zekâ modeli kullanılmaz.',recommendLabel:'Çalışma amacın',recommendRun:'Öneri oluştur',recommendAdd:'Önerileri listeme ekle',recommendEmpty:'Eşleşme bulunamadı. Yazılım, oyun, tasarım veya ofis gibi kelimeler dene.',recommendFound:'Önerilen uygulamalar:',
     nativePending:'Bekliyor',nativeRunning:'Kuruluyor',nativeHistory:'Bu oturumun kurulum geçmişi',nativeClear:'Geçmişi temizle',nativeInstall:'Bu cihazda kur (deneysel)',nativeBusy:'Kurulum sürüyor. Pencereyi açık tut.',nativeDone:'Kurulum sonuçları:',nativeError:'Kurulum başlatılamadı veya tamamlanamadı.',nativeInstalled:'Kuruldu',nativeSkipped:'Zaten kurulu',nativeFailed:'Başarısız',nativeCancelled:'İptal edildi',
     queueTitle:'Kurulum planı',queueNote:'Sıradaki paketler. Bu önizleme kurulum başlatmaz.',
@@ -52,6 +54,7 @@ const COPY = {
     dialogNote:'Kurulum sürümleri, uygulamaların lisansları ve gerekli izinler paket kaynağına göre belirlenir. AppAnvil uygulama dosyalarını yeniden paketlemez.'
   },
   en: {
+    shareWorkspace:'Create share link',shareNote:'The link contains the platform and selected application IDs. Anyone with the link can read the selection.',copyShare:'Copy link',sharedTitle:'Shared workspace',sharedAccept:'Add to my selection',sharedDismiss:'Dismiss',sharedError:'Invalid shared workspace.',sharedCopied:'Link copied.',
     recommendTitle:'Smart workspace',recommendNote:'Describe your goal for local, rule-based suggestions. No AI model is used.',recommendLabel:'Your workspace goal',recommendRun:'Generate suggestions',recommendAdd:'Add suggestions to selection',recommendEmpty:'No match. Try coding, gaming, design or office.',recommendFound:'Recommended applications:',
     nativePending:'Pending',nativeRunning:'Installing',nativeHistory:'Installation history for this session',nativeClear:'Clear history',nativeInstall:'Install on this device (experimental)',nativeBusy:'Installation running. Keep this window open.',nativeDone:'Installation results:',nativeError:'Installation could not start or complete.',nativeInstalled:'Installed',nativeSkipped:'Already installed',nativeFailed:'Failed',nativeCancelled:'Cancelled',
     queueTitle:'Installation plan',queueNote:'Packages in the plan. This preview does not start installations.',
@@ -116,7 +119,7 @@ function renderCopy() {
   document.title=state.locale==='tr'?'AppAnvil — Seç. Kur. Başla. | Ceskacan':'AppAnvil — Pick. Install. Begin. | Ceskacan';
   $('languageButton').textContent=state.locale==='tr'?'EN':'TR';
   $('languageButton').setAttribute('aria-label',state.locale==='tr'?'Switch to English':'Türkçeye geç');
-  $('closeDialog').setAttribute('aria-label',t('close'));$('closeDetails').setAttribute('aria-label',t('close'));
+  $('closeDialog').setAttribute('aria-label',t('close'));$('closeDetails').setAttribute('aria-label',t('close'));$('closeShare').setAttribute('aria-label',t('close'));
   $('searchInput').placeholder=t('searchPlaceholder');
   $('introCopy').textContent=t(mobile()?'introMobile':'introDesktop');
   $('platformNote').textContent=t(state.platform+'Note');
@@ -159,7 +162,7 @@ function renderSelection() {
   $('selectionList').innerHTML=apps.map(app=>`<li><img src="./${app.icon}" width="23" height="23" alt=""><span>${escape(app.name)}</span><button class="remove-app" type="button" data-remove="${app.id}" aria-label="${escape(app.name+' · '+t('remove'))}">×</button></li>`).join('');
   $('prepareButton').disabled=apps.length===0;
   $('clearButton').disabled=apps.length===0;
-  $('exportWorkspace').disabled=apps.length===0 || mobile();
+  $('exportWorkspace').disabled=apps.length===0 || mobile();$('shareWorkspace').disabled=apps.length===0||mobile();
   $('selectionPanel').hidden=mobile();
   $('mobileTray').hidden=mobile() || apps.length===0;
   $('quickPicks').hidden=mobile();$('recommendPanel').hidden=mobile();
@@ -275,6 +278,37 @@ $('quickPicks').addEventListener('click',event=>{
   for(const id of presetIds(APPS,state.platform,button.dataset.preset))state.selected[state.platform].add(id);
   resetFilters();renderSelection();save();toast(t('presetApplied'));
 });
+let pendingShare=null,shareTrigger=null;
+function dismissShare(){
+ pendingShare=null;$('sharedPreview').hidden=true;$('sharedApps').replaceChildren();
+ const url=new URL(location.href);if(url.hash.startsWith('#workspace=')){url.hash='';history.replaceState(null,'',url.href);}
+}
+function previewShare(){
+ if(!location.hash.startsWith('#workspace='))return;
+ try{
+  pendingShare=readShare(APPS,location.hash);
+  $('sharedDescription').textContent=PLATFORM_NAMES[pendingShare.platform]+' · '+pendingShare.ids.length;
+  $('sharedApps').replaceChildren(...pendingShare.ids.map(id=>{const li=document.createElement('li');li.textContent=APPS.find(a=>a.id===id).name;return li;}));
+  $('sharedPreview').hidden=false;
+ }catch{dismissShare();toast(t('sharedError'));}
+}
+$('shareWorkspace').addEventListener('click',()=>{
+ if(mobile()||!chosen().length)return;
+ try{$('shareUrl').value=shareLink(APPS,state.platform,chosen().map(a=>a.id));shareTrigger=document.activeElement;$('shareDialog').showModal();}
+ catch{toast(t('sharedError'));}
+});
+$('closeShare').addEventListener('click',()=>$('shareDialog').close());
+$('shareDialog').addEventListener('close',()=>shareTrigger?.focus());
+$('copyShare').addEventListener('click',async()=>{
+ try{await navigator.clipboard.writeText($('shareUrl').value);toast(t('sharedCopied'));}
+ catch{$('shareUrl').focus();$('shareUrl').select();}
+});
+$('sharedAccept').addEventListener('click',()=>{
+ if(!pendingShare)return;
+ for(const id of pendingShare.ids)state.selected[pendingShare.platform].add(id);
+ state.platform=pendingShare.platform;dismissShare();resetFilters();updatePlatform();toast(t('workspaceImported'));
+});
+$('sharedDismiss').addEventListener('click',dismissShare);
 $('exportWorkspace').addEventListener('click',()=>{
   if(mobile() || !chosen().length)return;
   const json=exportWorkspace(APPS,state.platform,chosen().map(app=>app.id));
@@ -379,10 +413,11 @@ $('languageButton').addEventListener('click',()=>{
 document.addEventListener('keydown',event=>{
   const editing=/^(INPUT|TEXTAREA|SELECT)$/.test(document.activeElement?.tagName);
   if((event.key==='/' && !editing)||((event.ctrlKey||event.metaKey)&&event.key.toLowerCase()==='k')){
-    if($('setupDialog').open||$('appDetails').open)return;event.preventDefault();$('searchInput').focus();
+    if($('setupDialog').open||$('appDetails').open||$('shareDialog').open)return;event.preventDefault();$('searchInput').focus();
   }
   if(event.key==='Escape' && editing && document.activeElement===$('searchInput'))resetFilters();
 });
 updatePlatform();
+previewShare();
 void initInventory();
 void initUpdates();
