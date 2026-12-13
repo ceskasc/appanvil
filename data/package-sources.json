@@ -2656,6 +2656,13 @@
         "disabled": false,
         "homepage": "https://jqlang.github.io/jq/",
         "validation": "Upstream Homebrew formula retrieved; no disable! or deprecate! directive found. Installation not tested."
+      },
+      "windows": {
+        "id": "jqlang.jq",
+        "source": "https://github.com/microsoft/winget-pkgs/blob/master/manifests/j/jqlang/jq/1.7.1/jqlang.jq.installer.yaml",
+        "manifestBlobSha": "c23fa9ee0018bd9a8b0a9eaf0659ef9f5c31eef7",
+        "manifestVersion": "1.7.1",
+        "validation": "Upstream installer manifest retrieved with matching package identifier and installer SHA-256. Version recorded as evidence, not as a pin or latest-version claim. Installation not tested."
       }
     },
     "excluded": {}
@@ -2673,6 +2680,13 @@
         "disabled": false,
         "homepage": "https://github.com/BurntSushi/ripgrep",
         "validation": "Upstream Homebrew formula retrieved; no disable! or deprecate! directive found. Installation not tested."
+      },
+      "windows": {
+        "id": "BurntSushi.ripgrep.MSVC",
+        "source": "https://github.com/microsoft/winget-pkgs/blob/master/manifests/b/BurntSushi/ripgrep/MSVC/15.2.0/BurntSushi.ripgrep.MSVC.installer.yaml",
+        "manifestBlobSha": "ce3a5140090444e12094301ee4fde2f4b5207e13",
+        "manifestVersion": "15.2.0",
+        "validation": "Upstream installer manifest retrieved with matching package identifier and installer SHA-256. Version recorded as evidence, not as a pin or latest-version claim. Installation not tested."
       }
     },
     "excluded": {}
@@ -2690,6 +2704,13 @@
         "disabled": false,
         "homepage": "https://junegunn.github.io/fzf/",
         "validation": "Upstream Homebrew formula retrieved; no disable! or deprecate! directive found. Installation not tested."
+      },
+      "windows": {
+        "id": "junegunn.fzf",
+        "source": "https://github.com/microsoft/winget-pkgs/blob/master/manifests/j/junegunn/fzf/0.60.3/junegunn.fzf.installer.yaml",
+        "manifestBlobSha": "3433f96bc170f99dd19b93ed557e0df3b6e8650b",
+        "manifestVersion": "0.60.3",
+        "validation": "Upstream installer manifest retrieved with matching package identifier and installer SHA-256. Version recorded as evidence, not as a pin or latest-version claim. Installation not tested."
       }
     },
     "excluded": {}
@@ -2707,6 +2728,13 @@
         "disabled": false,
         "homepage": "https://github.com/sharkdp/fd",
         "validation": "Upstream Homebrew formula retrieved; no disable! or deprecate! directive found. Installation not tested."
+      },
+      "windows": {
+        "id": "sharkdp.fd",
+        "source": "https://github.com/microsoft/winget-pkgs/blob/master/manifests/s/sharkdp/fd/10.0.0/sharkdp.fd.installer.yaml",
+        "manifestBlobSha": "dc3b91282c40b320bfa570bd6cb4761c9cf17893",
+        "manifestVersion": "10.0.0",
+        "validation": "Upstream installer manifest retrieved with matching package identifier and installer SHA-256. Version recorded as evidence, not as a pin or latest-version claim. Installation not tested."
       }
     },
     "excluded": {}
@@ -2724,6 +2752,13 @@
         "disabled": false,
         "homepage": "https://github.com/sharkdp/bat",
         "validation": "Upstream Homebrew formula retrieved; no disable! or deprecate! directive found. Installation not tested."
+      },
+      "windows": {
+        "id": "sharkdp.bat",
+        "source": "https://github.com/microsoft/winget-pkgs/blob/master/manifests/s/sharkdp/bat/0.24.0/sharkdp.bat.installer.yaml",
+        "manifestBlobSha": "7622f1e6fd729b7e443b9eec1a5d86aa1bf13d99",
+        "manifestVersion": "0.24.0",
+        "validation": "Upstream installer manifest retrieved with matching package identifier and installer SHA-256. Version recorded as evidence, not as a pin or latest-version claim. Installation not tested."
       }
     },
     "excluded": {}
@@ -2741,6 +2776,13 @@
         "disabled": false,
         "homepage": "https://neovim.io/",
         "validation": "Upstream Homebrew formula retrieved; no disable! or deprecate! directive found. Installation not tested."
+      },
+      "windows": {
+        "id": "Neovim.Neovim",
+        "source": "https://github.com/microsoft/winget-pkgs/blob/master/manifests/n/Neovim/Neovim/0.11.1/Neovim.Neovim.installer.yaml",
+        "manifestBlobSha": "d8bd78a6919c8e20b1fe4899055e7afc03ae2af8",
+        "manifestVersion": "0.11.1",
+        "validation": "Upstream installer manifest retrieved with matching package identifier and installer SHA-256. Version recorded as evidence, not as a pin or latest-version claim. Installation not tested."
       }
     },
     "excluded": {}
@@ -2758,6 +2800,13 @@
         "disabled": false,
         "homepage": "https://ffmpeg.org/",
         "validation": "Upstream Homebrew formula retrieved; no disable! or deprecate! directive found. Installation not tested."
+      },
+      "windows": {
+        "id": "Gyan.FFmpeg",
+        "source": "https://github.com/microsoft/winget-pkgs/blob/master/manifests/g/Gyan/FFmpeg/7.1/Gyan.FFmpeg.installer.yaml",
+        "manifestBlobSha": "1234cd5c5f454562d6eacaa050c31fed59e47757",
+        "manifestVersion": "7.1",
+        "validation": "Upstream installer manifest retrieved with matching package identifier and installer SHA-256. Version recorded as evidence, not as a pin or latest-version claim. Installation not tested."
       }
     },
     "excluded": {}
@@ -2775,6 +2824,13 @@
         "disabled": false,
         "homepage": "https://rclone.org/",
         "validation": "Upstream Homebrew formula retrieved; no disable! or deprecate! directive found. Installation not tested."
+      },
+      "windows": {
+        "id": "Rclone.Rclone",
+        "source": "https://github.com/microsoft/winget-pkgs/blob/master/manifests/r/Rclone/Rclone/1.69.1/Rclone.Rclone.installer.yaml",
+        "manifestBlobSha": "9ccb591b8a7e9ea6f862dde33a543039cb6e9598",
+        "manifestVersion": "1.69.1",
+        "validation": "Upstream installer manifest retrieved with matching package identifier and installer SHA-256. Version recorded as evidence, not as a pin or latest-version claim. Installation not tested."
       }
     },
     "excluded": {}
@@ -2792,6 +2848,13 @@
         "disabled": false,
         "homepage": "https://restic.net/",
         "validation": "Upstream Homebrew formula retrieved; no disable! or deprecate! directive found. Installation not tested."
+      },
+      "windows": {
+        "id": "restic.restic",
+        "source": "https://github.com/microsoft/winget-pkgs/blob/master/manifests/r/restic/restic/0.18.0/restic.restic.installer.yaml",
+        "manifestBlobSha": "6a48ffea9780db4f0909501bba46a58bff4fe403",
+        "manifestVersion": "0.18.0",
+        "validation": "Upstream installer manifest retrieved with matching package identifier and installer SHA-256. Version recorded as evidence, not as a pin or latest-version claim. Installation not tested."
       }
     },
     "excluded": {}
@@ -2809,6 +2872,13 @@
         "disabled": false,
         "homepage": "https://starship.rs/",
         "validation": "Upstream Homebrew formula retrieved; no disable! or deprecate! directive found. Installation not tested."
+      },
+      "windows": {
+        "id": "Starship.Starship",
+        "source": "https://github.com/microsoft/winget-pkgs/blob/master/manifests/s/Starship/Starship/1.22.1/Starship.Starship.installer.yaml",
+        "manifestBlobSha": "af5db8b0a022f3749a05c9464cccb4c157510421",
+        "manifestVersion": "1.22.1",
+        "validation": "Upstream installer manifest retrieved with matching package identifier and installer SHA-256. Version recorded as evidence, not as a pin or latest-version claim. Installation not tested."
       }
     },
     "excluded": {}
@@ -2826,6 +2896,13 @@
         "disabled": false,
         "homepage": "https://docs.astral.sh/uv/",
         "validation": "Upstream Homebrew formula retrieved; no disable! or deprecate! directive found. Installation not tested."
+      },
+      "windows": {
+        "id": "astral-sh.uv",
+        "source": "https://github.com/microsoft/winget-pkgs/blob/master/manifests/a/astral-sh/uv/0.6.17/astral-sh.uv.installer.yaml",
+        "manifestBlobSha": "8c3602e36e187161b7a79effd88b80e78ac7c142",
+        "manifestVersion": "0.6.17",
+        "validation": "Upstream installer manifest retrieved with matching package identifier and installer SHA-256. Version recorded as evidence, not as a pin or latest-version claim. Installation not tested."
       }
     },
     "excluded": {}
@@ -2843,6 +2920,13 @@
         "disabled": false,
         "homepage": "https://deno.com/",
         "validation": "Upstream Homebrew formula retrieved; no disable! or deprecate! directive found. Installation not tested."
+      },
+      "windows": {
+        "id": "DenoLand.Deno",
+        "source": "https://github.com/microsoft/winget-pkgs/blob/master/manifests/d/DenoLand/Deno/2.2.12/DenoLand.Deno.installer.yaml",
+        "manifestBlobSha": "09cda725ed5f712b1731c1782b82d1133a54ffe9",
+        "manifestVersion": "2.2.12",
+        "validation": "Upstream installer manifest retrieved with matching package identifier and installer SHA-256. Version recorded as evidence, not as a pin or latest-version claim. Installation not tested."
       }
     },
     "excluded": {}
@@ -2860,6 +2944,13 @@
         "disabled": false,
         "homepage": "https://bun.com/",
         "validation": "Upstream Homebrew formula retrieved; no disable! or deprecate! directive found. Installation not tested."
+      },
+      "windows": {
+        "id": "Oven-sh.Bun",
+        "source": "https://github.com/microsoft/winget-pkgs/blob/master/manifests/o/Oven-sh/Bun/1.2.10/Oven-sh.Bun.installer.yaml",
+        "manifestBlobSha": "50d67e7a91c0c6c72f5f4f356d7e2f6553706e64",
+        "manifestVersion": "1.2.10",
+        "validation": "Upstream installer manifest retrieved with matching package identifier and installer SHA-256. Version recorded as evidence, not as a pin or latest-version claim. Installation not tested."
       }
     },
     "excluded": {}
@@ -2877,6 +2968,13 @@
         "disabled": false,
         "homepage": "https://go.dev/",
         "validation": "Upstream Homebrew formula retrieved; no disable! or deprecate! directive found. Installation not tested."
+      },
+      "windows": {
+        "id": "GoLang.Go",
+        "source": "https://github.com/microsoft/winget-pkgs/blob/master/manifests/g/GoLang/Go/1.24.2/GoLang.Go.installer.yaml",
+        "manifestBlobSha": "bc37178a857a0dd66c17570cdf2dfad79b7594c7",
+        "manifestVersion": "1.24.2",
+        "validation": "Upstream installer manifest retrieved with matching package identifier and installer SHA-256. Version recorded as evidence, not as a pin or latest-version claim. Installation not tested."
       }
     },
     "excluded": {}
@@ -2894,6 +2992,13 @@
         "disabled": false,
         "homepage": "https://github.com/ajeetdsouza/zoxide",
         "validation": "Upstream Homebrew formula retrieved; no disable! or deprecate! directive found. Installation not tested."
+      },
+      "windows": {
+        "id": "ajeetdsouza.zoxide",
+        "source": "https://github.com/microsoft/winget-pkgs/blob/master/manifests/a/ajeetdsouza/zoxide/0.9.8/ajeetdsouza.zoxide.installer.yaml",
+        "manifestBlobSha": "6190e529ffaa36757443ab3d2d9b250dd026c9fb",
+        "manifestVersion": "0.9.8",
+        "validation": "Upstream installer manifest retrieved with matching package identifier and installer SHA-256. Version recorded as evidence, not as a pin or latest-version claim. Installation not tested."
       }
     },
     "excluded": {}
@@ -2911,6 +3016,331 @@
         "disabled": false,
         "homepage": "https://eza.rocks",
         "validation": "Upstream Homebrew formula retrieved; no disable! or deprecate! directive found. Installation not tested."
+      },
+      "windows": {
+        "id": "eza-community.eza",
+        "source": "https://github.com/microsoft/winget-pkgs/blob/master/manifests/e/eza-community/eza/0.21.0/eza-community.eza.installer.yaml",
+        "manifestBlobSha": "a60e9a162c3b26ef243f2b2a4f5078992135dc36",
+        "manifestVersion": "0.21.0",
+        "validation": "Upstream installer manifest retrieved with matching package identifier and installer SHA-256. Version recorded as evidence, not as a pin or latest-version claim. Installation not tested."
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "htop",
+    "name": "htop",
+    "verifiedAt": "2026-12-13",
+    "platforms": {
+      "macos": {
+        "id": "htop",
+        "kind": "formula",
+        "source": "https://github.com/Homebrew/homebrew-core/blob/main/Formula/h/htop.rb",
+        "manifestBlobSha": "dbf79b0bd3ddf345b6970eca3f4a959acb455d06",
+        "disabled": false,
+        "homepage": "https://htop.dev/",
+        "validation": "Upstream Homebrew formula retrieved; no disable! or deprecate! directive found. Installation not tested."
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "btop",
+    "name": "btop",
+    "verifiedAt": "2026-12-13",
+    "platforms": {
+      "macos": {
+        "id": "btop",
+        "kind": "formula",
+        "source": "https://github.com/Homebrew/homebrew-core/blob/main/Formula/b/btop.rb",
+        "manifestBlobSha": "e4d4e3e1617dceeb265766265bf73c0b6fe0012c",
+        "disabled": false,
+        "homepage": "https://github.com/aristocratos/btop",
+        "validation": "Upstream Homebrew formula retrieved; no disable! or deprecate! directive found. Installation not tested."
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "tmux",
+    "name": "tmux",
+    "verifiedAt": "2026-12-13",
+    "platforms": {
+      "macos": {
+        "id": "tmux",
+        "kind": "formula",
+        "source": "https://github.com/Homebrew/homebrew-core/blob/main/Formula/t/tmux.rb",
+        "manifestBlobSha": "03bd66e975e7aac7b752bcd70be9e97bb41c68c5",
+        "disabled": false,
+        "homepage": "https://tmux.github.io/",
+        "validation": "Upstream Homebrew formula retrieved; no disable! or deprecate! directive found. Installation not tested."
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "gh",
+    "name": "GitHub CLI",
+    "verifiedAt": "2026-12-13",
+    "platforms": {
+      "macos": {
+        "id": "gh",
+        "kind": "formula",
+        "source": "https://github.com/Homebrew/homebrew-core/blob/main/Formula/g/gh.rb",
+        "manifestBlobSha": "20e8f5865c3f88fea2fcf309b02afdce27f0f655",
+        "disabled": false,
+        "homepage": "https://cli.github.com/",
+        "validation": "Upstream Homebrew formula retrieved; no disable! or deprecate! directive found. Installation not tested."
+      },
+      "windows": {
+        "id": "GitHub.cli",
+        "source": "https://github.com/microsoft/winget-pkgs/blob/master/manifests/g/GitHub/cli/2.70.0/GitHub.cli.installer.yaml",
+        "manifestBlobSha": "646b9436ad7063ab186e96c6baa949e65cfe90cf",
+        "manifestVersion": "2.70.0",
+        "validation": "Upstream installer manifest retrieved with matching package identifier and installer SHA-256. Version is evidence, not a version pin. Installation not tested."
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "shellcheck",
+    "name": "ShellCheck",
+    "verifiedAt": "2026-12-13",
+    "platforms": {
+      "macos": {
+        "id": "shellcheck",
+        "kind": "formula",
+        "source": "https://github.com/Homebrew/homebrew-core/blob/main/Formula/s/shellcheck.rb",
+        "manifestBlobSha": "b0a10871aaf2d53e52adbf42b65f40864dcb0415",
+        "disabled": false,
+        "homepage": "https://www.shellcheck.net/",
+        "validation": "Upstream Homebrew formula retrieved; no disable! or deprecate! directive found. Installation not tested."
+      },
+      "windows": {
+        "id": "koalaman.shellcheck",
+        "source": "https://github.com/microsoft/winget-pkgs/blob/master/manifests/k/koalaman/shellcheck/0.10.0/koalaman.shellcheck.installer.yaml",
+        "manifestBlobSha": "e47896c478a944a0bbce90f55c6c5e78927aa71f",
+        "manifestVersion": "0.10.0",
+        "validation": "Upstream installer manifest retrieved with matching package identifier and installer SHA-256. Version is evidence, not a version pin. Installation not tested."
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "lazygit",
+    "name": "Lazygit",
+    "verifiedAt": "2026-12-13",
+    "platforms": {
+      "macos": {
+        "id": "lazygit",
+        "kind": "formula",
+        "source": "https://github.com/Homebrew/homebrew-core/blob/main/Formula/l/lazygit.rb",
+        "manifestBlobSha": "f90b9bf4d84b22e6a0b624a16cafdc1b482d93b5",
+        "disabled": false,
+        "homepage": "https://github.com/jesseduffield/lazygit/",
+        "validation": "Upstream Homebrew formula retrieved; no disable! or deprecate! directive found. Installation not tested."
+      },
+      "windows": {
+        "id": "JesseDuffield.lazygit",
+        "source": "https://github.com/microsoft/winget-pkgs/blob/master/manifests/j/JesseDuffield/lazygit/0.48.0/JesseDuffield.lazygit.installer.yaml",
+        "manifestBlobSha": "cacf344190c418a84c113b83be732274f1307afd",
+        "manifestVersion": "0.48.0",
+        "validation": "Upstream installer manifest retrieved with matching package identifier and installer SHA-256. Version is evidence, not a version pin. Installation not tested."
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "yq",
+    "name": "yq",
+    "verifiedAt": "2026-12-13",
+    "platforms": {
+      "macos": {
+        "id": "yq",
+        "kind": "formula",
+        "source": "https://github.com/Homebrew/homebrew-core/blob/main/Formula/y/yq.rb",
+        "manifestBlobSha": "d89cc4a84582ad477915dcd4b408caf221cc7afb",
+        "disabled": false,
+        "homepage": "https://github.com/mikefarah/yq",
+        "validation": "Upstream Homebrew formula retrieved; no disable! or deprecate! directive found. Installation not tested."
+      },
+      "windows": {
+        "id": "MikeFarah.yq",
+        "source": "https://github.com/microsoft/winget-pkgs/blob/master/manifests/m/MikeFarah/yq/4.45.1/MikeFarah.yq.installer.yaml",
+        "manifestBlobSha": "8574f48a1f23585510f86d5d88b3364382db630d",
+        "manifestVersion": "4.45.1",
+        "validation": "Upstream installer manifest retrieved with matching package identifier and installer SHA-256. Version is evidence, not a version pin. Installation not tested."
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "httpie",
+    "name": "HTTPie",
+    "verifiedAt": "2026-12-13",
+    "platforms": {
+      "macos": {
+        "id": "httpie",
+        "kind": "formula",
+        "source": "https://github.com/Homebrew/homebrew-core/blob/main/Formula/h/httpie.rb",
+        "manifestBlobSha": "72d9fdb119411e75632430259910f84f59dbe71f",
+        "disabled": false,
+        "homepage": "https://httpie.io/",
+        "validation": "Upstream Homebrew formula retrieved; no disable! or deprecate! directive found. Installation not tested."
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "tree",
+    "name": "tree",
+    "verifiedAt": "2026-12-13",
+    "platforms": {
+      "macos": {
+        "id": "tree",
+        "kind": "formula",
+        "source": "https://github.com/Homebrew/homebrew-core/blob/main/Formula/t/tree.rb",
+        "manifestBlobSha": "3122086453b127ea25941d16dd289ecd8c947d99",
+        "disabled": false,
+        "homepage": "https://oldmanprogrammer.net/source.php?dir=projects/tree",
+        "validation": "Upstream Homebrew formula retrieved; no disable! or deprecate! directive found. Installation not tested."
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "watch",
+    "name": "watch",
+    "verifiedAt": "2026-12-13",
+    "platforms": {
+      "macos": {
+        "id": "watch",
+        "kind": "formula",
+        "source": "https://github.com/Homebrew/homebrew-core/blob/main/Formula/w/watch.rb",
+        "manifestBlobSha": "67650d3567bf9e64ff396f624f782984e1026bde",
+        "disabled": false,
+        "homepage": "https://gitlab.com/procps-ng/procps",
+        "validation": "Upstream Homebrew formula retrieved; no disable! or deprecate! directive found. Installation not tested."
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "just",
+    "name": "just",
+    "verifiedAt": "2026-12-13",
+    "platforms": {
+      "macos": {
+        "id": "just",
+        "kind": "formula",
+        "source": "https://github.com/Homebrew/homebrew-core/blob/main/Formula/j/just.rb",
+        "manifestBlobSha": "c948f20d1d0cff71516a36f76c5abd277f5c4a6b",
+        "disabled": false,
+        "homepage": "https://just.systems",
+        "validation": "Upstream Homebrew formula retrieved; no disable! or deprecate! directive found. Installation not tested."
+      },
+      "windows": {
+        "id": "Casey.Just",
+        "source": "https://github.com/microsoft/winget-pkgs/blob/master/manifests/c/Casey/Just/1.40.0/Casey.Just.installer.yaml",
+        "manifestBlobSha": "c3113706e6c42f436c9c53c5cd8f144c1a4b7c52",
+        "manifestVersion": "1.40.0",
+        "validation": "Upstream installer manifest retrieved with matching package identifier and installer SHA-256. Version is evidence, not a version pin. Installation not tested."
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "cmake",
+    "name": "CMake",
+    "verifiedAt": "2026-12-13",
+    "platforms": {
+      "macos": {
+        "id": "cmake",
+        "kind": "formula",
+        "source": "https://github.com/Homebrew/homebrew-core/blob/main/Formula/c/cmake.rb",
+        "manifestBlobSha": "7df3af89bc0b05179261ef85f397c37dcbb4a368",
+        "disabled": false,
+        "homepage": "https://www.cmake.org/",
+        "validation": "Upstream Homebrew formula retrieved; no disable! or deprecate! directive found. Installation not tested."
+      },
+      "windows": {
+        "id": "Kitware.CMake",
+        "source": "https://github.com/microsoft/winget-pkgs/blob/master/manifests/k/Kitware/CMake/3.31.6/Kitware.CMake.installer.yaml",
+        "manifestBlobSha": "c29e5e494ffdc2a456c796bca11e77feb4e1bff2",
+        "manifestVersion": "3.31.6",
+        "validation": "Upstream installer manifest retrieved with matching package identifier and installer SHA-256. Version is evidence, not a version pin. Installation not tested."
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "ninja",
+    "name": "Ninja",
+    "verifiedAt": "2026-12-13",
+    "platforms": {
+      "macos": {
+        "id": "ninja",
+        "kind": "formula",
+        "source": "https://github.com/Homebrew/homebrew-core/blob/main/Formula/n/ninja.rb",
+        "manifestBlobSha": "f9b77f6d4deaa86c759121ab6c1ce61116d7e7a9",
+        "disabled": false,
+        "homepage": "https://ninja-build.org/",
+        "validation": "Upstream Homebrew formula retrieved; no disable! or deprecate! directive found. Installation not tested."
+      },
+      "windows": {
+        "id": "Ninja-build.Ninja",
+        "source": "https://github.com/microsoft/winget-pkgs/blob/master/manifests/n/Ninja-build/Ninja/1.12.1/Ninja-build.Ninja.installer.yaml",
+        "manifestBlobSha": "47d5e18269a899f7c5b298ebd0c91a743eb3c3f6",
+        "manifestVersion": "1.12.1",
+        "validation": "Upstream installer manifest retrieved with matching package identifier and installer SHA-256. Version is evidence, not a version pin. Installation not tested."
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "wget",
+    "name": "GNU Wget",
+    "verifiedAt": "2026-12-13",
+    "platforms": {
+      "macos": {
+        "id": "wget",
+        "kind": "formula",
+        "source": "https://github.com/Homebrew/homebrew-core/blob/main/Formula/w/wget.rb",
+        "manifestBlobSha": "585a95deb141f49375fc70dcf2522fce7c6eb989",
+        "disabled": false,
+        "homepage": "https://www.gnu.org/software/wget/",
+        "validation": "Upstream Homebrew formula retrieved; no disable! or deprecate! directive found. Installation not tested."
+      },
+      "windows": {
+        "id": "JernejSimoncic.Wget",
+        "source": "https://github.com/microsoft/winget-pkgs/blob/master/manifests/j/JernejSimoncic/Wget/1.21.4/JernejSimoncic.Wget.installer.yaml",
+        "manifestBlobSha": "4c5933cff511639fee7a130621b85e17587b367b",
+        "manifestVersion": "1.21.4",
+        "validation": "Upstream installer manifest retrieved with matching package identifier and installer SHA-256. Version is evidence, not a version pin. Installation not tested."
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "age",
+    "name": "age",
+    "verifiedAt": "2026-12-13",
+    "platforms": {
+      "macos": {
+        "id": "age",
+        "kind": "formula",
+        "source": "https://github.com/Homebrew/homebrew-core/blob/main/Formula/a/age.rb",
+        "manifestBlobSha": "bfad13a38f1307ac16c85e8e97f432a99f722487",
+        "disabled": false,
+        "homepage": "https://github.com/FiloSottile/age",
+        "validation": "Upstream Homebrew formula retrieved; no disable! or deprecate! directive found. Installation not tested."
+      },
+      "windows": {
+        "id": "FiloSottile.age",
+        "source": "https://github.com/microsoft/winget-pkgs/blob/master/manifests/f/FiloSottile/age/1.2.1/FiloSottile.age.installer.yaml",
+        "manifestBlobSha": "bea5f2de4f25778dc3be76e2466fd569db43eede",
+        "manifestVersion": "1.2.1",
+        "validation": "Upstream installer manifest retrieved with matching package identifier and installer SHA-256. Version is evidence, not a version pin. Installation not tested."
       }
     },
     "excluded": {}

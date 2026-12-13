@@ -2715,7 +2715,8 @@ export const APPS = [
     "macos": {
       "kind": "formula",
       "id": "jq"
-    }
+    },
+    "windows": "jqlang.jq"
   },
   {
     "id": "ripgrep",
@@ -2729,7 +2730,8 @@ export const APPS = [
     "macos": {
       "kind": "formula",
       "id": "ripgrep"
-    }
+    },
+    "windows": "BurntSushi.ripgrep.MSVC"
   },
   {
     "id": "fzf",
@@ -2743,7 +2745,8 @@ export const APPS = [
     "macos": {
       "kind": "formula",
       "id": "fzf"
-    }
+    },
+    "windows": "junegunn.fzf"
   },
   {
     "id": "fd",
@@ -2757,7 +2760,8 @@ export const APPS = [
     "macos": {
       "kind": "formula",
       "id": "fd"
-    }
+    },
+    "windows": "sharkdp.fd"
   },
   {
     "id": "bat",
@@ -2771,7 +2775,8 @@ export const APPS = [
     "macos": {
       "kind": "formula",
       "id": "bat"
-    }
+    },
+    "windows": "sharkdp.bat"
   },
   {
     "id": "neovim",
@@ -2785,7 +2790,8 @@ export const APPS = [
     "macos": {
       "kind": "formula",
       "id": "neovim"
-    }
+    },
+    "windows": "Neovim.Neovim"
   },
   {
     "id": "ffmpeg",
@@ -2799,7 +2805,8 @@ export const APPS = [
     "macos": {
       "kind": "formula",
       "id": "ffmpeg"
-    }
+    },
+    "windows": "Gyan.FFmpeg"
   },
   {
     "id": "rclone",
@@ -2813,7 +2820,8 @@ export const APPS = [
     "macos": {
       "kind": "formula",
       "id": "rclone"
-    }
+    },
+    "windows": "Rclone.Rclone"
   },
   {
     "id": "restic",
@@ -2827,7 +2835,8 @@ export const APPS = [
     "macos": {
       "kind": "formula",
       "id": "restic"
-    }
+    },
+    "windows": "restic.restic"
   },
   {
     "id": "starship",
@@ -2841,7 +2850,8 @@ export const APPS = [
     "macos": {
       "kind": "formula",
       "id": "starship"
-    }
+    },
+    "windows": "Starship.Starship"
   },
   {
     "id": "uv",
@@ -2855,7 +2865,8 @@ export const APPS = [
     "macos": {
       "kind": "formula",
       "id": "uv"
-    }
+    },
+    "windows": "astral-sh.uv"
   },
   {
     "id": "deno",
@@ -2869,7 +2880,8 @@ export const APPS = [
     "macos": {
       "kind": "formula",
       "id": "deno"
-    }
+    },
+    "windows": "DenoLand.Deno"
   },
   {
     "id": "bun",
@@ -2883,7 +2895,8 @@ export const APPS = [
     "macos": {
       "kind": "formula",
       "id": "bun"
-    }
+    },
+    "windows": "Oven-sh.Bun"
   },
   {
     "id": "go",
@@ -2897,7 +2910,8 @@ export const APPS = [
     "macos": {
       "kind": "formula",
       "id": "go"
-    }
+    },
+    "windows": "GoLang.Go"
   },
   {
     "id": "zoxide",
@@ -2911,7 +2925,8 @@ export const APPS = [
     "macos": {
       "kind": "formula",
       "id": "zoxide"
-    }
+    },
+    "windows": "ajeetdsouza.zoxide"
   },
   {
     "id": "eza",
@@ -2925,6 +2940,226 @@ export const APPS = [
     "macos": {
       "kind": "formula",
       "id": "eza"
+    },
+    "windows": "eza-community.eza"
+  },
+  {
+    "id": "htop",
+    "name": "htop",
+    "category": "utilities",
+    "description": {
+      "tr": "Etkileşimli süreç izleyici",
+      "en": "Interactive process monitor"
+    },
+    "icon": "assets/apps/terminal-tool.svg",
+    "macos": {
+      "kind": "formula",
+      "id": "htop"
+    }
+  },
+  {
+    "id": "btop",
+    "name": "btop",
+    "category": "utilities",
+    "description": {
+      "tr": "Sistem kaynaklarını izleme",
+      "en": "System resource monitor"
+    },
+    "icon": "assets/apps/terminal-tool.svg",
+    "macos": {
+      "kind": "formula",
+      "id": "btop"
+    }
+  },
+  {
+    "id": "tmux",
+    "name": "tmux",
+    "category": "developer",
+    "description": {
+      "tr": "Terminal oturum yönetimi",
+      "en": "Terminal session multiplexer"
+    },
+    "icon": "assets/apps/terminal-tool.svg",
+    "macos": {
+      "kind": "formula",
+      "id": "tmux"
+    }
+  },
+  {
+    "id": "gh",
+    "name": "GitHub CLI",
+    "category": "developer",
+    "description": {
+      "tr": "GitHub komut satırı aracı",
+      "en": "GitHub command-line interface"
+    },
+    "icon": "assets/apps/terminal-tool.svg",
+    "windows": "GitHub.cli",
+    "macos": {
+      "kind": "formula",
+      "id": "gh"
+    }
+  },
+  {
+    "id": "shellcheck",
+    "name": "ShellCheck",
+    "category": "developer",
+    "description": {
+      "tr": "Kabuk betiği statik analizi",
+      "en": "Static analysis for shell scripts"
+    },
+    "icon": "assets/apps/terminal-tool.svg",
+    "windows": "koalaman.shellcheck",
+    "macos": {
+      "kind": "formula",
+      "id": "shellcheck"
+    }
+  },
+  {
+    "id": "lazygit",
+    "name": "Lazygit",
+    "category": "developer",
+    "description": {
+      "tr": "Terminalde Git arayüzü",
+      "en": "Terminal Git interface"
+    },
+    "icon": "assets/apps/terminal-tool.svg",
+    "windows": "JesseDuffield.lazygit",
+    "macos": {
+      "kind": "formula",
+      "id": "lazygit"
+    }
+  },
+  {
+    "id": "yq",
+    "name": "yq",
+    "category": "developer",
+    "description": {
+      "tr": "YAML ve yapılandırma dosyalarını işleme",
+      "en": "YAML and structured data processing"
+    },
+    "icon": "assets/apps/terminal-tool.svg",
+    "windows": "MikeFarah.yq",
+    "macos": {
+      "kind": "formula",
+      "id": "yq"
+    }
+  },
+  {
+    "id": "httpie",
+    "name": "HTTPie",
+    "category": "developer",
+    "description": {
+      "tr": "Terminalde HTTP istekleri",
+      "en": "Command-line HTTP client"
+    },
+    "icon": "assets/apps/terminal-tool.svg",
+    "macos": {
+      "kind": "formula",
+      "id": "httpie"
+    }
+  },
+  {
+    "id": "tree",
+    "name": "tree",
+    "category": "utilities",
+    "description": {
+      "tr": "Dizin ağacını görüntüleme",
+      "en": "Display directory trees"
+    },
+    "icon": "assets/apps/terminal-tool.svg",
+    "macos": {
+      "kind": "formula",
+      "id": "tree"
+    }
+  },
+  {
+    "id": "watch",
+    "name": "watch",
+    "category": "utilities",
+    "description": {
+      "tr": "Komut çıktısını düzenli yenileme",
+      "en": "Periodically refresh command output"
+    },
+    "icon": "assets/apps/terminal-tool.svg",
+    "macos": {
+      "kind": "formula",
+      "id": "watch"
+    }
+  },
+  {
+    "id": "just",
+    "name": "just",
+    "category": "developer",
+    "description": {
+      "tr": "Proje görevlerini çalıştırma",
+      "en": "Project command runner"
+    },
+    "icon": "assets/apps/terminal-tool.svg",
+    "windows": "Casey.Just",
+    "macos": {
+      "kind": "formula",
+      "id": "just"
+    }
+  },
+  {
+    "id": "cmake",
+    "name": "CMake",
+    "category": "developer",
+    "description": {
+      "tr": "Çapraz platform derleme yapılandırması",
+      "en": "Cross-platform build configuration"
+    },
+    "icon": "assets/apps/terminal-tool.svg",
+    "windows": "Kitware.CMake",
+    "macos": {
+      "kind": "formula",
+      "id": "cmake"
+    }
+  },
+  {
+    "id": "ninja",
+    "name": "Ninja",
+    "category": "developer",
+    "description": {
+      "tr": "Hızlı derleme sistemi",
+      "en": "Fast build system"
+    },
+    "icon": "assets/apps/terminal-tool.svg",
+    "windows": "Ninja-build.Ninja",
+    "macos": {
+      "kind": "formula",
+      "id": "ninja"
+    }
+  },
+  {
+    "id": "wget",
+    "name": "GNU Wget",
+    "category": "internet",
+    "description": {
+      "tr": "Komut satırından dosya indirme",
+      "en": "Command-line file downloads"
+    },
+    "icon": "assets/apps/terminal-tool.svg",
+    "windows": "JernejSimoncic.Wget",
+    "macos": {
+      "kind": "formula",
+      "id": "wget"
+    }
+  },
+  {
+    "id": "age",
+    "name": "age",
+    "category": "security",
+    "description": {
+      "tr": "Dosya şifreleme aracı",
+      "en": "File encryption tool"
+    },
+    "icon": "assets/apps/terminal-tool.svg",
+    "windows": "FiloSottile.age",
+    "macos": {
+      "kind": "formula",
+      "id": "age"
     }
   }
 ];
