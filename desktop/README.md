@@ -29,3 +29,7 @@ Scan explicitly from the desktop UI. Linux providers: Flatpak, dpkg/APT, RPM/DNF
 ## Experimental Flatpak installation
 
 Linux only, standard `/usr/bin/flatpak`, 1–10 catalog-mapped application IDs, current-user scope. The Rust side rejects unknown and duplicate IDs using a build-generated allowlist. A native system dialog lists exact IDs and requests confirmation before any install runs. The configured user Flathub remote must already exist; no remote is added or modified, no sudo or signature bypass is used. The queue is sequential and reports per-package results after completion. Keep the window open; live progress, interruption, updates and other native package managers are not implemented. Native installation smoke tests are required before release.
+
+## Installation progress and session history
+
+The desktop client polls a read-only Rust progress snapshot while installation runs, displaying pending, running and terminal package states. It keeps at most 50 results in memory for the current window session; users can clear them and nothing is uploaded or saved to disk. This is package-level progress, not download percentage or cancellation. Before installation, a bounded read-only Flatpak remote query requires the expected `https://dl.flathub.org/repo/` user remote and rejects visible disabled/no-GPG-verification flags. This checks local configuration, not a cryptographic key fingerprint or complete dependency provenance. Native tests remain necessary.
