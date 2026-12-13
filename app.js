@@ -17,12 +17,14 @@ import {initInventory} from './inventory-ui.js';
 import {initUpdates} from './updates-ui.js';
 import {recommendWorkspace} from './data/recommend.mjs';
 import {shareLink,readShare} from './data/share.mjs';
+import {galleryEntries,submissionUrl} from './data/community.mjs';
 
 let setupManager='flatpak';
 let nativeManagers=[],nativeBusy=false;
 const nativeHistory=[];
 const COPY = {
   tr: {
+    communityTitle:'Topluluk çalışma ortamları',communityNote:'Editör onaylı örnek listeleri incele. Kendi çalışma ortamını GitHub üzerinden öner. Öneriler herkese açıktır.',communitySubmit:'Çalışma ortamı öner',communityReview:'Listeyi incele',
     shareWorkspace:'Bağlantı oluştur',shareNote:'Bağlantı platformu ve seçili uygulama kimliklerini içerir. Bağlantıyı gören herkes listeyi okuyabilir.',copyShare:'Bağlantıyı kopyala',sharedTitle:'Paylaşılan çalışma ortamı',sharedAccept:'Listeme ekle',sharedDismiss:'Vazgeç',sharedError:'Paylaşılan çalışma ortamı geçersiz.',sharedCopied:'Bağlantı kopyalandı.',
     recommendTitle:'Akıllı çalışma ortamı',recommendNote:'Amacını yaz; yerel, kural tabanlı öneriler oluştur. Yapay zekâ modeli kullanılmaz.',recommendLabel:'Çalışma amacın',recommendRun:'Öneri oluştur',recommendAdd:'Önerileri listeme ekle',recommendEmpty:'Eşleşme bulunamadı. Yazılım, oyun, tasarım veya ofis gibi kelimeler dene.',recommendFound:'Önerilen uygulamalar:',
     nativePending:'Bekliyor',nativeRunning:'Kuruluyor',nativeHistory:'Bu oturumun kurulum geçmişi',nativeClear:'Geçmişi temizle',nativeInstall:'Bu cihazda kur (deneysel)',nativeBusy:'Kurulum sürüyor. Pencereyi açık tut.',nativeDone:'Kurulum sonuçları:',nativeError:'Kurulum başlatılamadı veya tamamlanamadı.',nativeInstalled:'Kuruldu',nativeSkipped:'Zaten kurulu',nativeFailed:'Başarısız',nativeCancelled:'İptal edildi',
@@ -54,6 +56,7 @@ const COPY = {
     dialogNote:'Kurulum sürümleri, uygulamaların lisansları ve gerekli izinler paket kaynağına göre belirlenir. AppAnvil uygulama dosyalarını yeniden paketlemez.'
   },
   en: {
+    communityTitle:'Community workspaces',communityNote:'Explore curated workspaces and propose your own via GitHub. Submissions are public.',communitySubmit:'Submit a workspace',communityReview:'Review workspace',
     shareWorkspace:'Create share link',shareNote:'The link contains the platform and selected application IDs. Anyone with the link can read the selection.',copyShare:'Copy link',sharedTitle:'Shared workspace',sharedAccept:'Add to my selection',sharedDismiss:'Dismiss',sharedError:'Invalid shared workspace.',sharedCopied:'Link copied.',
     recommendTitle:'Smart workspace',recommendNote:'Describe your goal for local, rule-based suggestions. No AI model is used.',recommendLabel:'Your workspace goal',recommendRun:'Generate suggestions',recommendAdd:'Add suggestions to selection',recommendEmpty:'No match. Try coding, gaming, design or office.',recommendFound:'Recommended applications:',
     nativePending:'Pending',nativeRunning:'Installing',nativeHistory:'Installation history for this session',nativeClear:'Clear history',nativeInstall:'Install on this device (experimental)',nativeBusy:'Installation running. Keep this window open.',nativeDone:'Installation results:',nativeError:'Installation could not start or complete.',nativeInstalled:'Installed',nativeSkipped:'Already installed',nativeFailed:'Failed',nativeCancelled:'Cancelled',
@@ -114,6 +117,7 @@ function updateThemeLabel() {
   $('themeButton').setAttribute('aria-pressed',String(dark));
 }
 function renderCopy() {
+  renderCommunity();
   document.documentElement.lang=state.locale;
   document.querySelectorAll('[data-i18n]').forEach(node=>node.textContent=t(node.dataset.i18n));
   document.title=state.locale==='tr'?'AppAnvil — Seç. Kur. Başla. | Ceskacan':'AppAnvil — Pick. Install. Begin. | Ceskacan';
@@ -279,6 +283,17 @@ $('quickPicks').addEventListener('click',event=>{
   resetFilters();renderSelection();save();toast(t('presetApplied'));
 });
 let pendingShare=null,shareTrigger=null;
+function renderCommunity(){
+ const rows=galleryEntries(APPS);
+ $('communityEntries').replaceChildren(...rows.map(row=>{
+  const article=document.createElement('article'),title=document.createElement('h3'),desc=document.createElement('p'),meta=document.createElement('small'),button=document.createElement('button');
+  title.textContent=row.title[state.locale];desc.textContent=row.description[state.locale];meta.textContent=PLATFORM_NAMES[row.platform]+' · '+row.ids.length+' · '+row.author;
+  button.type='button';button.className='button-outline';button.textContent=t('communityReview');
+  button.addEventListener('click',()=>{const url=new URL(location.href);url.hash=new URL(row.link).hash;history.replaceState(null,'',url.href);previewShare();$('sharedPreview').scrollIntoView({block:'nearest'});$('sharedAccept').focus();});
+  article.append(meta,title,desc,button);return article;
+ }));
+ $('communitySubmit').href=submissionUrl();
+}
 function dismissShare(){
  pendingShare=null;$('sharedPreview').hidden=true;$('sharedApps').replaceChildren();
  const url=new URL(location.href);if(url.hash.startsWith('#workspace=')){url.hash='';history.replaceState(null,'',url.href);}
@@ -421,3 +436,5 @@ updatePlatform();
 previewShare();
 void initInventory();
 void initUpdates();
+// Explicit CI mode is checked in Rust. Normal app sessions are not terminated.
+if(typeof nativeInvoke==='function' && Number($('studioAppCount').textContent)===APPS.length && $('catalog').childElementCount>0)void nativeInvoke('smoke_ready').catch(()=>{});

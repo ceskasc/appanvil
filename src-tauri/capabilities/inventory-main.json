@@ -15,6 +15,7 @@
     "allow-install-packages",
     "allow-update-managers",
     "allow-scan-updates",
-    "allow-update-flatpak"
+    "allow-update-flatpak",
+    "allow-smoke-ready"
   ]
 }

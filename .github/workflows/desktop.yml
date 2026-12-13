@@ -2,7 +2,7 @@ name: Desktop preview builds
 on:
   pull_request:
     branches: [main]
-    paths: ['src-tauri/**','desktop/**','.github/workflows/desktop.yml','data/**','scripts/**','app.js','index.html','styles.css','package*.json']
+    paths: ['src-tauri/**','desktop/**','.github/workflows/desktop.yml','data/**','scripts/**','app.js','index.html','styles.css','inventory-ui.js','updates-ui.js','package*.json','.gitattributes']
   workflow_dispatch:
 permissions:
   contents: read
@@ -24,11 +24,17 @@ jobs:
       - run: npm run build:desktop
       - name: Install Linux dependencies
         if: runner.os == 'Linux'
-        run: sudo apt-get update && sudo apt-get install -y libwebkit2gtk-4.1-dev libayatana-appindicator3-dev librsvg2-dev libssl-dev build-essential
+        run: sudo apt-get update && sudo apt-get install -y libwebkit2gtk-4.1-dev libayatana-appindicator3-dev librsvg2-dev libssl-dev build-essential xvfb xauth
       - name: Test Rust inventory parsers
         run: cargo test --manifest-path src-tauri/Cargo.toml
       - name: Compile desktop preview
         run: cargo build --manifest-path src-tauri/Cargo.toml --release
+      - name: Linux native WebView startup smoke test
+        if: runner.os == 'Linux'
+        run: |
+          set -o pipefail
+          timeout 40s xvfb-run -a env APPANVIL_SMOKE_TEST=1 src-tauri/target/release/appanvil-desktop 2>&1 | tee smoke.log
+          grep -Fx APPANVIL_SMOKE_READY smoke.log
       - name: Prepare development preview
         run: node scripts/package-desktop-preview.mjs
       - name: Upload unsigned development executable

@@ -49,3 +49,15 @@ After an explicit scan, select up to ten catalog apps. Rust independently rechec
 ## Downloadable development artifacts
 
 The desktop CI job packages the compiled executable, SHA256SUMS.txt, PREVIEW.txt (OS, architecture and commit), and the resolved Cargo.lock as a seven-day GitHub Actions artifact. The SHA-256 checksum detects accidental corruption, not publisher identity. These are unsigned development executables, not signed installers or stable releases. Native smoke tests and platform distribution review remain required.
+
+## Installer preview and native startup gate
+
+The installer workflow builds NSIS (Windows), DMG (macOS) and DEB (Linux) on native CI runners. The unsigned preview includes SHA-256 checksums. The Linux startup smoke test runs the actual executable under Xvfb and waits for a local WebView IPC readiness marker. This checks startup and frontend loading, not actual installations or real-device compatibility. Windows and macOS interactive smoke testing remains required. Installer architecture depends on the runner.
+
+### Signing and notarization prerequisites
+
+- Windows: maintainer-controlled Authenticode signing certificate or authorized trusted signing service, configured in a protected release environment. Verify signatures with SignTool after signing.
+- macOS: Apple Developer Program membership, Developer ID Application certificate and private key, plus authorized notarization credentials; submit the signed artifact and verify notarization/stapling.
+- Linux: publish checksums and a maintainer-controlled detached signature or signed package repository; verify with the published public key.
+
+Keep private keys and tokens out of this repository. Do not distribute unsigned preview installers as stable or tell users to bypass OS warnings. A final signed workflow cannot be verified without maintainer-provided signing access and real-device testing.
