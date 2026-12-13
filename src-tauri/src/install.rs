@@ -63,11 +63,14 @@ fn validate_for(manager:&str,ids:&[String])->Result<(),String>{
 pub fn available()->bool {
     cfg!(target_os="linux") && std::path::Path::new("/usr/bin/flatpak").is_file()
 }
-fn command(path:&std::path::Path,args:&[&str])->Result<bool,String>{
+fn command_status(path:&std::path::Path,args:&[&str])->Result<std::process::ExitStatus,String>{
     Command::new(path).args(args)
         .env("HOMEBREW_NO_AUTO_UPDATE","1").env("HOMEBREW_NO_INSTALL_UPGRADE","1")
         .stdin(Stdio::null()).stdout(Stdio::null()).stderr(Stdio::null())
-        .status().map(|s|s.success()).map_err(|_|"Package manager could not start".into())
+        .status().map_err(|_|"Package manager could not start".into())
+}
+fn command(path:&std::path::Path,args:&[&str])->Result<bool,String>{
+    command_status(path,args).map(|status|status.success())
 }
 pub fn install(app:tauri::AppHandle,ids:Vec<String>)->Result<Vec<(String,String)>,String>{
     install_with(app,"flatpak".into(),ids)
@@ -97,19 +100,18 @@ pub fn install_with(app:tauri::AppHandle,manager:String,ids:Vec<String>)->Result
                 Ok(false)=>match command(&path,&["--user","install","--noninteractive","--assumeyes","--no-related","flathub",&id]){Ok(true)=>"installed",_=>"failed"},
                 Err(_)=>"failed"
             },
-            "winget"=>match command(&path,&["list","--id",&id,"--exact","--source","winget","--disable-interactivity"]){
-                Ok(true)=>"already-installed",
-                // WinGet list may fail for reasons other than absence; install still uses exact ID and user scope.
-                Ok(false)=>match command(&path,&["install","--id",&id,"--exact","--source","winget","--scope","user","--disable-interactivity"]){Ok(true)=>"installed",_=>"failed"},
-                Err(_)=>"failed"
+            "winget"=>match command_status(&path,&["list","--id",&id,"--exact","--source","winget","--disable-interactivity"]){
+                Ok(status) if status.success()=>"already-installed",
+                Ok(status) if status.code().map(|code|code as u32)==Some(0x8A150014)=>match command(&path,&["install","--id",&id,"--exact","--source","winget","--scope","user","--disable-interactivity"]){Ok(true)=>"installed",_=>"failed"},
+                _=>"failed"
             },
             "homebrew"=>{
                 let (kind,token)=id.split_once(':').expect("validated typed package");
                 let flag=if kind=="formula" {"--formula"} else {"--cask"};
                 let full=if kind=="formula" {format!("homebrew/core/{token}")} else {format!("homebrew/cask/{token}")};
-                match command(&path,&["list",flag,"--versions",token]){
-                    Ok(true)=>"already-installed",
-                    Ok(false)=>match command(&path,&["install",flag,&full]){Ok(true)=>"installed",_=>"failed"},
+                match crate::inventory::run(path.clone(),&["list",flag]){
+                    Ok(list) if list.lines().any(|line|line.trim()==token)=>"already-installed",
+                    Ok(_)=>match command(&path,&["install",flag,&full]){Ok(true)=>"installed",_=>"failed"},
                     Err(_)=>"failed"
                 }
             },
