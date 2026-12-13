@@ -1,15 +1,17 @@
 import { APPS } from './data/catalog.mjs?v=4';
-import { PLATFORMS, isMobilePlatform, detectPlatform, filterApps, buildScript } from './data/model.mjs?v=2';
+import { PLATFORMS, isMobilePlatform, detectPlatform, filterApps } from './data/model.mjs?v=2';
 
 import { PRESETS, presetIds, exportWorkspace, importWorkspace } from './data/workspace.mjs';
 
-import { aptCompatibility, buildAptScript } from './data/apt.mjs';
+import { aptCompatibility } from './data/apt.mjs';
 
-import { windowsCompatibility, buildWindowsScript } from './data/windows-managers.mjs';
+import { windowsCompatibility } from './data/windows-managers.mjs';
 
-import { linuxCompatibility, buildLinuxScript } from './data/linux-managers.mjs';
+import { linuxCompatibility } from './data/linux-managers.mjs';
 
 import {MANAGERS,MANAGER_NAMES,packageDetails,refineCatalog} from './data/explorer.mjs';
+
+import {generateSetup} from './data/setup.mjs';
 
 let setupManager='flatpak';
 const COPY = {
@@ -169,7 +171,7 @@ function toggleSelection(id,checked) {
   if(input){input.checked=checked;input.closest('.app-card').classList.toggle('is-selected',checked);}
   renderSelection();save();
 }
-function currentScript(){const ids=chosen().map(app=>app.id);if(state.platform==='linux'&&setupManager==='apt')return buildAptScript(APPS,ids);if(state.platform==='linux'&&['dnf','pacman','snap'].includes(setupManager))return buildLinuxScript(APPS,setupManager,ids);if(state.platform==='windows'&&['scoop','chocolatey'].includes(setupManager))return buildWindowsScript(APPS,setupManager,ids);return buildScript(APPS,state.platform,ids);}
+function currentScript(){return generateSetup(APPS,state.platform,chosen().map(app=>app.id),setupManager);}
 function populateDialog() {
   const apps=chosen();
   const linux=state.platform==='linux',windows=state.platform==='windows';
