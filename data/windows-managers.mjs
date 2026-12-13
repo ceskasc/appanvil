@@ -24,7 +24,8 @@ export function buildWindowsScript(apps,manager,ids){
     ...(scoop?[
       '# Requires the official Main and, when selected, Extras buckets to be configured.',
       'function Test-AppInstalled($name) {',
-      '  $prefix = & scoop prefix $name 2>$null',
+      '  try { $prefix = & scoop prefix $name 2>$null } catch { return $false }',
+      '  if ($LASTEXITCODE -ne 0) { return $false }',
       '  return [bool](@($prefix | Where-Object { $_ -and (Test-Path -LiteralPath $_ -PathType Container) }).Count)',
       '}'
     ]:[
