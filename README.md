@@ -1,13 +1,13 @@
 # AppAnvil
 
-AppAnvil is an open-source, cross-platform application catalog and reviewable setup-script generator for Windows, macOS and Linux, with official store links for Android and iOS. It aims to make repeatable workstation setup easier without hosting installers or executing commands on users' devices. All fonts and original app icons are hosted locally. The interface supports Turkish/English, light/dark themes, keyboard navigation, search, categories and saved desktop selections.
+AppAnvil is an open-source, cross-platform application catalog and reviewable setup-script generator for Windows, macOS and Linux, with official store links for Android and iOS. It aims to make repeatable workstation setup easier without hosting installers or executing commands on users' devices. All fonts and application icons are hosted locally; new terminal tools use original AppAnvil category artwork. The interface supports Turkish/English, light/dark themes, keyboard navigation, search, categories and saved desktop selections.
 
 ## Platforms
 
 | Platform | Available applications | Action |
 | --- | ---: | --- |
 | Windows | 132 | Review, copy or download a WinGet PowerShell setup |
-| macOS | 101 | Review, copy or download a Homebrew shell setup |
+| macOS | 117 | Review, copy or download a Homebrew shell setup |
 | Linux | 76 | Review, copy or download a Flatpak shell setup |
 | Android | 87 | Open the application's verified Google Play listing |
 | iOS / iPadOS | 83 | Open the application's verified App Store listing |
@@ -22,7 +22,7 @@ AppAnvil does not host, proxy, repackage or automatically execute third-party in
 
 ## Source provenance
 
-- `assets/icon-sources.json`: original vendor/official store artwork, source evidence and file hashes for all 179 applications.
+- `assets/icon-sources.json`: vendor/official store artwork or original AppAnvil category icons, source evidence and file hashes for all 195 applications.
 - `data/mobile-sources.json`: direct store URLs, verified publisher identities, app identifiers and evidence for 87 mobile applications.
 - `data/package-sources.json`: official WinGet, Homebrew and Flathub evidence for the added desktop packages; disabled and end-of-life entries are excluded.
 - All application names and logos belong to their respective owners and are displayed to identify those applications. No letter or unrelated icon substitutes are used.
@@ -137,3 +137,7 @@ A local bilingual keyword matcher recommends existing catalog profiles and lets 
 ## Community workspace links
 
 Share a desktop workspace using a URL fragment. The link contains only the versioned platform and catalog application IDs; no account, server database, private label or executable command is included. Recipients see a review panel and must explicitly add the workspace; existing selections are preserved. Links are not encrypted, so anyone with a link can read the selected IDs. URL fragments normally are not sent in HTTP requests but may remain in browser history or messaging apps. This is link-based sharing, not a hosted community marketplace.
+
+### Catalog expansion: developer tools
+
+16 additional macOS Homebrew formulae were checked against upstream Homebrew Core on 2026-12-13: jq, ripgrep, fzf, fd, bat, Neovim, FFmpeg, Rclone, Restic, Starship, uv, Deno, Bun, Go, zoxide and eza. Their formula source paths and retrieved blob hashes are recorded in the package evidence. They use a generic original AppAnvil terminal icon, not vendor marks. Windows and Linux mappings are not inferred from Homebrew availability. Real installations were not tested.
