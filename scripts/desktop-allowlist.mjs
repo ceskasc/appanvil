@@ -1,7 +1,13 @@
 import {APPS} from '../data/catalog.mjs';
 import {mkdir,writeFile} from 'node:fs/promises';
-const rows=APPS.filter(a=>a.linux).map(a=>a.linux);
-if(rows.some(id=>!/^[A-Za-z0-9][A-Za-z0-9._-]+$/.test(id)))throw Error('Invalid Flatpak ID');
 const folder=new URL('../src-tauri/generated/',import.meta.url);
 await mkdir(folder,{recursive:true});
-await writeFile(new URL('flatpak-ids.txt',folder),[...new Set(rows)].sort().join('\n')+'\n');
+const lists={
+ 'flatpak':APPS.filter(a=>a.linux).map(a=>a.linux),
+ 'winget':APPS.filter(a=>a.windows).map(a=>a.windows),
+ 'homebrew':APPS.filter(a=>a.macos).map(a=>a.macos.kind+':'+a.macos.id)
+};
+for(const [manager,rows] of Object.entries(lists)){
+ if(rows.some(id=>!(manager==='homebrew'?/^(formula|cask):[a-zA-Z0-9][a-zA-Z0-9._+@-]*$/:/^[a-zA-Z0-9][a-zA-Z0-9._+@-]*$/).test(id)))throw Error('Invalid '+manager+' ID');
+ await writeFile(new URL(manager+'-ids.txt',folder),[...new Set(rows)].sort().join('\n')+'\n');
+}

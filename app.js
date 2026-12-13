@@ -16,7 +16,7 @@ import {generateSetup,planSetup} from './data/setup.mjs';
 import {initInventory} from './inventory-ui.js';
 
 let setupManager='flatpak';
-let nativeAvailable=false,nativeBusy=false;
+let nativeManagers=[],nativeBusy=false;
 const nativeHistory=[];
 const COPY = {
   tr: {
@@ -201,7 +201,7 @@ function populateDialog() {
     const li=document.createElement('li'),name=document.createElement('strong'),pkg=document.createElement('code');
     name.textContent=item.name;pkg.textContent=item.packageId;li.append(name,pkg);return li;
   }));
-  $('nativeInstallPanel').hidden=!(nativeAvailable&&linux&&setupManager==='flatpak'&&ids.length<=10);
+  $('nativeInstallPanel').hidden=!(nativeManagers.includes(plan.manager)&&ids.length<=10);
   $('nativeInstall').disabled=nativeBusy;
   renderNativeHistory();
   $('scriptPreview').textContent=currentScript();
@@ -294,10 +294,15 @@ function renderNativeHistory(){
 }
 $('nativeClear').addEventListener('click',()=>{nativeHistory.length=0;renderNativeHistory();});
 
-if(typeof nativeInvoke==='function')void nativeInvoke('native_install_available').then(value=>{nativeAvailable=value===true;if($('setupDialog').open)populateDialog();}).catch(()=>{});
+if(typeof nativeInvoke==='function')void nativeInvoke('native_install_managers').then(value=>{
+ nativeManagers=Array.isArray(value)?value.filter(m=>['flatpak','winget','homebrew'].includes(m)):[];
+ if($('setupDialog').open)populateDialog();
+}).catch(()=>{});
 $('nativeInstall').addEventListener('click',async()=>{
- if(nativeBusy||!nativeAvailable||state.platform!=='linux'||setupManager!=='flatpak')return;
- const plan=planSetup(APPS,'linux',chosen().map(a=>a.id),'flatpak');
+ if(nativeBusy||mobile())return;
+ const plan=planSetup(APPS,state.platform,chosen().map(a=>a.id),state.platform==='macos'?'homebrew':setupManager);
+ if(!nativeManagers.includes(plan.manager))return;
+ if(plan.manager==='homebrew')plan.items=plan.items.map(item=>({...item,packageId:APPS.find(a=>a.id===item.appId).macos.kind+':'+item.packageId}));
  if(plan.items.length>10)return;
  nativeBusy=true;
  $('nativeInstall').disabled=true;$('managerSelect').disabled=true;$('closeDialog').disabled=true;
@@ -313,7 +318,7 @@ $('nativeInstall').addEventListener('click',async()=>{
   }catch{}finally{polling=false;}
  },600);
  try{
-  const result=await nativeInvoke('install_flatpak',{ids});
+  const result=await nativeInvoke('install_packages',{manager:plan.manager,ids});
   if(!Array.isArray(result))throw Error('Invalid install result');
   if(result.length!==ids.length||!result.every((row,i)=>Array.isArray(row)&&row[0]===ids[i]&&['installed','already-installed','failed','cancelled'].includes(row[1])))throw Error('Invalid install result');
   renderNativeRows(plan.items,result);

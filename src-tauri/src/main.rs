@@ -7,6 +7,14 @@ mod install;
 fn install_progress() -> (bool, Vec<(String,String)>) { install::progress() }
 
 #[tauri::command]
+fn native_install_managers() -> Vec<&'static str> { install::native_managers() }
+
+#[tauri::command]
+async fn install_packages(app: tauri::AppHandle, manager: String, ids: Vec<String>) -> Result<Vec<(String,String)>,String> {
+    tauri::async_runtime::spawn_blocking(move || install::install_with(app,manager,ids)).await.map_err(|_| "Installation worker failed".to_string())?
+}
+
+#[tauri::command]
 fn native_install_available() -> bool { install::available() }
 
 #[tauri::command]
@@ -26,7 +34,7 @@ async fn scan_inventory(manager: String) -> Result<Vec<String>, String> {
 fn main() {
     tauri::Builder::default()
         .plugin(tauri_plugin_dialog::init())
-        .invoke_handler(tauri::generate_handler![inventory_managers, scan_inventory, native_install_available, install_flatpak, install_progress])
+        .invoke_handler(tauri::generate_handler![inventory_managers, scan_inventory, native_install_available, install_flatpak, install_progress, native_install_managers, install_packages])
         .run(tauri::generate_context!())
         .expect("could not start AppAnvil Desktop");
 }

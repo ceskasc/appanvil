@@ -7,9 +7,9 @@ test('native installer is hidden in browser',async({page})=>{
 });
 test('explicit native install button sends catalog IDs and shows outcomes',async({page})=>{
  await page.addInitScript(()=>{window.__TAURI__={core:{invoke:async(command,args)=>{
-  if(command==='native_install_available')return true;
+  if(command==='native_install_managers')return ['flatpak'];
   if(command==='inventory_managers')return ['flatpak'];
-  if(command==='install_flatpak'&&args.ids.join(',')==='org.gimp.GIMP')return [['org.gimp.GIMP','cancelled']];
+  if(command==='install_packages'&&args.ids.join(',')==='org.gimp.GIMP')return [['org.gimp.GIMP','cancelled']];
   throw Error('unexpected command');
  }}};});
  await page.goto('/?platform=linux&lang=en');
