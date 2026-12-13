@@ -133,3 +133,7 @@ The read-only preview checks catalog-matched Flatpak and Homebrew update candida
 ## Smart workspace suggestions
 
 A local bilingual keyword matcher recommends existing catalog profiles and lets the user review and add the compatible app IDs. No LLM, cloud API, telemetry, account or automatic installation is involved. Native Flatpak update execution is experimental and requires fresh validation and native confirmation.
+
+## Community workspace links
+
+Share a desktop workspace using a URL fragment. The link contains only the versioned platform and catalog application IDs; no account, server database, private label or executable command is included. Recipients see a review panel and must explicitly add the workspace; existing selections are preserved. Links are not encrypted, so anyone with a link can read the selected IDs. URL fragments normally are not sent in HTTP requests but may remain in browser history or messaging apps. This is link-based sharing, not a hosted community marketplace.
