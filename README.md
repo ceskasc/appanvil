@@ -85,3 +85,7 @@ Every build runs `node scripts/audit-catalog.mjs`. It validates unique IDs, bili
 ## Catalog explorer
 
 Filter the current platform by its available package managers, combine the filter with search and categories, and sort alphabetically in either direction. Each catalog card opens an accessible details dialog showing descriptions, platform support, exact package identifiers and links to upstream package or app-store sources. This metadata is catalog-derived, not live version or licensing data. Filtering does not remove saved selections.
+
+## Studio interface
+
+The responsive Studio layout presents a standalone AppAnvil brand, catalog statistics computed from the current data, a local-first setup workflow illustration, accessible platform and catalog controls, and the existing workspace/selection panels. The illustration is not an executable terminal or a released CLI. All interactions remain local to the browser.
