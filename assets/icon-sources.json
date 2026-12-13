@@ -3170,5 +3170,245 @@
     "bytes": 269,
     "sha256": "5bd9b6aa5ca8e99478ed158b33af0957c3786506a2fedd565e243ce747e4bc93",
     "attribution": "Original generic terminal category icon, not a vendor logo. MIT."
+  },
+  {
+    "id": "htop",
+    "name": "htop",
+    "file": "assets/apps/terminal-tool.svg",
+    "source": "original AppAnvil artwork",
+    "evidence": "assets/apps/terminal-tool.svg",
+    "publisher": "AppAnvil",
+    "verifiedAt": "2026-12-13",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 269,
+    "sha256": "5bd9b6aa5ca8e99478ed158b33af0957c3786506a2fedd565e243ce747e4bc93",
+    "attribution": "Original generic terminal category icon, not a vendor logo. MIT."
+  },
+  {
+    "id": "btop",
+    "name": "btop",
+    "file": "assets/apps/terminal-tool.svg",
+    "source": "original AppAnvil artwork",
+    "evidence": "assets/apps/terminal-tool.svg",
+    "publisher": "AppAnvil",
+    "verifiedAt": "2026-12-13",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 269,
+    "sha256": "5bd9b6aa5ca8e99478ed158b33af0957c3786506a2fedd565e243ce747e4bc93",
+    "attribution": "Original generic terminal category icon, not a vendor logo. MIT."
+  },
+  {
+    "id": "tmux",
+    "name": "tmux",
+    "file": "assets/apps/terminal-tool.svg",
+    "source": "original AppAnvil artwork",
+    "evidence": "assets/apps/terminal-tool.svg",
+    "publisher": "AppAnvil",
+    "verifiedAt": "2026-12-13",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 269,
+    "sha256": "5bd9b6aa5ca8e99478ed158b33af0957c3786506a2fedd565e243ce747e4bc93",
+    "attribution": "Original generic terminal category icon, not a vendor logo. MIT."
+  },
+  {
+    "id": "gh",
+    "name": "GitHub CLI",
+    "file": "assets/apps/terminal-tool.svg",
+    "source": "original AppAnvil artwork",
+    "evidence": "assets/apps/terminal-tool.svg",
+    "publisher": "AppAnvil",
+    "verifiedAt": "2026-12-13",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 269,
+    "sha256": "5bd9b6aa5ca8e99478ed158b33af0957c3786506a2fedd565e243ce747e4bc93",
+    "attribution": "Original generic terminal category icon, not a vendor logo. MIT."
+  },
+  {
+    "id": "shellcheck",
+    "name": "ShellCheck",
+    "file": "assets/apps/terminal-tool.svg",
+    "source": "original AppAnvil artwork",
+    "evidence": "assets/apps/terminal-tool.svg",
+    "publisher": "AppAnvil",
+    "verifiedAt": "2026-12-13",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 269,
+    "sha256": "5bd9b6aa5ca8e99478ed158b33af0957c3786506a2fedd565e243ce747e4bc93",
+    "attribution": "Original generic terminal category icon, not a vendor logo. MIT."
+  },
+  {
+    "id": "lazygit",
+    "name": "Lazygit",
+    "file": "assets/apps/terminal-tool.svg",
+    "source": "original AppAnvil artwork",
+    "evidence": "assets/apps/terminal-tool.svg",
+    "publisher": "AppAnvil",
+    "verifiedAt": "2026-12-13",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 269,
+    "sha256": "5bd9b6aa5ca8e99478ed158b33af0957c3786506a2fedd565e243ce747e4bc93",
+    "attribution": "Original generic terminal category icon, not a vendor logo. MIT."
+  },
+  {
+    "id": "yq",
+    "name": "yq",
+    "file": "assets/apps/terminal-tool.svg",
+    "source": "original AppAnvil artwork",
+    "evidence": "assets/apps/terminal-tool.svg",
+    "publisher": "AppAnvil",
+    "verifiedAt": "2026-12-13",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 269,
+    "sha256": "5bd9b6aa5ca8e99478ed158b33af0957c3786506a2fedd565e243ce747e4bc93",
+    "attribution": "Original generic terminal category icon, not a vendor logo. MIT."
+  },
+  {
+    "id": "httpie",
+    "name": "HTTPie",
+    "file": "assets/apps/terminal-tool.svg",
+    "source": "original AppAnvil artwork",
+    "evidence": "assets/apps/terminal-tool.svg",
+    "publisher": "AppAnvil",
+    "verifiedAt": "2026-12-13",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 269,
+    "sha256": "5bd9b6aa5ca8e99478ed158b33af0957c3786506a2fedd565e243ce747e4bc93",
+    "attribution": "Original generic terminal category icon, not a vendor logo. MIT."
+  },
+  {
+    "id": "tree",
+    "name": "tree",
+    "file": "assets/apps/terminal-tool.svg",
+    "source": "original AppAnvil artwork",
+    "evidence": "assets/apps/terminal-tool.svg",
+    "publisher": "AppAnvil",
+    "verifiedAt": "2026-12-13",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 269,
+    "sha256": "5bd9b6aa5ca8e99478ed158b33af0957c3786506a2fedd565e243ce747e4bc93",
+    "attribution": "Original generic terminal category icon, not a vendor logo. MIT."
+  },
+  {
+    "id": "watch",
+    "name": "watch",
+    "file": "assets/apps/terminal-tool.svg",
+    "source": "original AppAnvil artwork",
+    "evidence": "assets/apps/terminal-tool.svg",
+    "publisher": "AppAnvil",
+    "verifiedAt": "2026-12-13",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 269,
+    "sha256": "5bd9b6aa5ca8e99478ed158b33af0957c3786506a2fedd565e243ce747e4bc93",
+    "attribution": "Original generic terminal category icon, not a vendor logo. MIT."
+  },
+  {
+    "id": "just",
+    "name": "just",
+    "file": "assets/apps/terminal-tool.svg",
+    "source": "original AppAnvil artwork",
+    "evidence": "assets/apps/terminal-tool.svg",
+    "publisher": "AppAnvil",
+    "verifiedAt": "2026-12-13",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 269,
+    "sha256": "5bd9b6aa5ca8e99478ed158b33af0957c3786506a2fedd565e243ce747e4bc93",
+    "attribution": "Original generic terminal category icon, not a vendor logo. MIT."
+  },
+  {
+    "id": "cmake",
+    "name": "CMake",
+    "file": "assets/apps/terminal-tool.svg",
+    "source": "original AppAnvil artwork",
+    "evidence": "assets/apps/terminal-tool.svg",
+    "publisher": "AppAnvil",
+    "verifiedAt": "2026-12-13",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 269,
+    "sha256": "5bd9b6aa5ca8e99478ed158b33af0957c3786506a2fedd565e243ce747e4bc93",
+    "attribution": "Original generic terminal category icon, not a vendor logo. MIT."
+  },
+  {
+    "id": "ninja",
+    "name": "Ninja",
+    "file": "assets/apps/terminal-tool.svg",
+    "source": "original AppAnvil artwork",
+    "evidence": "assets/apps/terminal-tool.svg",
+    "publisher": "AppAnvil",
+    "verifiedAt": "2026-12-13",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 269,
+    "sha256": "5bd9b6aa5ca8e99478ed158b33af0957c3786506a2fedd565e243ce747e4bc93",
+    "attribution": "Original generic terminal category icon, not a vendor logo. MIT."
+  },
+  {
+    "id": "wget",
+    "name": "GNU Wget",
+    "file": "assets/apps/terminal-tool.svg",
+    "source": "original AppAnvil artwork",
+    "evidence": "assets/apps/terminal-tool.svg",
+    "publisher": "AppAnvil",
+    "verifiedAt": "2026-12-13",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 269,
+    "sha256": "5bd9b6aa5ca8e99478ed158b33af0957c3786506a2fedd565e243ce747e4bc93",
+    "attribution": "Original generic terminal category icon, not a vendor logo. MIT."
+  },
+  {
+    "id": "age",
+    "name": "age",
+    "file": "assets/apps/terminal-tool.svg",
+    "source": "original AppAnvil artwork",
+    "evidence": "assets/apps/terminal-tool.svg",
+    "publisher": "AppAnvil",
+    "verifiedAt": "2026-12-13",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 269,
+    "sha256": "5bd9b6aa5ca8e99478ed158b33af0957c3786506a2fedd565e243ce747e4bc93",
+    "attribution": "Original generic terminal category icon, not a vendor logo. MIT."
   }
 ]
