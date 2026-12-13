@@ -29,13 +29,12 @@ jobs:
         run: cargo test --manifest-path src-tauri/Cargo.toml
       - name: Compile desktop preview
         run: cargo build --manifest-path src-tauri/Cargo.toml --release
+      - name: Prepare development preview
+        run: node scripts/package-desktop-preview.mjs
       - name: Upload unsigned development executable
         uses: actions/upload-artifact@v4
         with:
           name: appanvil-desktop-preview-${{ matrix.os }}
-          path: |
-            src-tauri/target/release/appanvil-desktop
-            src-tauri/target/release/appanvil-desktop.exe
-            src-tauri/Cargo.lock
+          path: desktop-preview/
           if-no-files-found: error
           retention-days: 7
