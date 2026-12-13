@@ -5,7 +5,7 @@ import {APPS} from '../data/catalog.mjs';
 import {PLATFORMS,filterApps} from '../data/model.mjs';
 import {MANAGERS,packageDetails,refineCatalog} from '../data/explorer.mjs';
 import {DESKTOP_PLATFORMS,PRESETS,presetIds,exportWorkspace,importWorkspace} from '../data/workspace.mjs';
-import {generateSetup} from '../data/setup.mjs';
+import {generateSetup,planSetup} from '../data/setup.mjs';
 
 const HELP=`AppAnvil CLI — local-first workspace tools
 
@@ -17,6 +17,8 @@ Usage:
   npm run --silent cli -- validate <file.anvil>
   npm run --silent cli -- script --platform <desktop-platform> [--manager <manager>] <app-id> ...
   npm run --silent cli -- script --file <file.anvil> [--manager <manager>]
+  npm run --silent cli -- plan --platform <desktop-platform> [--manager <manager>] <app-id> ...
+  npm run --silent cli -- plan --file <file.anvil> [--manager <manager>]
   npm run --silent cli -- help
 
 Desktop: windows, macos, linux. Search also supports android and ios.
@@ -74,11 +76,13 @@ async function main(argv){
   case 'validate':{
    permit(values,[]);const workspace=await readWorkspace(one(positionals));output(workspace);return;
   }
+  case 'plan':
   case 'script':{
    permit(values,['platform','manager','file']);let workspace;
    if(values.file!==undefined){if(values.platform!==undefined||positionals.length)fail('Use a file or explicit platform and IDs, not both.');workspace=await readWorkspace(values.file);}
    else workspace={platform:platformOf(values.platform,true),ids:positionals};
    managerOf(values.manager,workspace.platform);
+   if(command==='plan'){output(planSetup(APPS,workspace.platform,workspace.ids,values.manager));return;}
    const script=generateSetup(APPS,workspace.platform,workspace.ids,values.manager);
    process.stdout.write((workspace.platform==='windows'?'\ufeff':'')+script);return;
   }
