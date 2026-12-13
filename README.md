@@ -112,4 +112,8 @@ Each production build generates `api/v1/catalog.json` containing schema version,
 
 ## AppAnvil Desktop (development preview)
 
-A minimal Tauri 2 / Rust desktop wrapper is available in `src-tauri/`. It embeds the same local Studio assets and deliberately exposes no native package execution or broad filesystem commands. See [desktop build and security notes](desktop/README.md). The desktop CI workflow targets Linux, Windows and macOS and uploads unsigned development executables only after successful builds. This is not a stable installer release.
+A minimal Tauri 2 / Rust desktop wrapper is available in `src-tauri/`. It embeds the same local Studio assets and deliberately exposes no native installation or broad filesystem commands. An explicit read-only inventory preview is available for supported package managers. See [desktop build and security notes](desktop/README.md). The desktop CI workflow targets Linux, Windows and macOS and uploads unsigned development executables only after successful builds. This is not a stable installer release. Inventory is catalog-matched and does not claim to detect all software.
+
+## Dry-run installation plan
+
+The setup dialog includes an ordered, non-executing package plan. The CLI accepts `node cli/appanvil.mjs plan --platform linux --manager apt gimp vlc` or `plan --file workspace.anvil`. Both reuse strict platform and package validation and return exact package IDs and source links. This is not a native installation queue or progress monitor.

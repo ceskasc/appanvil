@@ -11,11 +11,14 @@ import { linuxCompatibility } from './data/linux-managers.mjs';
 
 import {MANAGERS,MANAGER_NAMES,packageDetails,refineCatalog} from './data/explorer.mjs';
 
-import {generateSetup} from './data/setup.mjs';
+import {generateSetup,planSetup} from './data/setup.mjs';
+
+import {initInventory} from './inventory-ui.js';
 
 let setupManager='flatpak';
 const COPY = {
   tr: {
+    queueTitle:'Kurulum planı',queueNote:'Sıradaki paketler. Bu önizleme kurulum başlatmaz.',
     previewSelect:'Uygulamalarını seç',previewReview:'Kurulum planını incele',previewRun:'Kendi cihazında çalıştır',browseApps:'Kataloğu keşfet',sourceCode:'Kaynak kodu ↗',statApps:'Uygulama',statPlatforms:'Platform',statManagers:'Paket yöneticisi',statProfiles:'Kurulum profili',
     sortTitle:'Sıralama',sortDefault:'Önerilen',allManagers:'Tüm kaynaklar',detailTitle:'Uygulama detayları',details:'Detaylar',detailSource:'Paket kaynağını aç',detailNote:'Katalog eşleştirmeleri güncel sürüm veya lisans garantisi değildir.',
     dnfIntro:'Fedora paketleri mevcut DNF kaynaklarından kurulur.',dnfSteps:['Fedora ve DNF kullandığını doğrula.','Terminal’de komutları inceleyip çalıştır.','Paket ve yönetici onaylarını değerlendir.'],pacmanIntro:'Arch Linux x86_64 paketleri. Kısmi sistem güncellemeleri desteklenmez.',pacmanSteps:['Önce sudo pacman -Syu ile sistemi tamamen güncelle.','Komutları incele ve Terminal’de çalıştır.','Güncel sistem onayını ve paket onaylarını değerlendir.'],snapIntro:'Snap önceden kurulu olmalı. Yalnızca stable kanalındaki normal kurulumlar desteklenir.',snapSteps:['Snap ve snapd’nin hazır olduğunu doğrula.','Komutları incele ve Terminal’de çalıştır.','Gerekli yönetici izinlerini değerlendir.'],
@@ -43,6 +46,7 @@ const COPY = {
     dialogNote:'Kurulum sürümleri, uygulamaların lisansları ve gerekli izinler paket kaynağına göre belirlenir. AppAnvil uygulama dosyalarını yeniden paketlemez.'
   },
   en: {
+    queueTitle:'Installation plan',queueNote:'Packages in the plan. This preview does not start installations.',
     previewSelect:'Select your apps',previewReview:'Review your setup plan',previewRun:'Run on your device',browseApps:'Explore catalog',sourceCode:'Source code ↗',statApps:'Applications',statPlatforms:'Platforms',statManagers:'Package managers',statProfiles:'Setup profiles',
     sortTitle:'Sort',sortDefault:'Recommended',allManagers:'All sources',detailTitle:'Application details',details:'Details',detailSource:'Open package source',detailNote:'Catalog mappings do not guarantee current versions or licensing.',
     dnfIntro:'Fedora packages use your existing DNF repositories.',dnfSteps:['Confirm you use Fedora with DNF.','Review and run the commands in Terminal.','Review package and administrator confirmations.'],pacmanIntro:'Arch Linux x86_64 packages. Partial system upgrades are unsupported.',pacmanSteps:['First fully update your system with sudo pacman -Syu.','Review and run the commands in Terminal.','Confirm your system is up to date and review package prompts.'],snapIntro:'Snap must already be installed. Only normal stable-channel installations are supported.',snapSteps:['Confirm Snap and snapd are ready.','Review and run the commands in Terminal.','Review required administrator permissions.'],
@@ -188,6 +192,11 @@ function populateDialog() {
   $('setupIntro').textContent=t(alternate?setupManager+'Intro':'dialogIntro');
   $('setupSummary').innerHTML=apps.map(app=>`<img src="./${app.icon}" width="30" height="30" alt="${escape(app.name)}" title="${escape(app.name)}">`).join('');
   $('setupSteps').innerHTML=t(alternate?setupManager+'Steps':state.platform+'Steps').map(step=>'<li>'+escape(step)+'</li>').join('');
+  const plan=planSetup(APPS,state.platform,ids,state.platform==='macos'?'homebrew':setupManager);
+  $('queueItems').replaceChildren(...plan.items.map(item=>{
+    const li=document.createElement('li'),name=document.createElement('strong'),pkg=document.createElement('code');
+    name.textContent=item.name;pkg.textContent=item.packageId;li.append(name,pkg);return li;
+  }));
   $('scriptPreview').textContent=currentScript();
   $('dialogNote').textContent=t('dialogNote');
 }
@@ -292,3 +301,4 @@ document.addEventListener('keydown',event=>{
   if(event.key==='Escape' && editing && document.activeElement===$('searchInput'))resetFilters();
 });
 updatePlatform();
+void initInventory();
