@@ -13,6 +13,12 @@ async fn suggest_local_ai(app:tauri::AppHandle,platform:String,goal:String,model
 #[tauri::command]
 fn smoke_ready(app: tauri::AppHandle) {
     if std::env::var("APPANVIL_SMOKE_TEST").as_deref()==Ok("1") {
+        if let Some(marker) = std::env::var_os("APPANVIL_SMOKE_MARKER") {
+            use std::io::Write;
+            let written = std::fs::OpenOptions::new().write(true).create_new(true).open(marker)
+                .and_then(|mut file| file.write_all(b"APPANVIL_SMOKE_READY\n"));
+            if written.is_err() { app.exit(1); return; }
+        }
         println!("APPANVIL_SMOKE_READY");
         app.exit(0);
     }
