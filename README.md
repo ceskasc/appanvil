@@ -65,3 +65,7 @@ The project does not collect telemetry, so no user counts or adoption metrics ar
 ## Workspace Builder
 
 Eight curated desktop profiles (Everyday, Work, Development, Gaming, Design, Student, Privacy and Content Creation) add only catalog entries supported by the selected platform. Export a selection to a versioned `.anvil` JSON file and import it on another device. Imports merge into the saved selection, switch to the file's desktop platform and reject unknown, duplicate or incompatible IDs, unexpected fields, unsupported versions and files over 64 KiB. Files contain catalog IDs only; importing does not execute any command. Mobile store browsing remains unchanged.
+
+## Alternative Linux package manager (initial rollout)
+
+The setup dialog offers APT for Debian 13 when all selected apps have explicit verified Debian mappings: VLC, GIMP, Inkscape, Audacity, LibreOffice, Blender, Kdenlive and Shotcut. Flatpak remains the default. APT is disabled for incompatible selections instead of silently omitting applications. The generated script uses existing trusted repositories, refreshes package metadata, checks installed packages, requests normal APT confirmations and returns a failure status if an installation fails. Sources are recorded in `data/apt.mjs`. No automatic repository changes or installer execution occur in the browser.
