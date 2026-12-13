@@ -2,6 +2,24 @@ use std::{process::{Command,Stdio},sync::{Mutex,atomic::{AtomicBool,Ordering}}};
 use tauri_plugin_dialog::{DialogExt,MessageDialogButtons};
 
 const ALLOWED: &str = include_str!("../generated/flatpak-ids.txt");
+const WINGET: &str = include_str!("../generated/winget-ids.txt");
+const BREW: &str = include_str!("../generated/homebrew-ids.txt");
+fn allowed(manager:&str)->Option<&'static str>{
+    match manager {"flatpak"=>Some(ALLOWED),"winget"=>Some(WINGET),"homebrew"=>Some(BREW),_=>None}
+}
+fn executable(manager:&str)->Option<std::path::PathBuf>{
+    use std::path::PathBuf;
+    match (std::env::consts::OS,manager){
+        ("linux","flatpak")=>Some(PathBuf::from("/usr/bin/flatpak")),
+        ("windows","winget")=>std::env::var_os("LOCALAPPDATA").map(|p|PathBuf::from(p).join("Microsoft").join("WindowsApps").join("winget.exe")),
+        ("macos","homebrew")=>["/opt/homebrew/bin/brew","/usr/local/bin/brew"].into_iter().map(PathBuf::from).find(|p|p.is_file()),
+        _=>None
+    }.filter(|p|p.is_absolute()&&p.is_file())
+}
+pub fn native_managers()->Vec<&'static str>{
+    ["flatpak","winget","homebrew"].into_iter().filter(|m|executable(m).is_some()).collect()
+}
+
 static BUSY: AtomicBool = AtomicBool::new(false);
 static PROGRESS: Mutex<Vec<(String,String)>> = Mutex::new(Vec::new());
 fn set_progress(id:&str,status:&str){
@@ -31,12 +49,13 @@ fn check_remote()->Result<(),String>{
 struct Guard;
 impl Drop for Guard { fn drop(&mut self){ BUSY.store(false,Ordering::Release); } }
 
-fn validate(ids:&[String])->Result<(),String>{
+fn validate_for(manager:&str,ids:&[String])->Result<(),String>{
+    let list=allowed(manager).ok_or("Unsupported native manager")?;
     if ids.is_empty() || ids.len()>10 { return Err("Select 1–10 applications".into()); }
     let mut seen=std::collections::HashSet::new();
     for id in ids {
-        if !ALLOWED.lines().any(|allowed|allowed==id) || !seen.insert(id) {
-            return Err("Unknown or duplicate Flatpak application".into());
+        if !list.lines().any(|allowed|allowed==id) || !seen.insert(id) {
+            return Err("Unknown or duplicate application".into());
         }
     }
     Ok(())
@@ -44,22 +63,26 @@ fn validate(ids:&[String])->Result<(),String>{
 pub fn available()->bool {
     cfg!(target_os="linux") && std::path::Path::new("/usr/bin/flatpak").is_file()
 }
-fn command(args:&[&str])->Result<bool,String>{
-    Command::new("/usr/bin/flatpak").args(args)
+fn command(path:&std::path::Path,args:&[&str])->Result<bool,String>{
+    Command::new(path).args(args)
+        .env("HOMEBREW_NO_AUTO_UPDATE","1").env("HOMEBREW_NO_INSTALL_UPGRADE","1")
         .stdin(Stdio::null()).stdout(Stdio::null()).stderr(Stdio::null())
-        .status().map(|s|s.success()).map_err(|_|"Flatpak could not start".into())
+        .status().map(|s|s.success()).map_err(|_|"Package manager could not start".into())
 }
 pub fn install(app:tauri::AppHandle,ids:Vec<String>)->Result<Vec<(String,String)>,String>{
-    if !available(){return Err("Native installation is only available with Linux Flatpak".into());}
-    validate(&ids)?;
+    install_with(app,"flatpak".into(),ids)
+}
+pub fn install_with(app:tauri::AppHandle,manager:String,ids:Vec<String>)->Result<Vec<(String,String)>,String>{
+    let path=executable(&manager).ok_or("Native manager unavailable on this device")?;
+    validate_for(&manager,&ids)?;
     if BUSY.swap(true,Ordering::AcqRel){return Err("Installation already in progress".into());}
     let _guard=Guard;
     *PROGRESS.lock().map_err(|_|"Progress unavailable")?=ids.iter().map(|id|(id.clone(),"pending".into())).collect();
-    if let Err(error)=check_remote(){
+    if let Err(error)=if manager=="flatpak" {check_remote()} else {Ok(())}{
         for id in &ids {set_progress(id,"failed");}
         return Err(error);
     }
-    let message=format!("Install the following apps for your current user from the configured Flathub repository? Flatpak may download dependencies and use disk space. No administrator privileges are requested.\n\n{}",ids.join("\n"));
+    let message=format!("Install these exact packages using {}? This may download dependencies, run vendor installers, change local files or request system permissions. Review the package licenses and any operating system prompts. AppAnvil does not bypass security checks.\n\n{}",manager,ids.join("\n"));
     if !app.dialog().message(message).title("AppAnvil — Confirm installation")
         .buttons(MessageDialogButtons::OkCancel).blocking_show(){
         for id in &ids {set_progress(id,"cancelled");}
@@ -68,13 +91,29 @@ pub fn install(app:tauri::AppHandle,ids:Vec<String>)->Result<Vec<(String,String)
     let mut results=Vec::new();
     for id in ids {
         set_progress(&id,"running");
-        let status=match command(&["--user","info",&id]){
-            Ok(true)=>"already-installed",
-            Ok(false)=>match command(&["--user","install","--noninteractive","--assumeyes","--no-related","flathub",&id]){
-                Ok(true)=>"installed",
-                _=>"failed"
+        let status=match manager.as_str(){
+            "flatpak"=>match command(&path,&["--user","info",&id]){
+                Ok(true)=>"already-installed",
+                Ok(false)=>match command(&path,&["--user","install","--noninteractive","--assumeyes","--no-related","flathub",&id]){Ok(true)=>"installed",_=>"failed"},
+                Err(_)=>"failed"
             },
-            Err(_)=>"failed"
+            "winget"=>match command(&path,&["list","--id",&id,"--exact","--source","winget","--disable-interactivity"]){
+                Ok(true)=>"already-installed",
+                // WinGet list may fail for reasons other than absence; install still uses exact ID and user scope.
+                Ok(false)=>match command(&path,&["install","--id",&id,"--exact","--source","winget","--scope","user","--disable-interactivity"]){Ok(true)=>"installed",_=>"failed"},
+                Err(_)=>"failed"
+            },
+            "homebrew"=>{
+                let (kind,token)=id.split_once(':').expect("validated typed package");
+                let flag=if kind=="formula" {"--formula"} else {"--cask"};
+                let full=if kind=="formula" {format!("homebrew/core/{token}")} else {format!("homebrew/cask/{token}")};
+                match command(&path,&["list",flag,"--versions",token]){
+                    Ok(true)=>"already-installed",
+                    Ok(false)=>match command(&path,&["install",flag,&full]){Ok(true)=>"installed",_=>"failed"},
+                    Err(_)=>"failed"
+                }
+            },
+            _=>"failed"
         };
         set_progress(&id,status);
         results.push((id,status.to_string()));
@@ -90,12 +129,20 @@ mod tests{
         assert!(!trusted_remote("flathub https://dl.flathub.org/repo/ user,no-gpg-verify"));
         assert!(!trusted_remote("flathub https://dl.flathub.org/repo/ user,disabled"));
     }
+    #[test] fn manager_allowlists_are_separate(){
+        let id=WINGET.lines().next().unwrap().to_string();
+        assert!(validate_for("winget",&[id.clone()]).is_ok());
+        assert!(validate_for("homebrew",&[id]).is_err());
+        let brew=BREW.lines().next().unwrap().to_string();
+        assert!(validate_for("homebrew",&[brew]).is_ok());
+        assert!(validate_for("unknown",&["git".into()]).is_err());
+    }
     #[test] fn refuses_untrusted_and_duplicate_ids(){
-        assert!(validate(&[]).is_err());
-        assert!(validate(&["--help".into()]).is_err());
-        assert!(validate(&["org.gimp.GIMP;sh".into()]).is_err());
+        assert!(validate_for("flatpak",&[]).is_err());
+        assert!(validate_for("flatpak",&["--help".into()]).is_err());
+        assert!(validate_for("flatpak",&["org.gimp.GIMP;sh".into()]).is_err());
         let id=ALLOWED.lines().next().unwrap().to_string();
-        assert!(validate(&[id.clone()]).is_ok());
-        assert!(validate(&[id.clone(),id]).is_err());
+        assert!(validate_for("flatpak",&[id.clone()]).is_ok());
+        assert!(validate_for("flatpak",&[id.clone(),id]).is_err());
     }
 }
