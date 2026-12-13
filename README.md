@@ -109,3 +109,7 @@ The same commands can be run with `npm run --silent cli --` in place of `node cl
 ## Static catalog API (v1)
 
 Each production build generates `api/v1/catalog.json` containing schema version, application and platform counts, manager names/IDs (IDs in the manager lists), desktop profile selections, bilingual descriptions and package-source links. `iconPath` values are relative to the deployed site root. The file is a versioned, read-only catalog snapshot, not a live package registry or backend service. No account, API key or server-side processing is required. The expected published URL after deployment is `https://ceskasc.github.io/appanvil/api/v1/catalog.json`.
+
+## AppAnvil Desktop (development preview)
+
+A minimal Tauri 2 / Rust desktop wrapper is available in `src-tauri/`. It embeds the same local Studio assets and deliberately exposes no native package execution or broad filesystem commands. See [desktop build and security notes](desktop/README.md). The desktop CI workflow targets Linux, Windows and macOS and uploads unsigned development executables only after successful builds. This is not a stable installer release.
