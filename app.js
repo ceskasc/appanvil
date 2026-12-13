@@ -16,8 +16,10 @@ import {generateSetup,planSetup} from './data/setup.mjs';
 import {initInventory} from './inventory-ui.js';
 
 let setupManager='flatpak';
+let nativeAvailable=false,nativeBusy=false;
 const COPY = {
   tr: {
+    nativeInstall:'Bu cihazda kur (deneysel)',nativeBusy:'Kurulum sürüyor. Pencereyi açık tut.',nativeDone:'Kurulum sonuçları:',nativeError:'Kurulum başlatılamadı veya tamamlanamadı.',nativeInstalled:'Kuruldu',nativeSkipped:'Zaten kurulu',nativeFailed:'Başarısız',nativeCancelled:'İptal edildi',
     queueTitle:'Kurulum planı',queueNote:'Sıradaki paketler. Bu önizleme kurulum başlatmaz.',
     previewSelect:'Uygulamalarını seç',previewReview:'Kurulum planını incele',previewRun:'Kendi cihazında çalıştır',browseApps:'Kataloğu keşfet',sourceCode:'Kaynak kodu ↗',statApps:'Uygulama',statPlatforms:'Platform',statManagers:'Paket yöneticisi',statProfiles:'Kurulum profili',
     sortTitle:'Sıralama',sortDefault:'Önerilen',allManagers:'Tüm kaynaklar',detailTitle:'Uygulama detayları',details:'Detaylar',detailSource:'Paket kaynağını aç',detailNote:'Katalog eşleştirmeleri güncel sürüm veya lisans garantisi değildir.',
@@ -46,6 +48,7 @@ const COPY = {
     dialogNote:'Kurulum sürümleri, uygulamaların lisansları ve gerekli izinler paket kaynağına göre belirlenir. AppAnvil uygulama dosyalarını yeniden paketlemez.'
   },
   en: {
+    nativeInstall:'Install on this device (experimental)',nativeBusy:'Installation running. Keep this window open.',nativeDone:'Installation results:',nativeError:'Installation could not start or complete.',nativeInstalled:'Installed',nativeSkipped:'Already installed',nativeFailed:'Failed',nativeCancelled:'Cancelled',
     queueTitle:'Installation plan',queueNote:'Packages in the plan. This preview does not start installations.',
     previewSelect:'Select your apps',previewReview:'Review your setup plan',previewRun:'Run on your device',browseApps:'Explore catalog',sourceCode:'Source code ↗',statApps:'Applications',statPlatforms:'Platforms',statManagers:'Package managers',statProfiles:'Setup profiles',
     sortTitle:'Sort',sortDefault:'Recommended',allManagers:'All sources',detailTitle:'Application details',details:'Details',detailSource:'Open package source',detailNote:'Catalog mappings do not guarantee current versions or licensing.',
@@ -197,12 +200,14 @@ function populateDialog() {
     const li=document.createElement('li'),name=document.createElement('strong'),pkg=document.createElement('code');
     name.textContent=item.name;pkg.textContent=item.packageId;li.append(name,pkg);return li;
   }));
+  $('nativeInstallPanel').hidden=!(nativeAvailable&&linux&&setupManager==='flatpak'&&ids.length<=10);
+  $('nativeInstall').disabled=nativeBusy;
   $('scriptPreview').textContent=currentScript();
   $('dialogNote').textContent=t('dialogNote');
 }
 function openSetup(trigger) {
   if(mobile() || !chosen().length)return;
-  setupManager=state.platform==='windows'?'winget':'flatpak';dialogTrigger=trigger;populateDialog();$('setupDialog').showModal();
+  $('nativeInstallStatus').textContent='';$('nativeInstallResults').replaceChildren();setupManager=state.platform==='windows'?'winget':'flatpak';dialogTrigger=trigger;populateDialog();$('setupDialog').showModal();
 }
 function resetFilters() {state.search='';state.category='all';state.manager='all';state.sort='default';$('searchInput').value='';renderCategories();renderCatalog();}
 
@@ -268,9 +273,30 @@ $('prepareButton').addEventListener('click',event=>openSetup(event.currentTarget
 $('mobilePrepare').addEventListener('click',event=>openSetup(event.currentTarget));
 $('viewSelectionButton').addEventListener('click',()=>$('selectionPanel').scrollIntoView({block:'start',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'}));
 $('closeDialog').addEventListener('click',()=>$('setupDialog').close());
-$('setupDialog').addEventListener('click',event=>{if(event.target!==$('setupDialog'))return;const box=event.target.getBoundingClientRect();if(event.clientX<box.left||event.clientX>box.right||event.clientY<box.top||event.clientY>box.bottom)event.target.close();});
+$('setupDialog').addEventListener('click',event=>{if(nativeBusy||event.target!==$('setupDialog'))return;const box=event.target.getBoundingClientRect();if(event.clientX<box.left||event.clientX>box.right||event.clientY<box.top||event.clientY>box.bottom)event.target.close();});
 $('setupDialog').addEventListener('close',()=>dialogTrigger?.focus());
-$('managerSelect').addEventListener('change',event=>{setupManager=event.target.value;populateDialog();});
+$('managerSelect').addEventListener('change',event=>{setupManager=event.target.value;$('nativeInstallStatus').textContent='';$('nativeInstallResults').replaceChildren();populateDialog();});
+const nativeInvoke=window.__TAURI__?.core?.invoke;
+if(typeof nativeInvoke==='function')void nativeInvoke('native_install_available').then(value=>{nativeAvailable=value===true;if($('setupDialog').open)populateDialog();}).catch(()=>{});
+$('nativeInstall').addEventListener('click',async()=>{
+ if(nativeBusy||!nativeAvailable||state.platform!=='linux'||setupManager!=='flatpak')return;
+ const plan=planSetup(APPS,'linux',chosen().map(a=>a.id),'flatpak');
+ if(plan.items.length>10)return;
+ nativeBusy=true;
+ $('nativeInstall').disabled=true;$('managerSelect').disabled=true;$('closeDialog').disabled=true;
+ $('nativeInstallStatus').textContent=t('nativeBusy');$('nativeInstallResults').replaceChildren();
+ try{
+  const result=await nativeInvoke('install_flatpak',{ids:plan.items.map(i=>i.packageId)});
+  if(!Array.isArray(result))throw Error('Invalid install result');
+  const labels={installed:'nativeInstalled','already-installed':'nativeSkipped',failed:'nativeFailed',cancelled:'nativeCancelled'};
+  $('nativeInstallResults').replaceChildren(...result.map(([id,status])=>{
+   const li=document.createElement('li');li.textContent=(plan.items.find(i=>i.packageId===id)?.name||id)+': '+t(labels[status]||'nativeFailed');return li;
+  }));
+  $('nativeInstallStatus').textContent=t('nativeDone');
+ }catch{ $('nativeInstallStatus').textContent=t('nativeError'); }
+ finally{nativeBusy=false;$('nativeInstall').disabled=false;$('managerSelect').disabled=false;$('closeDialog').disabled=false;}
+});
+$('setupDialog').addEventListener('cancel',event=>{if(nativeBusy)event.preventDefault();});
 $('downloadButton').addEventListener('click',()=>{
   if(!chosen().length || mobile())return;
   const script=currentScript();
