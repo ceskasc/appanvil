@@ -117,3 +117,7 @@ A minimal Tauri 2 / Rust desktop wrapper is available in `src-tauri/`. It embeds
 ## Dry-run installation plan
 
 The setup dialog includes an ordered, non-executing package plan. The CLI accepts `node cli/appanvil.mjs plan --platform linux --manager apt gimp vlc` or `plan --file workspace.anvil`. Both reuse strict platform and package validation and return exact package IDs and source links. This is not a native installation queue or progress monitor.
+
+## Experimental native installation
+
+The development Desktop build includes an opt-in Linux Flatpak installer for up to ten catalog apps at a time, with Rust-side allowlist validation and native confirmation. This is not available in the web app. No sudo, arbitrary shell execution or automatic repository configuration is provided. Native tests and release packaging remain pending.

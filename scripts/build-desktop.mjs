@@ -1,5 +1,6 @@
 import './build.mjs';
 import './desktop-icons.mjs';
+import './desktop-allowlist.mjs';
 import {readFile,writeFile} from 'node:fs/promises';
 const htmlPath=new URL('../dist/index.html',import.meta.url);
 const html=await readFile(htmlPath,'utf8');

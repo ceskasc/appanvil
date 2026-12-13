@@ -1,5 +1,5 @@
 fn main() {
     tauri_build::try_build(tauri_build::Attributes::new().app_manifest(
-        tauri_build::AppManifest::new().commands(&["inventory_managers", "scan_inventory"])
+        tauri_build::AppManifest::new().commands(&["inventory_managers", "scan_inventory", "native_install_available", "install_flatpak"])
     )).expect("could not build Tauri permissions");
 }
