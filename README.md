@@ -8,7 +8,7 @@ AppAnvil is an open-source, cross-platform application catalog and reviewable se
 | --- | ---: | --- |
 | Windows | 157 | Review, copy or download a WinGet PowerShell setup |
 | macOS | 132 | Review, copy or download a Homebrew shell setup |
-| Linux | 76 | Review, copy or download a Flatpak shell setup |
+| Linux | 122 | Review, copy or download a Flatpak shell setup |
 | Android | 87 | Open the application's verified Google Play listing |
 | iOS / iPadOS | 83 | Open the application's verified App Store listing |
 
@@ -22,7 +22,7 @@ AppAnvil does not host, proxy, repackage or automatically execute third-party in
 
 ## Source provenance
 
-- `assets/icon-sources.json`: vendor/official store artwork or original AppAnvil category icons, source evidence and file hashes for all 210 applications.
+- `assets/icon-sources.json`: vendor/official store artwork or original AppAnvil category icons, source evidence and file hashes for all 254 applications.
 - `data/mobile-sources.json`: direct store URLs, verified publisher identities, app identifiers and evidence for 87 mobile applications.
 - `data/package-sources.json`: official WinGet, Homebrew and Flathub evidence for the added desktop packages; disabled and end-of-life entries are excluded.
 - All application names and logos belong to their respective owners and are displayed to identify those applications. No letter or unrelated icon substitutes are used.
@@ -143,3 +143,7 @@ Share a desktop workspace using a URL fragment. The link contains only the versi
 16 additional macOS Homebrew formulae were checked against upstream Homebrew Core on 2026-12-13: jq, ripgrep, fzf, fd, bat, Neovim, FFmpeg, Rclone, Restic, Starship, uv, Deno, Bun, Go, zoxide and eza. Their formula source paths and retrieved blob hashes are recorded in the package evidence. They use a generic original AppAnvil terminal icon, not vendor marks. Windows and Linux mappings are not inferred from Homebrew availability. Real installations were not tested.
 
 The next expansion adds WinGet mappings to all 16 previously added terminal tools and introduces 15 more Homebrew tools, nine of which also have checked WinGet manifests. The catalog now contains 210 distinct apps, with 157 Windows and 132 macOS mappings. Evidence records include retrieved upstream manifest paths and blob hashes; native installations and current registry availability are not verified by these records.
+
+### Linux catalog expansion
+
+44 additional KDE/GNOME applications were added after inspecting their upstream Flathub source manifests, and Chrome and AnyDesk received Flatpak mappings. The catalog now has 254 distinct applications and 122 Linux mappings. New entries use an original generic desktop icon. Source-manifest evidence is not proof of a published build, working installation or current support. SVG line endings are kept identical on all platforms so icon hashes remain reproducible.
