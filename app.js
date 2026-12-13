@@ -436,3 +436,5 @@ updatePlatform();
 previewShare();
 void initInventory();
 void initUpdates();
+// Explicit CI mode is checked in Rust. Normal app sessions are not terminated.
+if(typeof nativeInvoke==='function' && Number($('studioAppCount').textContent)===APPS.length && $('catalog').childElementCount>0)void nativeInvoke('smoke_ready').catch(()=>{});
