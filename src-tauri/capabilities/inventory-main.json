@@ -1,12 +1,14 @@
 {
   "identifier": "inventory-main",
-  "description": "Local main window may query package inventories only.",
+  "description": "Local main window may query package inventories and request native-confirmed user-scope Flatpak installation.",
   "local": true,
   "windows": [
     "main"
   ],
   "permissions": [
     "allow-inventory-managers",
-    "allow-scan-inventory"
+    "allow-scan-inventory",
+    "allow-native-install-available",
+    "allow-install-flatpak"
   ]
 }
