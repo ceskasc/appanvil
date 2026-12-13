@@ -61,3 +61,7 @@ The installer workflow builds NSIS (Windows), DMG (macOS) and DEB (Linux) on nat
 - Linux: publish checksums and a maintainer-controlled detached signature or signed package repository; verify with the published public key.
 
 Keep private keys and tokens out of this repository. Do not distribute unsigned preview installers as stable or tell users to bypass OS warnings. A final signed workflow cannot be verified without maintainer-provided signing access and real-device testing.
+
+## Native local model integration
+
+The local main window can request a native-confirmed Ollama suggestion via fixed HTTP loopback. No general network API or arbitrary endpoint is exposed. The backend builds a structured catalog-only request, rejects cloud model names and redirects, disables proxy discovery, bounds the response and validates the returned IDs. A local service may nevertheless forward data, so use only a trusted locally configured model. The browser does not expose this IPC control. Manual model and permission-prompt smoke tests remain required.

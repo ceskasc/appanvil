@@ -16,6 +16,7 @@
     "allow-update-managers",
     "allow-scan-updates",
     "allow-update-flatpak",
-    "allow-smoke-ready"
+    "allow-smoke-ready",
+    "allow-suggest-local-ai"
   ]
 }
