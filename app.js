@@ -13,6 +13,8 @@ import {MANAGERS,MANAGER_NAMES,packageDetails,refineCatalog} from './data/explor
 
 import {generateSetup} from './data/setup.mjs';
 
+import {initInventory} from './inventory-ui.js';
+
 let setupManager='flatpak';
 const COPY = {
   tr: {
@@ -292,3 +294,4 @@ document.addEventListener('keydown',event=>{
   if(event.key==='Escape' && editing && document.activeElement===$('searchInput'))resetFilters();
 });
 updatePlatform();
+void initInventory();
