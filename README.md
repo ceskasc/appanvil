@@ -1,6 +1,6 @@
 # AppAnvil
 
-**3.0.0-rc.1 — release candidate (source branch; release checks required).** The Desktop binary remains a separate unsigned 0.1.0 preview. See [CHANGELOG.md](CHANGELOG.md) and [release checklist](RELEASE_CHECKLIST.md).
+**3.0.0-rc.2 — release candidate (release checks required).** The Desktop binary remains a separate unsigned 0.1.0 preview. See [CHANGELOG.md](CHANGELOG.md) and [release checklist](RELEASE_CHECKLIST.md).
 
 AppAnvil is an open-source, cross-platform application catalog and reviewable setup-script generator for Windows, macOS and Linux, with official store links for Android and iOS. It aims to make repeatable workstation setup easier without hosting third-party installers. The browser and CLI generate plans and scripts; the separate Desktop preview can request confirmed native package operations. All fonts and application icons are hosted locally; new terminal tools use original AppAnvil category artwork. The interface supports Turkish/English, light/dark themes, keyboard navigation, search, categories and saved desktop selections.
 
@@ -149,3 +149,22 @@ The next expansion adds WinGet mappings to all 16 previously added terminal tool
 ### Linux catalog expansion
 
 44 additional KDE/GNOME applications were added after inspecting their upstream Flathub source manifests, and Chrome and AnyDesk received Flatpak mappings. The catalog now has 254 distinct applications and 122 Linux mappings. New entries use an original generic desktop icon. Source-manifest evidence is not proof of a published build, working installation or current support. SVG line endings are kept identical on all platforms so icon hashes remain reproducible.
+
+## Optional local AI (CLI)
+
+Install Ollama yourself and choose a model already installed locally. Run:
+
+```sh
+node cli/appanvil.mjs ai --platform windows --model qwen3:4b "I need tools for JavaScript and Git" > developer.anvil
+node cli/appanvil.mjs validate developer.anvil
+```
+
+The model name above is an example, not a bundled model. AppAnvil sends the goal and compatible catalog metadata to the fixed loopback Ollama endpoint, never executes model output, accepts only 1–12 unique catalog IDs, rejects incompatible IDs and unexpected fields, and writes a reviewable workspace. No API key or hosted model is included. Use a trusted local Ollama configuration and a genuinely local model; a local proxy may forward requests. The web UI retains its offline keyword suggestions. Live-model testing remains pending.
+
+## Public community gallery
+
+The curated gallery offers four reviewable example workspaces. Users can submit a public GitHub issue through the workspace template; maintainers review proposals and add approved entries to the source gallery. No account database, ratings, automated moderation or private submission storage is included.
+
+## Release provenance
+
+The public build metadata is generated at `api/v1/build.json`. The source-prerelease workflow verifies the exact public commit, version and catalog before creating an explicitly marked prerelease. Desktop installer previews are separately built as unsigned NSIS, DMG and DEB artifacts. Do not treat them as signed or production-ready.
