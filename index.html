@@ -29,8 +29,8 @@
   <link rel="preload" as="font" type="font/woff" href="./assets/dm-sans.woff" crossorigin>
   <link rel="preload" as="font" type="font/woff" href="./assets/space-grotesk.woff" crossorigin>
   <script src="./theme.js"></script>
-  <link rel="stylesheet" href="./styles.css?v=3">
-  <script type="module" src="./app.js?v=4"></script>
+  <link rel="stylesheet" href="./styles.css?v=4">
+  <script type="module" src="./app.js?v=5"></script>
 </head>
 <body>
   <a class="skip-link" href="#apps" data-i18n="skip">Uygulamalara geç</a>
@@ -81,7 +81,7 @@
       <div class="workspace-grid" id="workspaceGrid">
         <div class="catalog-column" id="catalogPanel" role="tabpanel" aria-label="Uygulamalar">
           <nav class="category-tabs" id="categoryTabs" aria-label="Kategoriler"></nav>
-          <div class="quick-picks" id="quickPicks"><span data-i18n="quick">Hızlı seçim:</span><button type="button" data-preset="daily" data-i18n="daily">Günlük</button><button type="button" data-preset="work" data-i18n="work">İş ve üretkenlik</button><button type="button" data-preset="developer" data-i18n="developer">Geliştirme</button></div>
+          <div class="quick-picks" id="quickPicks"><span data-i18n="quick">Hızlı seçim:</span><button type="button" data-preset="daily" data-i18n="daily">Günlük</button><button type="button" data-preset="work" data-i18n="work">İş ve üretkenlik</button><button type="button" data-preset="developer" data-i18n="developer">Geliştirme</button><button type="button" data-preset="gaming" data-i18n="gaming">Oyun</button><button type="button" data-preset="design" data-i18n="design">Tasarım</button><button type="button" data-preset="student" data-i18n="student">Öğrenci</button><button type="button" data-preset="privacy" data-i18n="privacy">Gizlilik</button><button type="button" data-preset="creator" data-i18n="creator">İçerik üretimi</button></div>
           <div class="catalog" id="catalog"></div>
           <div class="empty-state" id="emptyState" hidden><h3 data-i18n="emptyTitle">Bir eşleşme bulamadık.</h3><p data-i18n="emptyCopy">Başka bir isim veya kategori deneyebilirsin.</p><button class="text-button" id="resetFilters" type="button" data-i18n="resetFilters">Filtreleri temizle</button></div>
         </div>
@@ -93,7 +93,7 @@
           <ul class="selection-list" id="selectionList"></ul>
           <button class="button-primary prepare-button" id="prepareButton" type="button" disabled><span data-i18n="prepare">Kurulumu hazırla</span><span aria-hidden="true">↗</span></button>
           <button class="text-button clear-button" id="clearButton" type="button" disabled data-i18n="clearSelection">Seçimi temizle</button>
-          <p class="selection-note" data-i18n="selectionNote">Dosyan bu tarayıcıda oluşturulur.</p>
+          <div class="workspace-transfer"><h3 data-i18n="workspaceTitle">Çalışma ortamı</h3><p data-i18n="workspaceNote">Listenin yedeğini al veya başka cihazdan içe aktar.</p><button class="button-outline" id="exportWorkspace" type="button" disabled data-i18n="exportWorkspace">.anvil indir</button><button class="button-outline" id="importWorkspace" type="button" data-i18n="importWorkspace">İçe aktar</button><input id="workspaceFile" type="file" accept=".anvil,.json,application/json" hidden></div><p class="selection-note" data-i18n="selectionNote">Dosyan bu tarayıcıda oluşturulur.</p>
         </aside>
       </div>
     </section>
