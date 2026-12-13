@@ -3,6 +3,12 @@
 mod inventory;
 mod install;
 mod updates;
+mod ai;
+
+#[tauri::command]
+async fn suggest_local_ai(app:tauri::AppHandle,platform:String,goal:String,model:String)->Result<Vec<String>,String>{
+ tauri::async_runtime::spawn_blocking(move || ai::suggest(app,platform,goal,model)).await.map_err(|_|"AI worker failed".to_string())?
+}
 
 #[tauri::command]
 fn smoke_ready(app: tauri::AppHandle) {
@@ -56,7 +62,7 @@ async fn scan_inventory(manager: String) -> Result<Vec<String>, String> {
 fn main() {
     tauri::Builder::default()
         .plugin(tauri_plugin_dialog::init())
-        .invoke_handler(tauri::generate_handler![inventory_managers, scan_inventory, native_install_available, install_flatpak, install_progress, native_install_managers, install_packages, update_managers, scan_updates, update_flatpak, smoke_ready])
+        .invoke_handler(tauri::generate_handler![inventory_managers, scan_inventory, native_install_available, install_flatpak, install_progress, native_install_managers, install_packages, update_managers, scan_updates, update_flatpak, smoke_ready, suggest_local_ai])
         .run(tauri::generate_context!())
         .expect("could not start AppAnvil Desktop");
 }
