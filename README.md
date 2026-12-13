@@ -105,3 +105,7 @@ node cli/appanvil.mjs script --platform linux --manager apt gimp vlc > setup.sh
 ```
 
 The same commands can be run with `npm run --silent cli --` in place of `node cli/appanvil.mjs`. The CLI shares strict package selection and script generation with the web interface. It never executes a generated script, launches an installer or contacts a package manager. Errors go to stderr and return a non-zero exit status; successful workspace and script data go to stdout. The examples use a shell that preserves stdout encoding; on Windows use a suitable modern shell or review the saved file encoding before execution. Always inspect the generated script before running it. Native installation and a packaged desktop application remain future work.
+
+## Static catalog API (v1)
+
+Each production build generates `api/v1/catalog.json` containing schema version, application and platform counts, manager names/IDs (IDs in the manager lists), desktop profile selections, bilingual descriptions and package-source links. `iconPath` values are relative to the deployed site root. The file is a versioned, read-only catalog snapshot, not a live package registry or backend service. No account, API key or server-side processing is required. The expected published URL after deployment is `https://ceskasc.github.io/appanvil/api/v1/catalog.json`.
