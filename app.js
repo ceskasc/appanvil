@@ -9,9 +9,12 @@ import { windowsCompatibility, buildWindowsScript } from './data/windows-manager
 
 import { linuxCompatibility, buildLinuxScript } from './data/linux-managers.mjs';
 
+import {MANAGERS,MANAGER_NAMES,packageDetails,refineCatalog} from './data/explorer.mjs';
+
 let setupManager='flatpak';
 const COPY = {
   tr: {
+    sortTitle:'Sıralama',sortDefault:'Önerilen',allManagers:'Tüm kaynaklar',detailTitle:'Uygulama detayları',details:'Detaylar',detailSource:'Paket kaynağını aç',detailNote:'Katalog eşleştirmeleri güncel sürüm veya lisans garantisi değildir.',
     dnfIntro:'Fedora paketleri mevcut DNF kaynaklarından kurulur.',dnfSteps:['Fedora ve DNF kullandığını doğrula.','Terminal’de komutları inceleyip çalıştır.','Paket ve yönetici onaylarını değerlendir.'],pacmanIntro:'Arch Linux x86_64 paketleri. Kısmi sistem güncellemeleri desteklenmez.',pacmanSteps:['Önce sudo pacman -Syu ile sistemi tamamen güncelle.','Komutları incele ve Terminal’de çalıştır.','Güncel sistem onayını ve paket onaylarını değerlendir.'],snapIntro:'Snap önceden kurulu olmalı. Yalnızca stable kanalındaki normal kurulumlar desteklenir.',snapSteps:['Snap ve snapd’nin hazır olduğunu doğrula.','Komutları incele ve Terminal’de çalıştır.','Gerekli yönetici izinlerini değerlendir.'],
     scoopIntro:'Scoop önceden kurulu olmalı; gerekli Main ve Extras kaynaklarının resmî olduğundan emin ol. Topluluk paketleri kurulum betikleri çalıştırabilir.',chocolateyIntro:'Chocolatey CLI 2 veya sonrası önceden kurulu olmalı. Topluluk paketlerinin kurulum betiklerini ve izinlerini incele.',scoopSteps:['Scoop ve gerekli resmî kaynakları doğrula.','PowerShell’i normal kullanıcı olarak aç.','Komutları inceleyip çalıştır.'],chocolateySteps:['Chocolatey CLI 2 veya sonrasını doğrula.','Gerekli yönetici izinleriyle PowerShell’i aç.','Komutları ve paket onaylarını incele.'],windowsManagerNote:'Scoop ve Chocolatey seçenekleri yalnızca tüm seçilen uygulamalar destekleniyorsa etkinleşir.',
     managerTitle:'Paket yöneticisi',aptAvailable:'APT yalnızca Debian 13 için doğrulanmıştır. Mevcut paket kaynakların kullanılır.',aptUnavailable:'APT seçilen uygulamaların tamamını desteklemiyor. Flatpak kullanabilir veya seçimlerini değiştirebilirsin.',aptIntro:'Debian paketleri mevcut APT kaynaklarından kurulur. Yönetici yetkisi ve kurulum onayı gerekebilir.',aptSteps:['Debian 13 kullandığını ve APT’nin hazır olduğunu doğrula.','Komutları incele ve Terminal’de çalıştır.','Paket yöneticisinin istediği kurulum onaylarını değerlendir.'],
@@ -37,6 +40,7 @@ const COPY = {
     dialogNote:'Kurulum sürümleri, uygulamaların lisansları ve gerekli izinler paket kaynağına göre belirlenir. AppAnvil uygulama dosyalarını yeniden paketlemez.'
   },
   en: {
+    sortTitle:'Sort',sortDefault:'Recommended',allManagers:'All sources',detailTitle:'Application details',details:'Details',detailSource:'Open package source',detailNote:'Catalog mappings do not guarantee current versions or licensing.',
     dnfIntro:'Fedora packages use your existing DNF repositories.',dnfSteps:['Confirm you use Fedora with DNF.','Review and run the commands in Terminal.','Review package and administrator confirmations.'],pacmanIntro:'Arch Linux x86_64 packages. Partial system upgrades are unsupported.',pacmanSteps:['First fully update your system with sudo pacman -Syu.','Review and run the commands in Terminal.','Confirm your system is up to date and review package prompts.'],snapIntro:'Snap must already be installed. Only normal stable-channel installations are supported.',snapSteps:['Confirm Snap and snapd are ready.','Review and run the commands in Terminal.','Review required administrator permissions.'],
     scoopIntro:'Scoop must already be installed with the required official Main and Extras buckets. Community packages may execute installer scripts.',chocolateyIntro:'Chocolatey CLI 2 or newer must already be installed. Review community installer scripts and required permissions.',scoopSteps:['Verify Scoop and the required official buckets.','Open PowerShell as a normal user.','Review and run the commands.'],chocolateySteps:['Verify Chocolatey CLI 2 or newer.','Open PowerShell with the required administrator permissions.','Review the commands and package confirmations.'],windowsManagerNote:'Scoop and Chocolatey are enabled only when every selected app is supported.',
     managerTitle:'Package manager',aptAvailable:'APT mappings are verified for Debian 13 only. Your existing package sources are used.',aptUnavailable:'APT does not cover all selected apps. Use Flatpak or change your selection.',aptIntro:'Debian packages are installed from your existing APT sources. Administrator privileges and confirmation may be required.',aptSteps:['Confirm you use Debian 13 and have APT installed.','Review the commands and run them in Terminal.','Review any installation confirmations from the package manager.'],
@@ -68,10 +72,11 @@ try { const parsed=JSON.parse(localStorage.getItem('appanvil-v2') || '{}');saved
 const state = {
   locale:['tr','en'].includes(params.get('lang')) ? params.get('lang') : (['tr','en'].includes(saved.locale) ? saved.locale : (/^tr\b/i.test(navigator.language)?'tr':'en')),
   platform:PLATFORMS.includes(params.get('platform')) ? params.get('platform') : (PLATFORMS.includes(saved.platform) ? saved.platform : detectPlatform(navigator.userAgent,navigator.platform,navigator.maxTouchPoints)),
-  category:'all',search:'',selected:Object.fromEntries(['windows','macos','linux'].map(platform=>[platform,new Set((Array.isArray(saved.selected?.[platform])?saved.selected[platform]:[]).filter(id=>APPS.some(app=>app.id===id&&app[platform])))]))
+  category:'all',search:'',manager:'all',sort:'default',selected:Object.fromEntries(['windows','macos','linux'].map(platform=>[platform,new Set((Array.isArray(saved.selected?.[platform])?saved.selected[platform]:[]).filter(id=>APPS.some(app=>app.id===id&&app[platform])))]))
 };
 let toastTimer;
 let dialogTrigger;
+let detailsTrigger;
 const t = key => COPY[state.locale][key];
 const escape = value => String(value).replace(/[&<>"']/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
 const mobile = () => isMobilePlatform(state.platform);
@@ -95,7 +100,7 @@ function renderCopy() {
   document.title=state.locale==='tr'?'AppAnvil — Seç. Kur. Başla. | Ceskacan':'AppAnvil — Pick. Install. Begin. | Ceskacan';
   $('languageButton').textContent=state.locale==='tr'?'EN':'TR';
   $('languageButton').setAttribute('aria-label',state.locale==='tr'?'Switch to English':'Türkçeye geç');
-  $('closeDialog').setAttribute('aria-label',t('close'));
+  $('closeDialog').setAttribute('aria-label',t('close'));$('closeDetails').setAttribute('aria-label',t('close'));
   $('searchInput').placeholder=t('searchPlaceholder');
   $('introCopy').textContent=t(mobile()?'introMobile':'introDesktop');
   $('platformNote').textContent=t(state.platform+'Note');
@@ -111,16 +116,19 @@ function renderCategories() {
   $('categoryTabs').innerHTML=categories.map(category=>`<button class="category-button" type="button" data-category="${category}" aria-pressed="${state.category===category}">${CATEGORIES[category][state.locale==='tr'?0:1]}</button>`).join('');
 }
 function appName(app) { return mobile() && app.mobileName ? app.mobileName : app.name; }
+function renderExplorer(){const managers=MANAGERS[state.platform];if(state.manager!=='all'&&!managers.includes(state.manager))state.manager='all';$('catalogManager').replaceChildren(new Option(t('allManagers'),'all'),...managers.map(m=>new Option(MANAGER_NAMES[m],m)));$('catalogManager').value=state.manager;$('catalogSort').value=state.sort;}
 function renderCatalog() {
-  const list=filterApps(APPS,state);
+  renderExplorer();
+  const list=refineCatalog(filterApps(APPS,state),state);
   const store=state.platform==='android'?'Google Play':'App Store';
   $('catalog').innerHTML=list.map(app=>{
     const name=appName(app);
     const description=(mobile() && app.mobileDescription ? app.mobileDescription : app.description)[state.locale];
     const content=`<img class="app-icon" src="./${app.icon}" width="40" height="40" alt="" decoding="async" loading="lazy"><div class="app-copy"><h3>${escape(name)}</h3><p>${escape(description)}</p></div>`;
-    if(mobile()) return `<article class="app-card"><a href="${escape(app[state.platform])}" target="_blank" rel="noopener noreferrer" aria-label="${escape(name)} · ${store}">${content}<span class="store-cta">${store}<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 15 15 5M5 5h10v10"/></svg></span></a></article>`;
+    const detailButton=`<button class="detail-button" type="button" data-details="${app.id}" aria-label="${escape(name+' · '+t('details'))}">${escape(t('details'))} ↗</button>`;
+    if(mobile()) return `<article class="app-card"><a href="${escape(app[state.platform])}" target="_blank" rel="noopener noreferrer" aria-label="${escape(name)} · ${store}">${content}<span class="store-cta">${store}<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 15 15 5M5 5h10v10"/></svg></span></a>${detailButton}</article>`;
     const checked=state.selected[state.platform].has(app.id);
-    return `<article class="app-card${checked?' is-selected':''}"><label for="app-${app.id}">${content}<input type="checkbox" id="app-${app.id}" data-app="${app.id}" aria-label="${escape(app.name)}"${checked?' checked':''}></label></article>`;
+    return `<article class="app-card${checked?' is-selected':''}"><label for="app-${app.id}">${content}<input type="checkbox" id="app-${app.id}" data-app="${app.id}" aria-label="${escape(app.name)}"${checked?' checked':''}></label>${detailButton}</article>`;
   }).join('');
   $('emptyState').hidden=list.length!==0;
   $('resultCount').textContent=list.length+' '+t('available');
@@ -182,8 +190,25 @@ function openSetup(trigger) {
   if(mobile() || !chosen().length)return;
   setupManager=state.platform==='windows'?'winget':'flatpak';dialogTrigger=trigger;populateDialog();$('setupDialog').showModal();
 }
-function resetFilters() {state.search='';state.category='all';$('searchInput').value='';renderCategories();renderCatalog();}
+function resetFilters() {state.search='';state.category='all';state.manager='all';state.sort='default';$('searchInput').value='';renderCategories();renderCatalog();}
 
+$('catalogManager').addEventListener('change',event=>{state.manager=event.target.value;renderCatalog();});
+$('catalogSort').addEventListener('change',event=>{state.sort=event.target.value;renderCatalog();});
+$('catalog').addEventListener('click',event=>{
+ const button=event.target.closest('[data-details]');if(!button)return;
+ const app=APPS.find(a=>a.id===button.dataset.details);if(!app)return;
+ detailsTrigger=button;$('detailName').textContent=app.name;$('detailDescription').textContent=app.description[state.locale];
+ $('detailPackages').replaceChildren(...packageDetails(app).map(row=>{
+  const div=document.createElement('div');div.className='detail-package';
+  const title=document.createElement('strong');title.textContent=PLATFORM_NAMES[row.platform]+' · '+MANAGER_NAMES[row.manager];
+  const code=document.createElement('code');code.textContent=row.id;
+  const link=document.createElement('a');link.href=row.source;link.target='_blank';link.rel='noopener noreferrer';link.textContent=t('detailSource')+' ↗';
+  div.append(title,code,link);return div;
+ }));
+ $('appDetails').showModal();
+});
+$('closeDetails').addEventListener('click',()=>$('appDetails').close());
+$('appDetails').addEventListener('close',()=>detailsTrigger?.focus());
 $('searchInput').addEventListener('input',event=>{state.search=event.target.value;renderCatalog();});
 $('categoryTabs').addEventListener('click',event=>{const button=event.target.closest('[data-category]');if(!button)return;state.category=button.dataset.category;renderCategories();renderCatalog();});
 $('catalog').addEventListener('change',event=>{if(event.target.matches('[data-app]'))toggleSelection(event.target.dataset.app,event.target.checked);});
@@ -257,7 +282,7 @@ $('languageButton').addEventListener('click',()=>{
 document.addEventListener('keydown',event=>{
   const editing=/^(INPUT|TEXTAREA|SELECT)$/.test(document.activeElement?.tagName);
   if((event.key==='/' && !editing)||((event.ctrlKey||event.metaKey)&&event.key.toLowerCase()==='k')){
-    if($('setupDialog').open)return;event.preventDefault();$('searchInput').focus();
+    if($('setupDialog').open||$('appDetails').open)return;event.preventDefault();$('searchInput').focus();
   }
   if(event.key==='Escape' && editing && document.activeElement===$('searchInput'))resetFilters();
 });
