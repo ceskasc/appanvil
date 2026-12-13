@@ -72,8 +72,12 @@ The setup dialog offers APT for Debian 13 when all selected apps have explicit v
 
 ## Alternative Windows package managers (initial rollout)
 
-Windows setup supports WinGet by default and offers Scoop (nine catalog apps) and Chocolatey CLI 2+ (four catalog apps) when every selected app is mapped. Sources are recorded in `data/windows-managers.mjs`. Scoop requires the existing official Main/Extras buckets; Chocolatey explicitly uses the Community Repository. Community installer scripts and their required permissions must be reviewed. AppAnvil does not bootstrap package managers, change execution policy, disable checksum verification or silently skip incompatible selections. Existing packages are checked by their selected manager. Native installations are not executed by browser tests.
+Windows setup supports WinGet by default and offers Scoop (26 catalog apps) and Chocolatey CLI 2+ (four catalog apps) when every selected app is mapped. Sources are recorded in `data/windows-managers.mjs`. Scoop requires the existing official Main/Extras buckets; Chocolatey explicitly uses the Community Repository. Community installer scripts and their required permissions must be reviewed. AppAnvil does not bootstrap package managers, change execution policy, disable checksum verification or silently skip incompatible selections. Existing packages are checked by their selected manager. Native installations are not executed by browser tests.
 
 ## Fedora, Arch Linux and Snap (initial rollout)
 
 DNF supports five Fedora catalog entries, Pacman supports four Arch Linux x86_64 entries and Snap supports three normal stable-channel entries. Official source URLs are recorded in `data/linux-managers.mjs`. Each manager is offered only when all selected apps are mapped. Pacman requires the user to fully update Arch before running the script; no separate database refresh or automatic system upgrade is performed. Snap classic/devmode packages are excluded. Native installations have not been tested by browser CI.
+
+## Catalog quality gate
+
+Every build runs `node scripts/audit-catalog.mjs`. It validates unique IDs, bilingual metadata, icon file SHA-256 hashes and byte lengths, mobile-store evidence, recorded desktop package mappings, alternate manager source URLs and catalog coverage. The report lists legacy desktop entries without separate package evidence; it does not claim to check upstream availability live. Scoop now supports 26 existing catalog applications, including Firefox, Brave, PowerShell, Krita, LibreOffice, OBS Studio and Zotero. New unique application entries still require verified package evidence and appropriately licensed artwork.
