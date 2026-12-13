@@ -1,0 +1,17 @@
+import {createHash} from 'node:crypto';
+import {readFile,writeFile,mkdir,copyFile,stat} from 'node:fs/promises';
+import {resolve,basename} from 'node:path';
+const root=resolve(import.meta.dirname,'..');
+const filename=process.platform==='win32'?'appanvil-desktop.exe':'appanvil-desktop';
+const source=resolve(root,'src-tauri/target/release',filename);
+if(!(await stat(source)).isFile())throw Error('Desktop binary missing');
+const out=resolve(root,'desktop-preview');
+await mkdir(out,{recursive:true});
+const target=resolve(out,filename);
+await copyFile(source,target);
+const bytes=await readFile(target);
+const sha=createHash('sha256').update(bytes).digest('hex');
+await writeFile(resolve(out,'SHA256SUMS.txt'),sha+'  '+basename(target)+'\n');
+await writeFile(resolve(out,'PREVIEW.txt'),'AppAnvil Desktop unsigned development preview.\nNot a stable release or signed installer. Native smoke tests pending.\nPlatform: '+process.platform+' / '+process.arch+'\nCommit: '+(process.env.GITHUB_SHA||'local build')+'\nSHA-256 detects transfer corruption; it is not a signature.\nSee https://github.com/ceskasc/appanvil/blob/main/desktop/README.md\n');
+await copyFile(resolve(root,'src-tauri/Cargo.lock'),resolve(out,'Cargo.lock'));
+console.log('Prepared unsigned development preview with SHA-256 checksum.');
