@@ -1,6 +1,6 @@
 # AppAnvil
 
-A minimal application catalog in the Ceskacan portfolio design system. All fonts and original app icons are hosted locally. The interface supports Turkish/English, light/dark themes, keyboard navigation, search, categories and saved desktop selections.
+AppAnvil is an open-source, cross-platform application catalog and reviewable setup-script generator for Windows, macOS and Linux, with official store links for Android and iOS. It aims to make repeatable workstation setup easier without hosting installers or executing commands on users' devices. All fonts and original app icons are hosted locally. The interface supports Turkish/English, light/dark themes, keyboard navigation, search, categories and saved desktop selections.
 
 ## Platforms
 
@@ -30,7 +30,7 @@ AppAnvil does not host, proxy, repackage or automatically execute third-party in
 
 ## Development and checks
 
-Node 22 or later is required for the build and test commands.
+Node 22.12 or later is required for the build and test commands.
 
 ```sh
 npm ci
@@ -44,3 +44,20 @@ The dev server uses loopback port 4173 (`PORT` can override it). `npm test` incl
 GitHub Actions validates the catalog, builds a public-only `dist/` directory and runs browser tests before publishing that artifact to GitHub Pages. Test dependencies and development files are excluded from the published site.
 
 No account or telemetry is used. Selection and display preferences are saved only in the current browser. External store pages open only after a visitor follows a link.
+
+## Live demo and community
+
+- [Use AppAnvil](https://ceskasc.github.io/appanvil/)
+- [Report a bug or propose a catalog change](https://github.com/ceskasc/appanvil/issues)
+- [Contributing guide](CONTRIBUTING.md)
+- [Security policy](SECURITY.md)
+- [MIT license](LICENSE) for original project software and documentation; [third-party notices](THIRD_PARTY.md) for fonts, logos, and other external materials.
+
+## Maintenance priorities
+
+- Keep package identifiers and official store links accurate as upstream catalogs change.
+- Add regression coverage for shell quoting, platform compatibility and partial installation failures.
+- Improve accessibility and localization based on reproducible reports.
+- Audit third-party icon permissions and replace assets where redistribution rights are unclear.
+
+The project does not collect telemetry, so no user counts or adoption metrics are claimed here. Contributions and reproducible bug reports are welcome.
