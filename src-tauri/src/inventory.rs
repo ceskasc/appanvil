@@ -14,7 +14,7 @@ impl Drop for ScanGuard {
     fn drop(&mut self) { SCANNING.store(false, Ordering::Release); }
 }
 
-fn run(path: PathBuf, args: &[&str]) -> Result<String, String> {
+pub(crate) fn run(path: PathBuf, args: &[&str]) -> Result<String, String> {
     let mut child = Command::new(path)
         .args(args)
         .env("LC_ALL", "C")
