@@ -1,0 +1,22 @@
+# Changelog
+
+## 3.0.0-rc.1 — release candidate (unreleased)
+
+### Added
+- Studio interface, platform-aware catalog explorer and 254 distinct catalog entries (157 Windows, 132 macOS, 122 Linux, 87 Android, 83 iOS mappings).
+- Nine desktop package managers for reviewable setup plans; eight workspace profiles.
+- Versioned workspace files, explicit-review workspace sharing and local rule-based suggestions in Turkish and English.
+- Source-run CLI, dry-run plans and static catalog API v1.
+- Experimental Tauri Desktop 0.1.0: local inventory, confirmed WinGet/Homebrew/Flatpak installations, package-level progress and session-only history, Flatpak/Homebrew update discovery, confirmed Flatpak updates.
+- Unsigned CI desktop preview artifacts with checksums and provenance.
+
+### Changed
+- Source provenance records, catalog integrity checks and cross-platform SVG line-ending normalization.
+- Browser, CLI and native operations have distinct permission boundaries.
+
+### Known limitations
+- Catalog manifest evidence does not guarantee current registry availability or successful installation.
+- Desktop needs real-device WebView, install/update and permission-prompt smoke tests, reproducible locked dependency builds, signing/notarization and installer packaging.
+- WinGet update discovery, Homebrew update execution, uninstall and persistent history are not implemented.
+- Workspace suggestions are rule-based, not an LLM. Link sharing is not a hosted community marketplace.
+- CLI is not published to npm. Third-party artwork permissions remain an ongoing audit.

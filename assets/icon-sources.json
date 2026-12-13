@@ -3410,5 +3410,709 @@
     "bytes": 269,
     "sha256": "5bd9b6aa5ca8e99478ed158b33af0957c3786506a2fedd565e243ce747e4bc93",
     "attribution": "Original generic terminal category icon, not a vendor logo. MIT."
+  },
+  {
+    "id": "okular",
+    "name": "Okular",
+    "file": "assets/apps/desktop-tool.svg",
+    "source": "original AppAnvil artwork",
+    "evidence": "assets/apps/desktop-tool.svg",
+    "publisher": "AppAnvil",
+    "verifiedAt": "2026-12-13",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 400,
+    "sha256": "c1a730a93e64aa5c76c5c1da4efa08e028f8182b304c6d429ff7674e18a17c0b",
+    "attribution": "Original generic desktop category icon, not a vendor logo. MIT."
+  },
+  {
+    "id": "gwenview",
+    "name": "Gwenview",
+    "file": "assets/apps/desktop-tool.svg",
+    "source": "original AppAnvil artwork",
+    "evidence": "assets/apps/desktop-tool.svg",
+    "publisher": "AppAnvil",
+    "verifiedAt": "2026-12-13",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 400,
+    "sha256": "c1a730a93e64aa5c76c5c1da4efa08e028f8182b304c6d429ff7674e18a17c0b",
+    "attribution": "Original generic desktop category icon, not a vendor logo. MIT."
+  },
+  {
+    "id": "dolphin",
+    "name": "Dolphin",
+    "file": "assets/apps/desktop-tool.svg",
+    "source": "original AppAnvil artwork",
+    "evidence": "assets/apps/desktop-tool.svg",
+    "publisher": "AppAnvil",
+    "verifiedAt": "2026-12-13",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 400,
+    "sha256": "c1a730a93e64aa5c76c5c1da4efa08e028f8182b304c6d429ff7674e18a17c0b",
+    "attribution": "Original generic desktop category icon, not a vendor logo. MIT."
+  },
+  {
+    "id": "kate",
+    "name": "Kate",
+    "file": "assets/apps/desktop-tool.svg",
+    "source": "original AppAnvil artwork",
+    "evidence": "assets/apps/desktop-tool.svg",
+    "publisher": "AppAnvil",
+    "verifiedAt": "2026-12-13",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 400,
+    "sha256": "c1a730a93e64aa5c76c5c1da4efa08e028f8182b304c6d429ff7674e18a17c0b",
+    "attribution": "Original generic desktop category icon, not a vendor logo. MIT."
+  },
+  {
+    "id": "kcalc",
+    "name": "KCalc",
+    "file": "assets/apps/desktop-tool.svg",
+    "source": "original AppAnvil artwork",
+    "evidence": "assets/apps/desktop-tool.svg",
+    "publisher": "AppAnvil",
+    "verifiedAt": "2026-12-13",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 400,
+    "sha256": "c1a730a93e64aa5c76c5c1da4efa08e028f8182b304c6d429ff7674e18a17c0b",
+    "attribution": "Original generic desktop category icon, not a vendor logo. MIT."
+  },
+  {
+    "id": "digikam",
+    "name": "digiKam",
+    "file": "assets/apps/desktop-tool.svg",
+    "source": "original AppAnvil artwork",
+    "evidence": "assets/apps/desktop-tool.svg",
+    "publisher": "AppAnvil",
+    "verifiedAt": "2026-12-13",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 400,
+    "sha256": "c1a730a93e64aa5c76c5c1da4efa08e028f8182b304c6d429ff7674e18a17c0b",
+    "attribution": "Original generic desktop category icon, not a vendor logo. MIT."
+  },
+  {
+    "id": "kolourpaint",
+    "name": "KolourPaint",
+    "file": "assets/apps/desktop-tool.svg",
+    "source": "original AppAnvil artwork",
+    "evidence": "assets/apps/desktop-tool.svg",
+    "publisher": "AppAnvil",
+    "verifiedAt": "2026-12-13",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 400,
+    "sha256": "c1a730a93e64aa5c76c5c1da4efa08e028f8182b304c6d429ff7674e18a17c0b",
+    "attribution": "Original generic desktop category icon, not a vendor logo. MIT."
+  },
+  {
+    "id": "kdevelop",
+    "name": "KDevelop",
+    "file": "assets/apps/desktop-tool.svg",
+    "source": "original AppAnvil artwork",
+    "evidence": "assets/apps/desktop-tool.svg",
+    "publisher": "AppAnvil",
+    "verifiedAt": "2026-12-13",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 400,
+    "sha256": "c1a730a93e64aa5c76c5c1da4efa08e028f8182b304c6d429ff7674e18a17c0b",
+    "attribution": "Original generic desktop category icon, not a vendor logo. MIT."
+  },
+  {
+    "id": "kstars",
+    "name": "KStars",
+    "file": "assets/apps/desktop-tool.svg",
+    "source": "original AppAnvil artwork",
+    "evidence": "assets/apps/desktop-tool.svg",
+    "publisher": "AppAnvil",
+    "verifiedAt": "2026-12-13",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 400,
+    "sha256": "c1a730a93e64aa5c76c5c1da4efa08e028f8182b304c6d429ff7674e18a17c0b",
+    "attribution": "Original generic desktop category icon, not a vendor logo. MIT."
+  },
+  {
+    "id": "gnome-boxes",
+    "name": "GNOME Boxes",
+    "file": "assets/apps/desktop-tool.svg",
+    "source": "original AppAnvil artwork",
+    "evidence": "assets/apps/desktop-tool.svg",
+    "publisher": "AppAnvil",
+    "verifiedAt": "2026-12-13",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 400,
+    "sha256": "c1a730a93e64aa5c76c5c1da4efa08e028f8182b304c6d429ff7674e18a17c0b",
+    "attribution": "Original generic desktop category icon, not a vendor logo. MIT."
+  },
+  {
+    "id": "gnome-calculator",
+    "name": "GNOME Calculator",
+    "file": "assets/apps/desktop-tool.svg",
+    "source": "original AppAnvil artwork",
+    "evidence": "assets/apps/desktop-tool.svg",
+    "publisher": "AppAnvil",
+    "verifiedAt": "2026-12-13",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 400,
+    "sha256": "c1a730a93e64aa5c76c5c1da4efa08e028f8182b304c6d429ff7674e18a17c0b",
+    "attribution": "Original generic desktop category icon, not a vendor logo. MIT."
+  },
+  {
+    "id": "gnome-text-editor",
+    "name": "GNOME Text Editor",
+    "file": "assets/apps/desktop-tool.svg",
+    "source": "original AppAnvil artwork",
+    "evidence": "assets/apps/desktop-tool.svg",
+    "publisher": "AppAnvil",
+    "verifiedAt": "2026-12-13",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 400,
+    "sha256": "c1a730a93e64aa5c76c5c1da4efa08e028f8182b304c6d429ff7674e18a17c0b",
+    "attribution": "Original generic desktop category icon, not a vendor logo. MIT."
+  },
+  {
+    "id": "gnome-maps",
+    "name": "GNOME Maps",
+    "file": "assets/apps/desktop-tool.svg",
+    "source": "original AppAnvil artwork",
+    "evidence": "assets/apps/desktop-tool.svg",
+    "publisher": "AppAnvil",
+    "verifiedAt": "2026-12-13",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 400,
+    "sha256": "c1a730a93e64aa5c76c5c1da4efa08e028f8182b304c6d429ff7674e18a17c0b",
+    "attribution": "Original generic desktop category icon, not a vendor logo. MIT."
+  },
+  {
+    "id": "gnome-calendar",
+    "name": "GNOME Calendar",
+    "file": "assets/apps/desktop-tool.svg",
+    "source": "original AppAnvil artwork",
+    "evidence": "assets/apps/desktop-tool.svg",
+    "publisher": "AppAnvil",
+    "verifiedAt": "2026-12-13",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 400,
+    "sha256": "c1a730a93e64aa5c76c5c1da4efa08e028f8182b304c6d429ff7674e18a17c0b",
+    "attribution": "Original generic desktop category icon, not a vendor logo. MIT."
+  },
+  {
+    "id": "gnome-weather",
+    "name": "GNOME Weather",
+    "file": "assets/apps/desktop-tool.svg",
+    "source": "original AppAnvil artwork",
+    "evidence": "assets/apps/desktop-tool.svg",
+    "publisher": "AppAnvil",
+    "verifiedAt": "2026-12-13",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 400,
+    "sha256": "c1a730a93e64aa5c76c5c1da4efa08e028f8182b304c6d429ff7674e18a17c0b",
+    "attribution": "Original generic desktop category icon, not a vendor logo. MIT."
+  },
+  {
+    "id": "gnome-clocks",
+    "name": "GNOME Clocks",
+    "file": "assets/apps/desktop-tool.svg",
+    "source": "original AppAnvil artwork",
+    "evidence": "assets/apps/desktop-tool.svg",
+    "publisher": "AppAnvil",
+    "verifiedAt": "2026-12-13",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 400,
+    "sha256": "c1a730a93e64aa5c76c5c1da4efa08e028f8182b304c6d429ff7674e18a17c0b",
+    "attribution": "Original generic desktop category icon, not a vendor logo. MIT."
+  },
+  {
+    "id": "gnome-connections",
+    "name": "GNOME Connections",
+    "file": "assets/apps/desktop-tool.svg",
+    "source": "original AppAnvil artwork",
+    "evidence": "assets/apps/desktop-tool.svg",
+    "publisher": "AppAnvil",
+    "verifiedAt": "2026-12-13",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 400,
+    "sha256": "c1a730a93e64aa5c76c5c1da4efa08e028f8182b304c6d429ff7674e18a17c0b",
+    "attribution": "Original generic desktop category icon, not a vendor logo. MIT."
+  },
+  {
+    "id": "gnome-characters",
+    "name": "GNOME Characters",
+    "file": "assets/apps/desktop-tool.svg",
+    "source": "original AppAnvil artwork",
+    "evidence": "assets/apps/desktop-tool.svg",
+    "publisher": "AppAnvil",
+    "verifiedAt": "2026-12-13",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 400,
+    "sha256": "c1a730a93e64aa5c76c5c1da4efa08e028f8182b304c6d429ff7674e18a17c0b",
+    "attribution": "Original generic desktop category icon, not a vendor logo. MIT."
+  },
+  {
+    "id": "gnome-logs",
+    "name": "GNOME Logs",
+    "file": "assets/apps/desktop-tool.svg",
+    "source": "original AppAnvil artwork",
+    "evidence": "assets/apps/desktop-tool.svg",
+    "publisher": "AppAnvil",
+    "verifiedAt": "2026-12-13",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 400,
+    "sha256": "c1a730a93e64aa5c76c5c1da4efa08e028f8182b304c6d429ff7674e18a17c0b",
+    "attribution": "Original generic desktop category icon, not a vendor logo. MIT."
+  },
+  {
+    "id": "gnome-font-viewer",
+    "name": "GNOME Fonts",
+    "file": "assets/apps/desktop-tool.svg",
+    "source": "original AppAnvil artwork",
+    "evidence": "assets/apps/desktop-tool.svg",
+    "publisher": "AppAnvil",
+    "verifiedAt": "2026-12-13",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 400,
+    "sha256": "c1a730a93e64aa5c76c5c1da4efa08e028f8182b304c6d429ff7674e18a17c0b",
+    "attribution": "Original generic desktop category icon, not a vendor logo. MIT."
+  },
+  {
+    "id": "gnome-sound-recorder",
+    "name": "GNOME Sound Recorder",
+    "file": "assets/apps/desktop-tool.svg",
+    "source": "original AppAnvil artwork",
+    "evidence": "assets/apps/desktop-tool.svg",
+    "publisher": "AppAnvil",
+    "verifiedAt": "2026-12-13",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 400,
+    "sha256": "c1a730a93e64aa5c76c5c1da4efa08e028f8182b304c6d429ff7674e18a17c0b",
+    "attribution": "Original generic desktop category icon, not a vendor logo. MIT."
+  },
+  {
+    "id": "gnome-builder",
+    "name": "GNOME Builder",
+    "file": "assets/apps/desktop-tool.svg",
+    "source": "original AppAnvil artwork",
+    "evidence": "assets/apps/desktop-tool.svg",
+    "publisher": "AppAnvil",
+    "verifiedAt": "2026-12-13",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 400,
+    "sha256": "c1a730a93e64aa5c76c5c1da4efa08e028f8182b304c6d429ff7674e18a17c0b",
+    "attribution": "Original generic desktop category icon, not a vendor logo. MIT."
+  },
+  {
+    "id": "gnome-snapshot",
+    "name": "Snapshot",
+    "file": "assets/apps/desktop-tool.svg",
+    "source": "original AppAnvil artwork",
+    "evidence": "assets/apps/desktop-tool.svg",
+    "publisher": "AppAnvil",
+    "verifiedAt": "2026-12-13",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 400,
+    "sha256": "c1a730a93e64aa5c76c5c1da4efa08e028f8182b304c6d429ff7674e18a17c0b",
+    "attribution": "Original generic desktop category icon, not a vendor logo. MIT."
+  },
+  {
+    "id": "gnome-decibels",
+    "name": "Decibels",
+    "file": "assets/apps/desktop-tool.svg",
+    "source": "original AppAnvil artwork",
+    "evidence": "assets/apps/desktop-tool.svg",
+    "publisher": "AppAnvil",
+    "verifiedAt": "2026-12-13",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 400,
+    "sha256": "c1a730a93e64aa5c76c5c1da4efa08e028f8182b304c6d429ff7674e18a17c0b",
+    "attribution": "Original generic desktop category icon, not a vendor logo. MIT."
+  },
+  {
+    "id": "gnome-papers",
+    "name": "Papers",
+    "file": "assets/apps/desktop-tool.svg",
+    "source": "original AppAnvil artwork",
+    "evidence": "assets/apps/desktop-tool.svg",
+    "publisher": "AppAnvil",
+    "verifiedAt": "2026-12-13",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 400,
+    "sha256": "c1a730a93e64aa5c76c5c1da4efa08e028f8182b304c6d429ff7674e18a17c0b",
+    "attribution": "Original generic desktop category icon, not a vendor logo. MIT."
+  },
+  {
+    "id": "gnome-totem",
+    "name": "GNOME Videos",
+    "file": "assets/apps/desktop-tool.svg",
+    "source": "original AppAnvil artwork",
+    "evidence": "assets/apps/desktop-tool.svg",
+    "publisher": "AppAnvil",
+    "verifiedAt": "2026-12-13",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 400,
+    "sha256": "c1a730a93e64aa5c76c5c1da4efa08e028f8182b304c6d429ff7674e18a17c0b",
+    "attribution": "Original generic desktop category icon, not a vendor logo. MIT."
+  },
+  {
+    "id": "gnome-music",
+    "name": "GNOME Music",
+    "file": "assets/apps/desktop-tool.svg",
+    "source": "original AppAnvil artwork",
+    "evidence": "assets/apps/desktop-tool.svg",
+    "publisher": "AppAnvil",
+    "verifiedAt": "2026-12-13",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 400,
+    "sha256": "c1a730a93e64aa5c76c5c1da4efa08e028f8182b304c6d429ff7674e18a17c0b",
+    "attribution": "Original generic desktop category icon, not a vendor logo. MIT."
+  },
+  {
+    "id": "gnome-fractal",
+    "name": "Fractal",
+    "file": "assets/apps/desktop-tool.svg",
+    "source": "original AppAnvil artwork",
+    "evidence": "assets/apps/desktop-tool.svg",
+    "publisher": "AppAnvil",
+    "verifiedAt": "2026-12-13",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 400,
+    "sha256": "c1a730a93e64aa5c76c5c1da4efa08e028f8182b304c6d429ff7674e18a17c0b",
+    "attribution": "Original generic desktop category icon, not a vendor logo. MIT."
+  },
+  {
+    "id": "kcharselect",
+    "name": "KCharSelect",
+    "file": "assets/apps/desktop-tool.svg",
+    "source": "original AppAnvil artwork",
+    "evidence": "assets/apps/desktop-tool.svg",
+    "publisher": "AppAnvil",
+    "verifiedAt": "2026-12-13",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 400,
+    "sha256": "c1a730a93e64aa5c76c5c1da4efa08e028f8182b304c6d429ff7674e18a17c0b",
+    "attribution": "Original generic desktop category icon, not a vendor logo. MIT."
+  },
+  {
+    "id": "kcolorchooser",
+    "name": "KColorChooser",
+    "file": "assets/apps/desktop-tool.svg",
+    "source": "original AppAnvil artwork",
+    "evidence": "assets/apps/desktop-tool.svg",
+    "publisher": "AppAnvil",
+    "verifiedAt": "2026-12-13",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 400,
+    "sha256": "c1a730a93e64aa5c76c5c1da4efa08e028f8182b304c6d429ff7674e18a17c0b",
+    "attribution": "Original generic desktop category icon, not a vendor logo. MIT."
+  },
+  {
+    "id": "kgeography",
+    "name": "KGeography",
+    "file": "assets/apps/desktop-tool.svg",
+    "source": "original AppAnvil artwork",
+    "evidence": "assets/apps/desktop-tool.svg",
+    "publisher": "AppAnvil",
+    "verifiedAt": "2026-12-13",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 400,
+    "sha256": "c1a730a93e64aa5c76c5c1da4efa08e028f8182b304c6d429ff7674e18a17c0b",
+    "attribution": "Original generic desktop category icon, not a vendor logo. MIT."
+  },
+  {
+    "id": "kbruch",
+    "name": "KBruch",
+    "file": "assets/apps/desktop-tool.svg",
+    "source": "original AppAnvil artwork",
+    "evidence": "assets/apps/desktop-tool.svg",
+    "publisher": "AppAnvil",
+    "verifiedAt": "2026-12-13",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 400,
+    "sha256": "c1a730a93e64aa5c76c5c1da4efa08e028f8182b304c6d429ff7674e18a17c0b",
+    "attribution": "Original generic desktop category icon, not a vendor logo. MIT."
+  },
+  {
+    "id": "kiten",
+    "name": "Kiten",
+    "file": "assets/apps/desktop-tool.svg",
+    "source": "original AppAnvil artwork",
+    "evidence": "assets/apps/desktop-tool.svg",
+    "publisher": "AppAnvil",
+    "verifiedAt": "2026-12-13",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 400,
+    "sha256": "c1a730a93e64aa5c76c5c1da4efa08e028f8182b304c6d429ff7674e18a17c0b",
+    "attribution": "Original generic desktop category icon, not a vendor logo. MIT."
+  },
+  {
+    "id": "ktouch",
+    "name": "KTouch",
+    "file": "assets/apps/desktop-tool.svg",
+    "source": "original AppAnvil artwork",
+    "evidence": "assets/apps/desktop-tool.svg",
+    "publisher": "AppAnvil",
+    "verifiedAt": "2026-12-13",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 400,
+    "sha256": "c1a730a93e64aa5c76c5c1da4efa08e028f8182b304c6d429ff7674e18a17c0b",
+    "attribution": "Original generic desktop category icon, not a vendor logo. MIT."
+  },
+  {
+    "id": "kalzium",
+    "name": "Kalzium",
+    "file": "assets/apps/desktop-tool.svg",
+    "source": "original AppAnvil artwork",
+    "evidence": "assets/apps/desktop-tool.svg",
+    "publisher": "AppAnvil",
+    "verifiedAt": "2026-12-13",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 400,
+    "sha256": "c1a730a93e64aa5c76c5c1da4efa08e028f8182b304c6d429ff7674e18a17c0b",
+    "attribution": "Original generic desktop category icon, not a vendor logo. MIT."
+  },
+  {
+    "id": "kmahjongg",
+    "name": "KMahjongg",
+    "file": "assets/apps/desktop-tool.svg",
+    "source": "original AppAnvil artwork",
+    "evidence": "assets/apps/desktop-tool.svg",
+    "publisher": "AppAnvil",
+    "verifiedAt": "2026-12-13",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 400,
+    "sha256": "c1a730a93e64aa5c76c5c1da4efa08e028f8182b304c6d429ff7674e18a17c0b",
+    "attribution": "Original generic desktop category icon, not a vendor logo. MIT."
+  },
+  {
+    "id": "kpat",
+    "name": "KPatience",
+    "file": "assets/apps/desktop-tool.svg",
+    "source": "original AppAnvil artwork",
+    "evidence": "assets/apps/desktop-tool.svg",
+    "publisher": "AppAnvil",
+    "verifiedAt": "2026-12-13",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 400,
+    "sha256": "c1a730a93e64aa5c76c5c1da4efa08e028f8182b304c6d429ff7674e18a17c0b",
+    "attribution": "Original generic desktop category icon, not a vendor logo. MIT."
+  },
+  {
+    "id": "ksudoku",
+    "name": "KSudoku",
+    "file": "assets/apps/desktop-tool.svg",
+    "source": "original AppAnvil artwork",
+    "evidence": "assets/apps/desktop-tool.svg",
+    "publisher": "AppAnvil",
+    "verifiedAt": "2026-12-13",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 400,
+    "sha256": "c1a730a93e64aa5c76c5c1da4efa08e028f8182b304c6d429ff7674e18a17c0b",
+    "attribution": "Original generic desktop category icon, not a vendor logo. MIT."
+  },
+  {
+    "id": "kmines",
+    "name": "KMines",
+    "file": "assets/apps/desktop-tool.svg",
+    "source": "original AppAnvil artwork",
+    "evidence": "assets/apps/desktop-tool.svg",
+    "publisher": "AppAnvil",
+    "verifiedAt": "2026-12-13",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 400,
+    "sha256": "c1a730a93e64aa5c76c5c1da4efa08e028f8182b304c6d429ff7674e18a17c0b",
+    "attribution": "Original generic desktop category icon, not a vendor logo. MIT."
+  },
+  {
+    "id": "kblocks",
+    "name": "KBlocks",
+    "file": "assets/apps/desktop-tool.svg",
+    "source": "original AppAnvil artwork",
+    "evidence": "assets/apps/desktop-tool.svg",
+    "publisher": "AppAnvil",
+    "verifiedAt": "2026-12-13",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 400,
+    "sha256": "c1a730a93e64aa5c76c5c1da4efa08e028f8182b304c6d429ff7674e18a17c0b",
+    "attribution": "Original generic desktop category icon, not a vendor logo. MIT."
+  },
+  {
+    "id": "kolf",
+    "name": "Kolf",
+    "file": "assets/apps/desktop-tool.svg",
+    "source": "original AppAnvil artwork",
+    "evidence": "assets/apps/desktop-tool.svg",
+    "publisher": "AppAnvil",
+    "verifiedAt": "2026-12-13",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 400,
+    "sha256": "c1a730a93e64aa5c76c5c1da4efa08e028f8182b304c6d429ff7674e18a17c0b",
+    "attribution": "Original generic desktop category icon, not a vendor logo. MIT."
+  },
+  {
+    "id": "kshisen",
+    "name": "KShisen",
+    "file": "assets/apps/desktop-tool.svg",
+    "source": "original AppAnvil artwork",
+    "evidence": "assets/apps/desktop-tool.svg",
+    "publisher": "AppAnvil",
+    "verifiedAt": "2026-12-13",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 400,
+    "sha256": "c1a730a93e64aa5c76c5c1da4efa08e028f8182b304c6d429ff7674e18a17c0b",
+    "attribution": "Original generic desktop category icon, not a vendor logo. MIT."
+  },
+  {
+    "id": "kigo",
+    "name": "Kigo",
+    "file": "assets/apps/desktop-tool.svg",
+    "source": "original AppAnvil artwork",
+    "evidence": "assets/apps/desktop-tool.svg",
+    "publisher": "AppAnvil",
+    "verifiedAt": "2026-12-13",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 400,
+    "sha256": "c1a730a93e64aa5c76c5c1da4efa08e028f8182b304c6d429ff7674e18a17c0b",
+    "attribution": "Original generic desktop category icon, not a vendor logo. MIT."
+  },
+  {
+    "id": "kfourinline",
+    "name": "KFourInLine",
+    "file": "assets/apps/desktop-tool.svg",
+    "source": "original AppAnvil artwork",
+    "evidence": "assets/apps/desktop-tool.svg",
+    "publisher": "AppAnvil",
+    "verifiedAt": "2026-12-13",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 400,
+    "sha256": "c1a730a93e64aa5c76c5c1da4efa08e028f8182b304c6d429ff7674e18a17c0b",
+    "attribution": "Original generic desktop category icon, not a vendor logo. MIT."
   }
 ]

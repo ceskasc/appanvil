@@ -15,7 +15,8 @@ export const APPS = [
       "id": "google-chrome"
     },
     "android": "https://play.google.com/store/apps/details?id=com.android.chrome",
-    "ios": "https://apps.apple.com/us/app/google-chrome/id535886823"
+    "ios": "https://apps.apple.com/us/app/google-chrome/id535886823",
+    "linux": "com.google.Chrome"
   },
   {
     "id": "firefox",
@@ -145,7 +146,8 @@ export const APPS = [
       "id": "anydesk"
     },
     "android": "https://play.google.com/store/apps/details?id=com.anydesk.anydeskandroid",
-    "ios": "https://apps.apple.com/us/app/anydesk-remote-desktop/id1176131273"
+    "ios": "https://apps.apple.com/us/app/anydesk-remote-desktop/id1176131273",
+    "linux": "com.anydesk.Anydesk"
   },
   {
     "id": "vlc",
@@ -3161,5 +3163,489 @@ export const APPS = [
       "kind": "formula",
       "id": "age"
     }
+  },
+  {
+    "id": "okular",
+    "name": "Okular",
+    "category": "productivity",
+    "description": {
+      "tr": "PDF ve belge görüntüleyici",
+      "en": "PDF and document viewer"
+    },
+    "icon": "assets/apps/desktop-tool.svg",
+    "linux": "org.kde.okular"
+  },
+  {
+    "id": "gwenview",
+    "name": "Gwenview",
+    "category": "media",
+    "description": {
+      "tr": "Fotoğraf görüntüleyici",
+      "en": "Image viewer"
+    },
+    "icon": "assets/apps/desktop-tool.svg",
+    "linux": "org.kde.gwenview"
+  },
+  {
+    "id": "dolphin",
+    "name": "Dolphin",
+    "category": "utilities",
+    "description": {
+      "tr": "Dosya yöneticisi",
+      "en": "File manager"
+    },
+    "icon": "assets/apps/desktop-tool.svg",
+    "linux": "org.kde.dolphin"
+  },
+  {
+    "id": "kate",
+    "name": "Kate",
+    "category": "developer",
+    "description": {
+      "tr": "Gelişmiş metin editörü",
+      "en": "Advanced text editor"
+    },
+    "icon": "assets/apps/desktop-tool.svg",
+    "linux": "org.kde.kate"
+  },
+  {
+    "id": "kcalc",
+    "name": "KCalc",
+    "category": "utilities",
+    "description": {
+      "tr": "Bilimsel hesap makinesi",
+      "en": "Scientific calculator"
+    },
+    "icon": "assets/apps/desktop-tool.svg",
+    "linux": "org.kde.kcalc"
+  },
+  {
+    "id": "digikam",
+    "name": "digiKam",
+    "category": "media",
+    "description": {
+      "tr": "Fotoğraf arşivi yönetimi",
+      "en": "Photo library management"
+    },
+    "icon": "assets/apps/desktop-tool.svg",
+    "linux": "org.kde.digikam"
+  },
+  {
+    "id": "kolourpaint",
+    "name": "KolourPaint",
+    "category": "design",
+    "description": {
+      "tr": "Basit çizim ve resim düzenleme",
+      "en": "Simple painting and image editing"
+    },
+    "icon": "assets/apps/desktop-tool.svg",
+    "linux": "org.kde.kolourpaint"
+  },
+  {
+    "id": "kdevelop",
+    "name": "KDevelop",
+    "category": "developer",
+    "description": {
+      "tr": "Bütünleşik geliştirme ortamı",
+      "en": "Integrated development environment"
+    },
+    "icon": "assets/apps/desktop-tool.svg",
+    "linux": "org.kde.kdevelop"
+  },
+  {
+    "id": "kstars",
+    "name": "KStars",
+    "category": "education",
+    "description": {
+      "tr": "Astronomi ve gökyüzü gözlemi",
+      "en": "Astronomy and sky observation"
+    },
+    "icon": "assets/apps/desktop-tool.svg",
+    "linux": "org.kde.kstars"
+  },
+  {
+    "id": "gnome-boxes",
+    "name": "GNOME Boxes",
+    "category": "utilities",
+    "description": {
+      "tr": "Sanal makine yönetimi",
+      "en": "Virtual machine management"
+    },
+    "icon": "assets/apps/desktop-tool.svg",
+    "linux": "org.gnome.Boxes"
+  },
+  {
+    "id": "gnome-calculator",
+    "name": "GNOME Calculator",
+    "category": "utilities",
+    "description": {
+      "tr": "Hesap makinesi",
+      "en": "Calculator"
+    },
+    "icon": "assets/apps/desktop-tool.svg",
+    "linux": "org.gnome.Calculator"
+  },
+  {
+    "id": "gnome-text-editor",
+    "name": "GNOME Text Editor",
+    "category": "productivity",
+    "description": {
+      "tr": "Düz metin düzenleme",
+      "en": "Plain text editing"
+    },
+    "icon": "assets/apps/desktop-tool.svg",
+    "linux": "org.gnome.TextEditor"
+  },
+  {
+    "id": "gnome-maps",
+    "name": "GNOME Maps",
+    "category": "internet",
+    "description": {
+      "tr": "Harita ve konum keşfi",
+      "en": "Maps and place exploration"
+    },
+    "icon": "assets/apps/desktop-tool.svg",
+    "linux": "org.gnome.Maps"
+  },
+  {
+    "id": "gnome-calendar",
+    "name": "GNOME Calendar",
+    "category": "productivity",
+    "description": {
+      "tr": "Takvim yönetimi",
+      "en": "Calendar management"
+    },
+    "icon": "assets/apps/desktop-tool.svg",
+    "linux": "org.gnome.Calendar"
+  },
+  {
+    "id": "gnome-weather",
+    "name": "GNOME Weather",
+    "category": "utilities",
+    "description": {
+      "tr": "Hava durumu bilgileri",
+      "en": "Weather information"
+    },
+    "icon": "assets/apps/desktop-tool.svg",
+    "linux": "org.gnome.Weather"
+  },
+  {
+    "id": "gnome-clocks",
+    "name": "GNOME Clocks",
+    "category": "utilities",
+    "description": {
+      "tr": "Saat, alarm ve zamanlayıcı",
+      "en": "Clocks, alarms and timers"
+    },
+    "icon": "assets/apps/desktop-tool.svg",
+    "linux": "org.gnome.clocks"
+  },
+  {
+    "id": "gnome-connections",
+    "name": "GNOME Connections",
+    "category": "utilities",
+    "description": {
+      "tr": "Uzak masaüstü bağlantıları",
+      "en": "Remote desktop connections"
+    },
+    "icon": "assets/apps/desktop-tool.svg",
+    "linux": "org.gnome.Connections"
+  },
+  {
+    "id": "gnome-characters",
+    "name": "GNOME Characters",
+    "category": "utilities",
+    "description": {
+      "tr": "Unicode karakter keşfi",
+      "en": "Unicode character browser"
+    },
+    "icon": "assets/apps/desktop-tool.svg",
+    "linux": "org.gnome.Characters"
+  },
+  {
+    "id": "gnome-logs",
+    "name": "GNOME Logs",
+    "category": "utilities",
+    "description": {
+      "tr": "Sistem günlüklerini görüntüleme",
+      "en": "System log viewer"
+    },
+    "icon": "assets/apps/desktop-tool.svg",
+    "linux": "org.gnome.Logs"
+  },
+  {
+    "id": "gnome-font-viewer",
+    "name": "GNOME Fonts",
+    "category": "design",
+    "description": {
+      "tr": "Yazı tipi önizleme",
+      "en": "Font preview"
+    },
+    "icon": "assets/apps/desktop-tool.svg",
+    "linux": "org.gnome.font-viewer"
+  },
+  {
+    "id": "gnome-sound-recorder",
+    "name": "GNOME Sound Recorder",
+    "category": "media",
+    "description": {
+      "tr": "Ses kaydı",
+      "en": "Audio recording"
+    },
+    "icon": "assets/apps/desktop-tool.svg",
+    "linux": "org.gnome.SoundRecorder"
+  },
+  {
+    "id": "gnome-builder",
+    "name": "GNOME Builder",
+    "category": "developer",
+    "description": {
+      "tr": "GNOME uygulama geliştirme",
+      "en": "GNOME application development IDE"
+    },
+    "icon": "assets/apps/desktop-tool.svg",
+    "linux": "org.gnome.Builder"
+  },
+  {
+    "id": "gnome-snapshot",
+    "name": "Snapshot",
+    "category": "media",
+    "description": {
+      "tr": "Kamera uygulaması",
+      "en": "Camera application"
+    },
+    "icon": "assets/apps/desktop-tool.svg",
+    "linux": "org.gnome.Snapshot"
+  },
+  {
+    "id": "gnome-decibels",
+    "name": "Decibels",
+    "category": "media",
+    "description": {
+      "tr": "Ses dosyası oynatma",
+      "en": "Audio file playback"
+    },
+    "icon": "assets/apps/desktop-tool.svg",
+    "linux": "org.gnome.Decibels"
+  },
+  {
+    "id": "gnome-papers",
+    "name": "Papers",
+    "category": "productivity",
+    "description": {
+      "tr": "Belge görüntüleyici",
+      "en": "Document viewer"
+    },
+    "icon": "assets/apps/desktop-tool.svg",
+    "linux": "org.gnome.Papers"
+  },
+  {
+    "id": "gnome-totem",
+    "name": "GNOME Videos",
+    "category": "media",
+    "description": {
+      "tr": "Video oynatıcı",
+      "en": "Video player"
+    },
+    "icon": "assets/apps/desktop-tool.svg",
+    "linux": "org.gnome.Totem"
+  },
+  {
+    "id": "gnome-music",
+    "name": "GNOME Music",
+    "category": "media",
+    "description": {
+      "tr": "Müzik arşivi ve oynatıcı",
+      "en": "Music library and player"
+    },
+    "icon": "assets/apps/desktop-tool.svg",
+    "linux": "org.gnome.Music"
+  },
+  {
+    "id": "gnome-fractal",
+    "name": "Fractal",
+    "category": "communication",
+    "description": {
+      "tr": "Matrix mesajlaşma istemcisi",
+      "en": "Matrix messaging client"
+    },
+    "icon": "assets/apps/desktop-tool.svg",
+    "linux": "org.gnome.Fractal"
+  },
+  {
+    "id": "kcharselect",
+    "name": "KCharSelect",
+    "category": "utilities",
+    "description": {
+      "tr": "Karakter seçme aracı",
+      "en": "Character selection utility"
+    },
+    "icon": "assets/apps/desktop-tool.svg",
+    "linux": "org.kde.kcharselect"
+  },
+  {
+    "id": "kcolorchooser",
+    "name": "KColorChooser",
+    "category": "design",
+    "description": {
+      "tr": "Renk seçme aracı",
+      "en": "Color selection utility"
+    },
+    "icon": "assets/apps/desktop-tool.svg",
+    "linux": "org.kde.kcolorchooser"
+  },
+  {
+    "id": "kgeography",
+    "name": "KGeography",
+    "category": "education",
+    "description": {
+      "tr": "Coğrafya öğrenme",
+      "en": "Geography learning"
+    },
+    "icon": "assets/apps/desktop-tool.svg",
+    "linux": "org.kde.kgeography"
+  },
+  {
+    "id": "kbruch",
+    "name": "KBruch",
+    "category": "education",
+    "description": {
+      "tr": "Kesirlerle matematik alıştırmaları",
+      "en": "Fraction arithmetic practice"
+    },
+    "icon": "assets/apps/desktop-tool.svg",
+    "linux": "org.kde.kbruch"
+  },
+  {
+    "id": "kiten",
+    "name": "Kiten",
+    "category": "education",
+    "description": {
+      "tr": "Japonca sözlük ve öğrenme",
+      "en": "Japanese dictionary and learning"
+    },
+    "icon": "assets/apps/desktop-tool.svg",
+    "linux": "org.kde.kiten"
+  },
+  {
+    "id": "ktouch",
+    "name": "KTouch",
+    "category": "education",
+    "description": {
+      "tr": "Klavye yazma eğitimi",
+      "en": "Touch typing practice"
+    },
+    "icon": "assets/apps/desktop-tool.svg",
+    "linux": "org.kde.ktouch"
+  },
+  {
+    "id": "kalzium",
+    "name": "Kalzium",
+    "category": "education",
+    "description": {
+      "tr": "Periyodik tablo ve kimya",
+      "en": "Periodic table and chemistry"
+    },
+    "icon": "assets/apps/desktop-tool.svg",
+    "linux": "org.kde.kalzium"
+  },
+  {
+    "id": "kmahjongg",
+    "name": "KMahjongg",
+    "category": "gaming",
+    "description": {
+      "tr": "Mahjong taş eşleştirme",
+      "en": "Mahjong tile matching"
+    },
+    "icon": "assets/apps/desktop-tool.svg",
+    "linux": "org.kde.kmahjongg"
+  },
+  {
+    "id": "kpat",
+    "name": "KPatience",
+    "category": "gaming",
+    "description": {
+      "tr": "Tek kişilik kart oyunları",
+      "en": "Solitaire card games"
+    },
+    "icon": "assets/apps/desktop-tool.svg",
+    "linux": "org.kde.kpat"
+  },
+  {
+    "id": "ksudoku",
+    "name": "KSudoku",
+    "category": "gaming",
+    "description": {
+      "tr": "Sudoku bulmacaları",
+      "en": "Sudoku puzzles"
+    },
+    "icon": "assets/apps/desktop-tool.svg",
+    "linux": "org.kde.ksudoku"
+  },
+  {
+    "id": "kmines",
+    "name": "KMines",
+    "category": "gaming",
+    "description": {
+      "tr": "Mayın tarlası oyunu",
+      "en": "Minesweeper game"
+    },
+    "icon": "assets/apps/desktop-tool.svg",
+    "linux": "org.kde.kmines"
+  },
+  {
+    "id": "kblocks",
+    "name": "KBlocks",
+    "category": "gaming",
+    "description": {
+      "tr": "Düşen blok bulmacası",
+      "en": "Falling block puzzle"
+    },
+    "icon": "assets/apps/desktop-tool.svg",
+    "linux": "org.kde.kblocks"
+  },
+  {
+    "id": "kolf",
+    "name": "Kolf",
+    "category": "gaming",
+    "description": {
+      "tr": "Minyatür golf oyunu",
+      "en": "Miniature golf game"
+    },
+    "icon": "assets/apps/desktop-tool.svg",
+    "linux": "org.kde.kolf"
+  },
+  {
+    "id": "kshisen",
+    "name": "KShisen",
+    "category": "gaming",
+    "description": {
+      "tr": "Taş eşleştirme bulmacası",
+      "en": "Tile matching puzzle"
+    },
+    "icon": "assets/apps/desktop-tool.svg",
+    "linux": "org.kde.kshisen"
+  },
+  {
+    "id": "kigo",
+    "name": "Kigo",
+    "category": "gaming",
+    "description": {
+      "tr": "Go strateji oyunu",
+      "en": "Go board game"
+    },
+    "icon": "assets/apps/desktop-tool.svg",
+    "linux": "org.kde.kigo"
+  },
+  {
+    "id": "kfourinline",
+    "name": "KFourInLine",
+    "category": "gaming",
+    "description": {
+      "tr": "Dört taş sıralama oyunu",
+      "en": "Four-in-a-row game"
+    },
+    "icon": "assets/apps/desktop-tool.svg",
+    "linux": "org.kde.kfourinline"
   }
 ];

@@ -3344,5 +3344,649 @@
       }
     },
     "excluded": {}
+  },
+  {
+    "id": "chrome",
+    "name": "Google Chrome",
+    "verifiedAt": "2026-12-13",
+    "platforms": {
+      "linux": {
+        "id": "com.google.Chrome",
+        "source": "https://github.com/flathub/com.google.Chrome/blob/master/com.google.Chrome.yaml",
+        "manifestBlobSha": "0c5af834611c869eaa60c8f62dcab93ed601c5e4",
+        "validation": "Flathub source manifest retrieved; installation not tested."
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "anydesk",
+    "name": "AnyDesk",
+    "verifiedAt": "2026-12-13",
+    "platforms": {
+      "linux": {
+        "id": "com.anydesk.Anydesk",
+        "source": "https://github.com/flathub/com.anydesk.Anydesk/blob/master/com.anydesk.Anydesk.json",
+        "manifestBlobSha": "3dfa1773a47169eb3b6779b93e16512d6bdabed0",
+        "validation": "Flathub source manifest retrieved; installation not tested."
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "okular",
+    "name": "Okular",
+    "verifiedAt": "2026-12-13",
+    "platforms": {
+      "linux": {
+        "id": "org.kde.okular",
+        "source": "https://github.com/flathub/org.kde.okular/blob/master/org.kde.okular.json",
+        "manifestBlobSha": "d60a1ca9d28a0e9ff7d9ab8f0256aa86a25f9700",
+        "validation": "Flathub source manifest retrieved and matching application identifier observed. Build, current availability and installation not verified."
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "gwenview",
+    "name": "Gwenview",
+    "verifiedAt": "2026-12-13",
+    "platforms": {
+      "linux": {
+        "id": "org.kde.gwenview",
+        "source": "https://github.com/flathub/org.kde.gwenview/blob/master/org.kde.gwenview.json",
+        "manifestBlobSha": "56d478518c64e0bbb0cc29fb4e76aa51e1e6995c",
+        "validation": "Flathub source manifest retrieved and matching application identifier observed. Build, current availability and installation not verified."
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "dolphin",
+    "name": "Dolphin",
+    "verifiedAt": "2026-12-13",
+    "platforms": {
+      "linux": {
+        "id": "org.kde.dolphin",
+        "source": "https://github.com/flathub/org.kde.dolphin/blob/master/org.kde.dolphin.json",
+        "manifestBlobSha": "bc9ce3c6ccf401b8cc3759747676a5052ca6d884",
+        "validation": "Flathub source manifest retrieved and matching application identifier observed. Build, current availability and installation not verified."
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "kate",
+    "name": "Kate",
+    "verifiedAt": "2026-12-13",
+    "platforms": {
+      "linux": {
+        "id": "org.kde.kate",
+        "source": "https://github.com/flathub/org.kde.kate/blob/master/org.kde.kate.json",
+        "manifestBlobSha": "84e4cefb6032781960a8211fbacb9c1ec7b6ad78",
+        "validation": "Flathub source manifest retrieved and matching application identifier observed. Build, current availability and installation not verified."
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "kcalc",
+    "name": "KCalc",
+    "verifiedAt": "2026-12-13",
+    "platforms": {
+      "linux": {
+        "id": "org.kde.kcalc",
+        "source": "https://github.com/flathub/org.kde.kcalc/blob/master/org.kde.kcalc.json",
+        "manifestBlobSha": "1b8de938b141bed10e325b1f051d740060ba1009",
+        "validation": "Flathub source manifest retrieved and matching application identifier observed. Build, current availability and installation not verified."
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "digikam",
+    "name": "digiKam",
+    "verifiedAt": "2026-12-13",
+    "platforms": {
+      "linux": {
+        "id": "org.kde.digikam",
+        "source": "https://github.com/flathub/org.kde.digikam/blob/master/org.kde.digikam.json",
+        "manifestBlobSha": "0cb67d62c3863aa4951f4ab36a777d3615ac088a",
+        "validation": "Flathub source manifest retrieved and matching application identifier observed. Build, current availability and installation not verified."
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "kolourpaint",
+    "name": "KolourPaint",
+    "verifiedAt": "2026-12-13",
+    "platforms": {
+      "linux": {
+        "id": "org.kde.kolourpaint",
+        "source": "https://github.com/flathub/org.kde.kolourpaint/blob/master/org.kde.kolourpaint.json",
+        "manifestBlobSha": "b63848f70d45d66acc114c8f835f4bebb58b5804",
+        "validation": "Flathub source manifest retrieved and matching application identifier observed. Build, current availability and installation not verified."
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "kdevelop",
+    "name": "KDevelop",
+    "verifiedAt": "2026-12-13",
+    "platforms": {
+      "linux": {
+        "id": "org.kde.kdevelop",
+        "source": "https://github.com/flathub/org.kde.kdevelop/blob/master/org.kde.kdevelop.json",
+        "manifestBlobSha": "596db5f8a6f21d223116dce183d033ec0f3c4a50",
+        "validation": "Flathub source manifest retrieved and matching application identifier observed. Build, current availability and installation not verified."
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "kstars",
+    "name": "KStars",
+    "verifiedAt": "2026-12-13",
+    "platforms": {
+      "linux": {
+        "id": "org.kde.kstars",
+        "source": "https://github.com/flathub/org.kde.kstars/blob/master/org.kde.kstars.json",
+        "manifestBlobSha": "b9d4efd08f00a972655206969073bcbd5c9a7da7",
+        "validation": "Flathub source manifest retrieved and matching application identifier observed. Build, current availability and installation not verified."
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "gnome-boxes",
+    "name": "GNOME Boxes",
+    "verifiedAt": "2026-12-13",
+    "platforms": {
+      "linux": {
+        "id": "org.gnome.Boxes",
+        "source": "https://github.com/flathub/org.gnome.Boxes/blob/master/org.gnome.Boxes.json",
+        "manifestBlobSha": "1a6ddfde8e1d40d18c08de8faacd43b69d38b725",
+        "validation": "Flathub source manifest retrieved and matching application identifier observed. Build, current availability and installation not verified."
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "gnome-calculator",
+    "name": "GNOME Calculator",
+    "verifiedAt": "2026-12-13",
+    "platforms": {
+      "linux": {
+        "id": "org.gnome.Calculator",
+        "source": "https://github.com/flathub/org.gnome.Calculator/blob/master/org.gnome.Calculator.json",
+        "manifestBlobSha": "cd56914d5e617851fb3c0e235f423b5ade0e33a6",
+        "validation": "Flathub source manifest retrieved and matching application identifier observed. Build, current availability and installation not verified."
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "gnome-text-editor",
+    "name": "GNOME Text Editor",
+    "verifiedAt": "2026-12-13",
+    "platforms": {
+      "linux": {
+        "id": "org.gnome.TextEditor",
+        "source": "https://github.com/flathub/org.gnome.TextEditor/blob/master/org.gnome.TextEditor.json",
+        "manifestBlobSha": "d4f2e088b8df5187ef606c9273972a4fbca35436",
+        "validation": "Flathub source manifest retrieved and matching application identifier observed. Build, current availability and installation not verified."
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "gnome-maps",
+    "name": "GNOME Maps",
+    "verifiedAt": "2026-12-13",
+    "platforms": {
+      "linux": {
+        "id": "org.gnome.Maps",
+        "source": "https://github.com/flathub/org.gnome.Maps/blob/master/org.gnome.Maps.json",
+        "manifestBlobSha": "b05057f523b7e5d10144b08133e3730f3f793ed2",
+        "validation": "Flathub source manifest retrieved and matching application identifier observed. Build, current availability and installation not verified."
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "gnome-calendar",
+    "name": "GNOME Calendar",
+    "verifiedAt": "2026-12-13",
+    "platforms": {
+      "linux": {
+        "id": "org.gnome.Calendar",
+        "source": "https://github.com/flathub/org.gnome.Calendar/blob/master/org.gnome.Calendar.json",
+        "manifestBlobSha": "a3c2cefdd932539dcc239c44b7594bd6d9477fee",
+        "validation": "Flathub source manifest retrieved and matching application identifier observed. Build, current availability and installation not verified."
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "gnome-weather",
+    "name": "GNOME Weather",
+    "verifiedAt": "2026-12-13",
+    "platforms": {
+      "linux": {
+        "id": "org.gnome.Weather",
+        "source": "https://github.com/flathub/org.gnome.Weather/blob/master/org.gnome.Weather.json",
+        "manifestBlobSha": "9861f52b5108c2f2f04fed715edcbcaf047d5fe8",
+        "validation": "Flathub source manifest retrieved and matching application identifier observed. Build, current availability and installation not verified."
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "gnome-clocks",
+    "name": "GNOME Clocks",
+    "verifiedAt": "2026-12-13",
+    "platforms": {
+      "linux": {
+        "id": "org.gnome.clocks",
+        "source": "https://github.com/flathub/org.gnome.clocks/blob/master/org.gnome.clocks.json",
+        "manifestBlobSha": "5541c72f9b41a583b75e040e5b4788c3eb93df25",
+        "validation": "Flathub source manifest retrieved and matching application identifier observed. Build, current availability and installation not verified."
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "gnome-connections",
+    "name": "GNOME Connections",
+    "verifiedAt": "2026-12-13",
+    "platforms": {
+      "linux": {
+        "id": "org.gnome.Connections",
+        "source": "https://github.com/flathub/org.gnome.Connections/blob/master/org.gnome.Connections.json",
+        "manifestBlobSha": "094552dd47d1e103bbecd858b2bc19067d96ad1a",
+        "validation": "Flathub source manifest retrieved and matching application identifier observed. Build, current availability and installation not verified."
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "gnome-characters",
+    "name": "GNOME Characters",
+    "verifiedAt": "2026-12-13",
+    "platforms": {
+      "linux": {
+        "id": "org.gnome.Characters",
+        "source": "https://github.com/flathub/org.gnome.Characters/blob/master/org.gnome.Characters.json",
+        "manifestBlobSha": "2aa1dcb65d751e8acafc6e7335311118e81eea75",
+        "validation": "Flathub source manifest retrieved and matching application identifier observed. Build, current availability and installation not verified."
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "gnome-logs",
+    "name": "GNOME Logs",
+    "verifiedAt": "2026-12-13",
+    "platforms": {
+      "linux": {
+        "id": "org.gnome.Logs",
+        "source": "https://github.com/flathub/org.gnome.Logs/blob/master/org.gnome.Logs.json",
+        "manifestBlobSha": "62678ced83e541e3664829e8e4bb2db7319e54ae",
+        "validation": "Flathub source manifest retrieved and matching application identifier observed. Build, current availability and installation not verified."
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "gnome-font-viewer",
+    "name": "GNOME Fonts",
+    "verifiedAt": "2026-12-13",
+    "platforms": {
+      "linux": {
+        "id": "org.gnome.font-viewer",
+        "source": "https://github.com/flathub/org.gnome.font-viewer/blob/master/org.gnome.font-viewer.json",
+        "manifestBlobSha": "48c37612cea31a38d19f81bca3db13240cc5876a",
+        "validation": "Flathub source manifest retrieved and matching application identifier observed. Build, current availability and installation not verified."
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "gnome-sound-recorder",
+    "name": "GNOME Sound Recorder",
+    "verifiedAt": "2026-12-13",
+    "platforms": {
+      "linux": {
+        "id": "org.gnome.SoundRecorder",
+        "source": "https://github.com/flathub/org.gnome.SoundRecorder/blob/master/org.gnome.SoundRecorder.json",
+        "manifestBlobSha": "729a29ed74d8c6bd395c4f9a60278f13ac75ff7b",
+        "validation": "Flathub source manifest retrieved and matching application identifier observed. Build, current availability and installation not verified."
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "gnome-builder",
+    "name": "GNOME Builder",
+    "verifiedAt": "2026-12-13",
+    "platforms": {
+      "linux": {
+        "id": "org.gnome.Builder",
+        "source": "https://github.com/flathub/org.gnome.Builder/blob/master/org.gnome.Builder.json",
+        "manifestBlobSha": "e9defbbc6502c8a1f111cfe35fdb328268d7544f",
+        "validation": "Flathub source manifest retrieved and matching application identifier observed. Build, current availability and installation not verified."
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "gnome-snapshot",
+    "name": "Snapshot",
+    "verifiedAt": "2026-12-13",
+    "platforms": {
+      "linux": {
+        "id": "org.gnome.Snapshot",
+        "source": "https://github.com/flathub/org.gnome.Snapshot/blob/master/org.gnome.Snapshot.json",
+        "manifestBlobSha": "23b6a2765746c193c756ddce04aa4d0d62fe980a",
+        "validation": "Flathub source manifest retrieved and matching application identifier observed. Build, current availability and installation not verified."
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "gnome-decibels",
+    "name": "Decibels",
+    "verifiedAt": "2026-12-13",
+    "platforms": {
+      "linux": {
+        "id": "org.gnome.Decibels",
+        "source": "https://github.com/flathub/org.gnome.Decibels/blob/master/org.gnome.Decibels.json",
+        "manifestBlobSha": "fffd8f4680808ab5f49103a2196265e64a905eab",
+        "validation": "Flathub source manifest retrieved and matching application identifier observed. Build, current availability and installation not verified."
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "gnome-papers",
+    "name": "Papers",
+    "verifiedAt": "2026-12-13",
+    "platforms": {
+      "linux": {
+        "id": "org.gnome.Papers",
+        "source": "https://github.com/flathub/org.gnome.Papers/blob/master/org.gnome.Papers.json",
+        "manifestBlobSha": "050454c3bcf40d27cb0becaa1ba488595d1e65be",
+        "validation": "Flathub source manifest retrieved and matching application identifier observed. Build, current availability and installation not verified."
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "gnome-totem",
+    "name": "GNOME Videos",
+    "verifiedAt": "2026-12-13",
+    "platforms": {
+      "linux": {
+        "id": "org.gnome.Totem",
+        "source": "https://github.com/flathub/org.gnome.Totem/blob/master/org.gnome.Totem.json",
+        "manifestBlobSha": "fdfd405c0b36215968742ce1374b2f779ab010e5",
+        "validation": "Flathub source manifest retrieved and matching application identifier observed. Build, current availability and installation not verified."
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "gnome-music",
+    "name": "GNOME Music",
+    "verifiedAt": "2026-12-13",
+    "platforms": {
+      "linux": {
+        "id": "org.gnome.Music",
+        "source": "https://github.com/flathub/org.gnome.Music/blob/master/org.gnome.Music.json",
+        "manifestBlobSha": "cde8b856378c54cd64ad34ddecc54f2a3239a4dd",
+        "validation": "Flathub source manifest retrieved and matching application identifier observed. Build, current availability and installation not verified."
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "gnome-fractal",
+    "name": "Fractal",
+    "verifiedAt": "2026-12-13",
+    "platforms": {
+      "linux": {
+        "id": "org.gnome.Fractal",
+        "source": "https://github.com/flathub/org.gnome.Fractal/blob/master/org.gnome.Fractal.json",
+        "manifestBlobSha": "e599fc6b425c41be1705087ad8231516bcc5aa7e",
+        "validation": "Flathub source manifest retrieved and matching application identifier observed. Build, current availability and installation not verified."
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "kcharselect",
+    "name": "KCharSelect",
+    "verifiedAt": "2026-12-13",
+    "platforms": {
+      "linux": {
+        "id": "org.kde.kcharselect",
+        "source": "https://github.com/flathub/org.kde.kcharselect/blob/master/org.kde.kcharselect.json",
+        "manifestBlobSha": "976912f06919abacdce56cc4c0df0e90ee9c6193",
+        "validation": "Flathub source manifest retrieved and matching application identifier observed. Build, current availability and installation not verified."
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "kcolorchooser",
+    "name": "KColorChooser",
+    "verifiedAt": "2026-12-13",
+    "platforms": {
+      "linux": {
+        "id": "org.kde.kcolorchooser",
+        "source": "https://github.com/flathub/org.kde.kcolorchooser/blob/master/org.kde.kcolorchooser.json",
+        "manifestBlobSha": "2c18abcd6474972179286ef52030cced67d55b24",
+        "validation": "Flathub source manifest retrieved and matching application identifier observed. Build, current availability and installation not verified."
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "kgeography",
+    "name": "KGeography",
+    "verifiedAt": "2026-12-13",
+    "platforms": {
+      "linux": {
+        "id": "org.kde.kgeography",
+        "source": "https://github.com/flathub/org.kde.kgeography/blob/master/org.kde.kgeography.json",
+        "manifestBlobSha": "f712b5139c5b356118fb022bcfbf130c00a53ada",
+        "validation": "Flathub source manifest retrieved and matching application identifier observed. Build, current availability and installation not verified."
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "kbruch",
+    "name": "KBruch",
+    "verifiedAt": "2026-12-13",
+    "platforms": {
+      "linux": {
+        "id": "org.kde.kbruch",
+        "source": "https://github.com/flathub/org.kde.kbruch/blob/master/org.kde.kbruch.json",
+        "manifestBlobSha": "3ddbfb801a177b44595ea4c1fcc7a1b9f31a9c8a",
+        "validation": "Flathub source manifest retrieved and matching application identifier observed. Build, current availability and installation not verified."
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "kiten",
+    "name": "Kiten",
+    "verifiedAt": "2026-12-13",
+    "platforms": {
+      "linux": {
+        "id": "org.kde.kiten",
+        "source": "https://github.com/flathub/org.kde.kiten/blob/master/org.kde.kiten.json",
+        "manifestBlobSha": "445232c5ad9dd5024771fb81e421c3848cbfed4c",
+        "validation": "Flathub source manifest retrieved and matching application identifier observed. Build, current availability and installation not verified."
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "ktouch",
+    "name": "KTouch",
+    "verifiedAt": "2026-12-13",
+    "platforms": {
+      "linux": {
+        "id": "org.kde.ktouch",
+        "source": "https://github.com/flathub/org.kde.ktouch/blob/master/org.kde.ktouch.json",
+        "manifestBlobSha": "d78b1ec85054c423715eac197fa436ce45595953",
+        "validation": "Flathub source manifest retrieved and matching application identifier observed. Build, current availability and installation not verified."
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "kalzium",
+    "name": "Kalzium",
+    "verifiedAt": "2026-12-13",
+    "platforms": {
+      "linux": {
+        "id": "org.kde.kalzium",
+        "source": "https://github.com/flathub/org.kde.kalzium/blob/master/org.kde.kalzium.json",
+        "manifestBlobSha": "f74b776ce622e558ea67b786f4ac5bb48efce18b",
+        "validation": "Flathub source manifest retrieved and matching application identifier observed. Build, current availability and installation not verified."
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "kmahjongg",
+    "name": "KMahjongg",
+    "verifiedAt": "2026-12-13",
+    "platforms": {
+      "linux": {
+        "id": "org.kde.kmahjongg",
+        "source": "https://github.com/flathub/org.kde.kmahjongg/blob/master/org.kde.kmahjongg.json",
+        "manifestBlobSha": "6a98171bbd26f39fd4163433a5d75bcbd4cbce29",
+        "validation": "Flathub source manifest retrieved and matching application identifier observed. Build, current availability and installation not verified."
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "kpat",
+    "name": "KPatience",
+    "verifiedAt": "2026-12-13",
+    "platforms": {
+      "linux": {
+        "id": "org.kde.kpat",
+        "source": "https://github.com/flathub/org.kde.kpat/blob/master/org.kde.kpat.json",
+        "manifestBlobSha": "617448b953bb9c70b0e1ee2d17805355f50a4be0",
+        "validation": "Flathub source manifest retrieved and matching application identifier observed. Build, current availability and installation not verified."
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "ksudoku",
+    "name": "KSudoku",
+    "verifiedAt": "2026-12-13",
+    "platforms": {
+      "linux": {
+        "id": "org.kde.ksudoku",
+        "source": "https://github.com/flathub/org.kde.ksudoku/blob/master/org.kde.ksudoku.json",
+        "manifestBlobSha": "e24557bdb2222e26a6c06aa40f80ceeaf3bd39e9",
+        "validation": "Flathub source manifest retrieved and matching application identifier observed. Build, current availability and installation not verified."
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "kmines",
+    "name": "KMines",
+    "verifiedAt": "2026-12-13",
+    "platforms": {
+      "linux": {
+        "id": "org.kde.kmines",
+        "source": "https://github.com/flathub/org.kde.kmines/blob/master/org.kde.kmines.json",
+        "manifestBlobSha": "6797a46608d4f6cad9c667b22299589c7117648f",
+        "validation": "Flathub source manifest retrieved and matching application identifier observed. Build, current availability and installation not verified."
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "kblocks",
+    "name": "KBlocks",
+    "verifiedAt": "2026-12-13",
+    "platforms": {
+      "linux": {
+        "id": "org.kde.kblocks",
+        "source": "https://github.com/flathub/org.kde.kblocks/blob/master/org.kde.kblocks.json",
+        "manifestBlobSha": "1fd81c5f27fb7c82cd80f6a55e0b9338f5a815f2",
+        "validation": "Flathub source manifest retrieved and matching application identifier observed. Build, current availability and installation not verified."
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "kolf",
+    "name": "Kolf",
+    "verifiedAt": "2026-12-13",
+    "platforms": {
+      "linux": {
+        "id": "org.kde.kolf",
+        "source": "https://github.com/flathub/org.kde.kolf/blob/master/org.kde.kolf.json",
+        "manifestBlobSha": "063cb407acbf0c344e930a96dbcef690fe53aa31",
+        "validation": "Flathub source manifest retrieved and matching application identifier observed. Build, current availability and installation not verified."
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "kshisen",
+    "name": "KShisen",
+    "verifiedAt": "2026-12-13",
+    "platforms": {
+      "linux": {
+        "id": "org.kde.kshisen",
+        "source": "https://github.com/flathub/org.kde.kshisen/blob/master/org.kde.kshisen.json",
+        "manifestBlobSha": "6e405ed7ec7af7cd520555662ff0869f56ed631e",
+        "validation": "Flathub source manifest retrieved and matching application identifier observed. Build, current availability and installation not verified."
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "kigo",
+    "name": "Kigo",
+    "verifiedAt": "2026-12-13",
+    "platforms": {
+      "linux": {
+        "id": "org.kde.kigo",
+        "source": "https://github.com/flathub/org.kde.kigo/blob/master/org.kde.kigo.json",
+        "manifestBlobSha": "5a8d839d1c1e3714e5b1451c6a26e10d30623152",
+        "validation": "Flathub source manifest retrieved and matching application identifier observed. Build, current availability and installation not verified."
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "kfourinline",
+    "name": "KFourInLine",
+    "verifiedAt": "2026-12-13",
+    "platforms": {
+      "linux": {
+        "id": "org.kde.kfourinline",
+        "source": "https://github.com/flathub/org.kde.kfourinline/blob/master/org.kde.kfourinline.json",
+        "manifestBlobSha": "fbc073943cef2398afdf59c58c359c2210436b7d",
+        "validation": "Flathub source manifest retrieved and matching application identifier observed. Build, current availability and installation not verified."
+      }
+    },
+    "excluded": {}
   }
 ]

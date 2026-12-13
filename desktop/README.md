@@ -1,6 +1,6 @@
 # AppAnvil Desktop 0.1.0 — development preview
 
-A Tauri 2 wrapper around the audited, built AppAnvil Studio catalog. No remote frontend, account, analytics, shell plugin, broad filesystem permission or native installation command is included. The local main window is granted two narrowly scoped read-only inventory commands.
+A Tauri 2 wrapper around the audited, built AppAnvil Studio catalog. No remote frontend, account, analytics, generic shell plugin or broad filesystem permission is included. The local main window can query inventory and update candidates and request explicitly confirmed native operations.
 
 ## Local build
 
@@ -14,13 +14,13 @@ cargo tauri dev
 cargo tauri build --no-bundle
 ```
 
-This initial preview compiles an executable rather than an installer. Native downloads, clipboard behavior and store links require real WebView smoke tests on each OS before release. The app is a planner, not a package-manager executor. An experimental Linux Flatpak user-scope installer is available; it cannot update or uninstall software. Its optional inventory scan reads package-manager records and only shows matching catalog entries.
+This initial preview compiles an executable rather than an installer. Native downloads, clipboard behavior and store links require real WebView smoke tests on each OS before release. The app is a planner with experimental native WinGet, Homebrew and Flatpak installation, and user-scope Flatpak updates. Uninstall is not supported. Its optional inventory scan reads package-manager records and only shows matching catalog entries.
 
 No code signing or notarization is configured. Do not distribute the preview binaries as a stable release. Commit a resolved Cargo.lock after the first successful build before producing reproducible release artifacts.
 
 ## Security boundary
 
-Only local built assets are loaded; IPC is restricted to the local main window, read-only inventory and the explicitly confirmed Flatpak installer. The browser build retains its original no-connection CSP. General-purpose installer execution is out of scope. Future native operations must validate exact package IDs against the trusted catalog on the Rust side, use argument arrays rather than shell interpolation, and require explicit user confirmation.
+Only local built assets are loaded; IPC is restricted to the local main window, read-only inventory and update queries, plus explicitly confirmed native package operations. The browser build retains its original no-connection CSP. General-purpose installer execution is out of scope. Future native operations must validate exact package IDs against the trusted catalog on the Rust side, use argument arrays rather than shell interpolation, and require explicit user confirmation.
 
 ## Inventory scope
 
@@ -28,7 +28,7 @@ Scan explicitly from the desktop UI. Linux providers: Flatpak, dpkg/APT, RPM/DNF
 
 ## Experimental Flatpak installation
 
-Linux only, standard `/usr/bin/flatpak`, 1–10 catalog-mapped application IDs, current-user scope. The Rust side rejects unknown and duplicate IDs using a build-generated allowlist. A native system dialog lists exact IDs and requests confirmation before any install runs. The configured user Flathub remote must already exist; no remote is added or modified, no sudo or signature bypass is used. The queue is sequential and reports per-package results after completion. Keep the window open; live progress, interruption, updates and other native package managers are not implemented. Native installation smoke tests are required before release.
+Linux only, standard `/usr/bin/flatpak`, 1–10 catalog-mapped application IDs, current-user scope. The Rust side rejects unknown and duplicate IDs using a build-generated allowlist. A native system dialog lists exact IDs and requests confirmation before any install runs. The configured user Flathub remote must already exist; no remote is added or modified, no sudo or signature bypass is used. The queue is sequential and reports per-package results after completion. Keep the window open; interruption is not supported. Package-level installation progress is available. Native installation smoke tests are required before release.
 
 ## Installation progress and session history
 
@@ -36,11 +36,11 @@ The desktop client polls a read-only Rust progress snapshot while installation r
 
 ## Native manager expansion (experimental)
 
-Desktop can request native-confirmed installations using the host OS's available manager: WinGet on Windows (standard LocalAppData WindowsApps alias), Homebrew on macOS (standard Intel/Apple Silicon paths), or Flatpak on Linux. The Rust binary includes separate build-generated allowlists. WinGet uses exact IDs, its named winget source and user scope; it does not automatically accept license/source agreements, and only the documented no-package result allows a missing-package install. Homebrew distinguishes formula and cask and targets the official core/cask taps, disables automatic update and install-upgrade, and checks installed records before installation. Dependencies may still change and vendor installers may display OS permission prompts. AppAnvil does not itself invoke sudo or bypass checks. Custom manager locations are not supported. This is not a cryptographic verification of the local manager executable or configured repository. Browser IPC tests simulate results; native manager behavior must be validated on real devices before stable release. No update or uninstall operation is exposed.
+Desktop can request native-confirmed installations using the host OS's available manager: WinGet on Windows (standard LocalAppData WindowsApps alias), Homebrew on macOS (standard Intel/Apple Silicon paths), or Flatpak on Linux. The Rust binary includes separate build-generated allowlists. WinGet uses exact IDs, its named winget source and user scope; it does not automatically accept license/source agreements, and only the documented no-package result allows a missing-package install. Homebrew distinguishes formula and cask and targets the official core/cask taps, disables automatic update and install-upgrade, and checks installed records before installation. Dependencies may still change and vendor installers may display OS permission prompts. AppAnvil does not itself invoke sudo or bypass checks. Custom manager locations are not supported. This is not a cryptographic verification of the local manager executable or configured repository. Browser IPC tests simulate results; native manager behavior must be validated on real devices before stable release. No WinGet/Homebrew update execution or uninstall operation is exposed.
 
 ## Update center (read-only preview)
 
-Available for Linux user-scope Flatpak/Flathub and macOS Homebrew. The user explicitly requests a bounded query (`flatpak remote-ls --updates` or `brew outdated --quiet` for formulae and casks). Only exact catalog-mapped package IDs are returned, with typed Homebrew IDs. No package updates, automatic refresh, repository configuration or background scans are performed. Results can depend on cached package-manager metadata and are not a complete vulnerability or system update assessment. A query error is distinct from an empty successful scan. Windows discovery is intentionally deferred until a reliable structured WinGet update provider is available. Native smoke testing is pending.
+Available for Linux user-scope Flatpak/Flathub and macOS Homebrew. The user explicitly requests a bounded query (`flatpak remote-ls --updates` or `brew outdated --quiet` for formulae and casks). Only exact catalog-mapped package IDs are returned, with typed Homebrew IDs. Scanning does not perform package updates, automatic refresh, repository configuration or background scans. Separate confirmed Flatpak updates are described below. Results can depend on cached package-manager metadata and are not a complete vulnerability or system update assessment. A query error is distinct from an empty successful scan. Windows discovery is intentionally deferred until a reliable structured WinGet update provider is available. Native smoke testing is pending.
 
 ### Experimental Flatpak updates
 

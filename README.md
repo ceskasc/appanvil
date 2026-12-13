@@ -1,6 +1,8 @@
 # AppAnvil
 
-AppAnvil is an open-source, cross-platform application catalog and reviewable setup-script generator for Windows, macOS and Linux, with official store links for Android and iOS. It aims to make repeatable workstation setup easier without hosting installers or executing commands on users' devices. All fonts and application icons are hosted locally; new terminal tools use original AppAnvil category artwork. The interface supports Turkish/English, light/dark themes, keyboard navigation, search, categories and saved desktop selections.
+**3.0.0-rc.1 — release candidate (source branch; release checks required).** The Desktop binary remains a separate unsigned 0.1.0 preview. See [CHANGELOG.md](CHANGELOG.md) and [release checklist](RELEASE_CHECKLIST.md).
+
+AppAnvil is an open-source, cross-platform application catalog and reviewable setup-script generator for Windows, macOS and Linux, with official store links for Android and iOS. It aims to make repeatable workstation setup easier without hosting third-party installers. The browser and CLI generate plans and scripts; the separate Desktop preview can request confirmed native package operations. All fonts and application icons are hosted locally; new terminal tools use original AppAnvil category artwork. The interface supports Turkish/English, light/dark themes, keyboard navigation, search, categories and saved desktop selections.
 
 ## Platforms
 
@@ -8,7 +10,7 @@ AppAnvil is an open-source, cross-platform application catalog and reviewable se
 | --- | ---: | --- |
 | Windows | 157 | Review, copy or download a WinGet PowerShell setup |
 | macOS | 132 | Review, copy or download a Homebrew shell setup |
-| Linux | 76 | Review, copy or download a Flatpak shell setup |
+| Linux | 122 | Review, copy or download a Flatpak shell setup |
 | Android | 87 | Open the application's verified Google Play listing |
 | iOS / iPadOS | 83 | Open the application's verified App Store listing |
 
@@ -22,10 +24,10 @@ AppAnvil does not host, proxy, repackage or automatically execute third-party in
 
 ## Source provenance
 
-- `assets/icon-sources.json`: vendor/official store artwork or original AppAnvil category icons, source evidence and file hashes for all 210 applications.
+- `assets/icon-sources.json`: vendor/official store artwork or original AppAnvil category icons, source evidence and file hashes for all 254 applications.
 - `data/mobile-sources.json`: direct store URLs, verified publisher identities, app identifiers and evidence for 87 mobile applications.
 - `data/package-sources.json`: official WinGet, Homebrew and Flathub evidence for the added desktop packages; disabled and end-of-life entries are excluded.
-- All application names and logos belong to their respective owners and are displayed to identify those applications. No letter or unrelated icon substitutes are used.
+- Third-party names and logos belong to their respective owners. New entries can use original generic category icons, not vendor marks. See THIRD_PARTY.md.
 - DM Sans and Space Grotesk font license files are included in `assets/`.
 
 ## Development and checks
@@ -104,15 +106,15 @@ node cli/appanvil.mjs script --file developer.anvil > setup.ps1
 node cli/appanvil.mjs script --platform linux --manager apt gimp vlc > setup.sh
 ```
 
-The same commands can be run with `npm run --silent cli --` in place of `node cli/appanvil.mjs`. The CLI shares strict package selection and script generation with the web interface. It never executes a generated script, launches an installer or contacts a package manager. Errors go to stderr and return a non-zero exit status; successful workspace and script data go to stdout. The examples use a shell that preserves stdout encoding; on Windows use a suitable modern shell or review the saved file encoding before execution. Always inspect the generated script before running it. Native installation and a packaged desktop application remain future work.
+The same commands can be run with `npm run --silent cli --` in place of `node cli/appanvil.mjs`. The CLI shares strict package selection and script generation with the web interface. It never executes a generated script, launches an installer or contacts a package manager. Errors go to stderr and return a non-zero exit status; successful workspace and script data go to stdout. The examples use a shell that preserves stdout encoding; on Windows use a suitable modern shell or review the saved file encoding before execution. Always inspect the generated script before running it. Native installation is an experimental feature of the separate Desktop preview; this CLI never executes installations.
 
 ## Static catalog API (v1)
 
-Each production build generates `api/v1/catalog.json` containing schema version, application and platform counts, manager names/IDs (IDs in the manager lists), desktop profile selections, bilingual descriptions and package-source links. `iconPath` values are relative to the deployed site root. The file is a versioned, read-only catalog snapshot, not a live package registry or backend service. No account, API key or server-side processing is required. The expected published URL after deployment is `https://ceskasc.github.io/appanvil/api/v1/catalog.json`.
+Each production build generates `api/v1/catalog.json` containing schema version, application and platform counts, manager IDs, desktop profile selections, bilingual descriptions and package-source links. `iconPath` values are relative to the deployed site root. The file is a versioned, read-only catalog snapshot, not a live package registry or backend service. No account, API key or server-side processing is required. The expected published URL after deployment is `https://ceskasc.github.io/appanvil/api/v1/catalog.json`.
 
 ## AppAnvil Desktop (development preview)
 
-A minimal Tauri 2 / Rust desktop wrapper is available in `src-tauri/`. It embeds the same local Studio assets and deliberately exposes no native installation or broad filesystem commands. An explicit read-only inventory preview is available for supported package managers. See [desktop build and security notes](desktop/README.md). The desktop CI workflow targets Linux, Windows and macOS and uploads unsigned development executables only after successful builds. This is not a stable installer release. Inventory is catalog-matched and does not claim to detect all software.
+A minimal Tauri 2 / Rust desktop wrapper is available in `src-tauri/`. It embeds the same local Studio assets and exposes narrowly scoped native package operations requiring explicit confirmation, without a general shell or broad filesystem capability. An explicit read-only inventory preview is available for supported package managers. See [desktop build and security notes](desktop/README.md). The desktop CI workflow targets Linux, Windows and macOS and uploads unsigned development executables only after successful builds. This is not a stable installer release. Inventory is catalog-matched and does not claim to detect all software.
 
 ## Dry-run installation plan
 
@@ -143,3 +145,7 @@ Share a desktop workspace using a URL fragment. The link contains only the versi
 16 additional macOS Homebrew formulae were checked against upstream Homebrew Core on 2026-12-13: jq, ripgrep, fzf, fd, bat, Neovim, FFmpeg, Rclone, Restic, Starship, uv, Deno, Bun, Go, zoxide and eza. Their formula source paths and retrieved blob hashes are recorded in the package evidence. They use a generic original AppAnvil terminal icon, not vendor marks. Windows and Linux mappings are not inferred from Homebrew availability. Real installations were not tested.
 
 The next expansion adds WinGet mappings to all 16 previously added terminal tools and introduces 15 more Homebrew tools, nine of which also have checked WinGet manifests. The catalog now contains 210 distinct apps, with 157 Windows and 132 macOS mappings. Evidence records include retrieved upstream manifest paths and blob hashes; native installations and current registry availability are not verified by these records.
+
+### Linux catalog expansion
+
+44 additional KDE/GNOME applications were added after inspecting their upstream Flathub source manifests, and Chrome and AnyDesk received Flatpak mappings. The catalog now has 254 distinct applications and 122 Linux mappings. New entries use an original generic desktop icon. Source-manifest evidence is not proof of a published build, working installation or current support. SVG line endings are kept identical on all platforms so icon hashes remain reproducible.
