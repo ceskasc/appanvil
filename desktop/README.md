@@ -41,3 +41,7 @@ Desktop can request native-confirmed installations using the host OS's available
 ## Update center (read-only preview)
 
 Available for Linux user-scope Flatpak/Flathub and macOS Homebrew. The user explicitly requests a bounded query (`flatpak remote-ls --updates` or `brew outdated --quiet` for formulae and casks). Only exact catalog-mapped package IDs are returned, with typed Homebrew IDs. No package updates, automatic refresh, repository configuration or background scans are performed. Results can depend on cached package-manager metadata and are not a complete vulnerability or system update assessment. A query error is distinct from an empty successful scan. Windows discovery is intentionally deferred until a reliable structured WinGet update provider is available. Native smoke testing is pending.
+
+### Experimental Flatpak updates
+
+After an explicit scan, select up to ten catalog apps. Rust independently rechecks reported updates, installed user-scope Flathub origin, exact application refs and configured remote, then requests native confirmation. A shared busy lock prevents overlapping native installs and updates. Results indicate command completion/failure/cancellation, not verified version changes. Dependencies may change. Homebrew remains read-only; WinGet discovery and native smoke tests remain pending.
