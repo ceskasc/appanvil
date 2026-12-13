@@ -129,3 +129,7 @@ Desktop can request native-confirmed installations using the host OS's available
 ## Desktop Update Center
 
 The read-only preview checks catalog-matched Flatpak and Homebrew update candidates at the user's request, shows the last successful scan time, and distinguishes scan errors from empty results. It does not install updates, refresh all package sources, or report comprehensive system security status. WinGet update discovery and execution are future work.
+
+## Smart workspace suggestions
+
+A local bilingual keyword matcher recommends existing catalog profiles and lets the user review and add the compatible app IDs. No LLM, cloud API, telemetry, account or automatic installation is involved. Native Flatpak update execution is experimental and requires fresh validation and native confirmation.
