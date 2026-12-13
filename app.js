@@ -14,6 +14,7 @@ import {MANAGERS,MANAGER_NAMES,packageDetails,refineCatalog} from './data/explor
 import {generateSetup,planSetup} from './data/setup.mjs';
 
 import {initInventory} from './inventory-ui.js';
+import {initUpdates} from './updates-ui.js';
 
 let setupManager='flatpak';
 let nativeManagers=[],nativeBusy=false;
@@ -360,3 +361,4 @@ document.addEventListener('keydown',event=>{
 });
 updatePlatform();
 void initInventory();
+void initUpdates();

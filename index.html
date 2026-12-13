@@ -29,8 +29,8 @@
   <link rel="preload" as="font" type="font/woff" href="./assets/dm-sans.woff" crossorigin>
   <link rel="preload" as="font" type="font/woff" href="./assets/space-grotesk.woff" crossorigin>
   <script src="./theme.js"></script>
-  <link rel="stylesheet" href="./styles.css?v=8">
-  <script type="module" src="./app.js?v=16"></script>
+  <link rel="stylesheet" href="./styles.css?v=9">
+  <script type="module" src="./app.js?v=17"></script>
 </head>
 <body>
   <a class="skip-link" href="#apps" data-i18n="skip">Uygulamalara geç</a>
@@ -60,6 +60,7 @@
 
     <div class="studio-stats" aria-label="AppAnvil"><div><strong id="studioAppCount">179</strong><span data-i18n="statApps">Uygulama</span></div><div><strong id="studioPlatformCount">5</strong><span data-i18n="statPlatforms">Platform</span></div><div><strong id="studioManagerCount">9</strong><span data-i18n="statManagers">Paket yöneticisi</span></div><div><strong id="studioPresetCount">8</strong><span data-i18n="statProfiles">Kurulum profili</span></div></div>
     <section class="inventory-panel" id="inventoryPanel" hidden aria-labelledby="inventoryTitle"><h2 id="inventoryTitle"></h2><p id="inventoryDescription"></p><div class="inventory-controls"><label for="inventoryManager" id="inventoryLabel"></label><select id="inventoryManager"></select><button class="button-primary" id="inventoryScan" type="button" disabled></button></div><p id="inventoryStatus" role="status" aria-live="polite"></p><ul id="inventoryResults"></ul></section>
+    <section class="inventory-panel" id="updatePanel" hidden aria-labelledby="updateTitle"><h2 id="updateTitle"></h2><p id="updateDescription"></p><div class="inventory-controls"><label for="updateManager" id="updateLabel"></label><select id="updateManager"></select><button class="button-primary" id="updateScan" type="button" disabled></button></div><p id="updateStatus" role="status" aria-live="polite"></p><p id="updateChecked"></p><ul id="updateResults"></ul></section>
     <section class="app-workspace" id="apps" aria-labelledby="catalogTitle">
       <div class="studio-section-heading"><p class="eyebrow">01 / DISCOVER</p><h2 id="catalogTitle" data-i18n="catalogTitle">Uygulama kataloğu</h2></div>
       <div class="workspace-toolbar">
