@@ -122,6 +122,54 @@ pub fn install_with(app:tauri::AppHandle,manager:String,ids:Vec<String>)->Result
     }
     Ok(results)
 }
+
+fn valid_ref(id:&str,value:&str)->bool {
+    let parts:Vec<&str>=value.split('/').collect();
+    parts.len()==4 && parts[0]=="app" && parts[1]==id &&
+    parts[2..].iter().all(|s|!s.is_empty() && s.as_bytes()[0].is_ascii_alphanumeric() && s.bytes().all(|b|b.is_ascii_alphanumeric()||b"._-".contains(&b)))
+}
+fn installed_ref(path:&std::path::Path,id:&str)->Result<String,String>{
+    let origin=crate::inventory::run(path.to_path_buf(), &["--user","info","--show-origin",id])?;
+    if origin.trim()!="flathub"{return Err("Installed package is not from Flathub".into());}
+    let reference=crate::inventory::run(path.to_path_buf(), &["--user","info","--show-ref",id])?;
+    let reference=reference.trim();
+    if !valid_ref(id,reference){return Err("Unexpected installed application ref".into());}
+    Ok(reference.into())
+}
+pub fn update_flatpak(app:tauri::AppHandle,ids:Vec<String>)->Result<Vec<(String,String)>,String>{
+    let path=executable("flatpak").ok_or("Flatpak unavailable")?;
+    validate_for("flatpak",&ids)?;
+    if BUSY.swap(true,Ordering::AcqRel){return Err("Another package operation is running".into());}
+    let _guard=Guard;
+    *PROGRESS.lock().map_err(|_|"Progress unavailable")?=ids.iter().map(|id|(id.clone(),"pending".into())).collect();
+    let preflight=(||{
+        check_remote()?;
+        let candidates=crate::updates::scan("flatpak".into())?;
+        let mut refs=Vec::new();
+        for id in &ids {
+            if !candidates.contains(id){return Err("Requested package has no reported update".to_string());}
+            refs.push(installed_ref(&path,id)?);
+        }
+        Ok::<_,String>(refs)
+    })();
+    let refs=match preflight {Ok(refs)=>refs,Err(error)=>{for id in &ids{set_progress(id,"failed");}return Err(error);}};
+    let message=format!("Update these installed user-scope Flathub apps? Dependencies may also change. No administrator privileges are requested.\n\n{}",refs.join("\n"));
+    if !app.dialog().message(message).title("AppAnvil — Confirm updates")
+        .buttons(MessageDialogButtons::OkCancel).blocking_show(){
+        for id in &ids{set_progress(id,"cancelled");}
+        return Ok(ids.into_iter().map(|id|(id,"cancelled".into())).collect());
+    }
+    let mut results=Vec::new();
+    for (id,reference) in ids.into_iter().zip(refs){
+        set_progress(&id,"running");
+        let status=if check_remote().is_ok() && installed_ref(&path,&id).ok().as_deref()==Some(reference.as_str()){
+            match command(&path,&["--user","update","--noninteractive","--assumeyes","--no-related",&reference]){Ok(true)=>"completed",_=>"failed"}
+        }else{"failed"};
+        set_progress(&id,status);results.push((id,status.into()));
+    }
+    Ok(results)
+}
+
 #[cfg(test)]
 mod tests{
     use super::*;
@@ -130,6 +178,12 @@ mod tests{
         assert!(!trusted_remote("flathub https://example.org/repo/ user"));
         assert!(!trusted_remote("flathub https://dl.flathub.org/repo/ user,no-gpg-verify"));
         assert!(!trusted_remote("flathub https://dl.flathub.org/repo/ user,disabled"));
+    }
+    #[test] fn exact_application_refs_only(){
+        assert!(valid_ref("org.gimp.GIMP","app/org.gimp.GIMP/x86_64/stable"));
+        assert!(!valid_ref("org.gimp.GIMP","runtime/org.gimp.GIMP/x86_64/stable"));
+        assert!(!valid_ref("org.gimp.GIMP","app/org.gimp.GIMP.other/x86_64/stable"));
+        assert!(!valid_ref("org.gimp.GIMP","app/org.gimp.GIMP/x86_64/--help"));
     }
     #[test] fn manager_allowlists_are_separate(){
         let id=WINGET.lines().next().unwrap().to_string();
