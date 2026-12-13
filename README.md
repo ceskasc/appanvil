@@ -69,3 +69,7 @@ Eight curated desktop profiles (Everyday, Work, Development, Gaming, Design, Stu
 ## Alternative Linux package manager (initial rollout)
 
 The setup dialog offers APT for Debian 13 when all selected apps have explicit verified Debian mappings: VLC, GIMP, Inkscape, Audacity, LibreOffice, Blender, Kdenlive and Shotcut. Flatpak remains the default. APT is disabled for incompatible selections instead of silently omitting applications. The generated script uses existing trusted repositories, refreshes package metadata, checks installed packages, requests normal APT confirmations and returns a failure status if an installation fails. Sources are recorded in `data/apt.mjs`. No automatic repository changes or installer execution occur in the browser.
+
+## Alternative Windows package managers (initial rollout)
+
+Windows setup supports WinGet by default and offers Scoop (nine catalog apps) and Chocolatey CLI 2+ (four catalog apps) when every selected app is mapped. Sources are recorded in `data/windows-managers.mjs`. Scoop requires the existing official Main/Extras buckets; Chocolatey explicitly uses the Community Repository. Community installer scripts and their required permissions must be reviewed. AppAnvil does not bootstrap package managers, change execution policy, disable checksum verification or silently skip incompatible selections. Existing packages are checked by their selected manager. Native installations are not executed by browser tests.
