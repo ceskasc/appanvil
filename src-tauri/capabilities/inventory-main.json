@@ -14,6 +14,7 @@
     "allow-native-install-managers",
     "allow-install-packages",
     "allow-update-managers",
-    "allow-scan-updates"
+    "allow-scan-updates",
+    "allow-update-flatpak"
   ]
 }

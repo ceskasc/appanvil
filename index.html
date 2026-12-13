@@ -30,7 +30,7 @@
   <link rel="preload" as="font" type="font/woff" href="./assets/space-grotesk.woff" crossorigin>
   <script src="./theme.js"></script>
   <link rel="stylesheet" href="./styles.css?v=9">
-  <script type="module" src="./app.js?v=17"></script>
+  <script type="module" src="./app.js?v=18"></script>
 </head>
 <body>
   <a class="skip-link" href="#apps" data-i18n="skip">Uygulamalara geç</a>
@@ -60,7 +60,7 @@
 
     <div class="studio-stats" aria-label="AppAnvil"><div><strong id="studioAppCount">179</strong><span data-i18n="statApps">Uygulama</span></div><div><strong id="studioPlatformCount">5</strong><span data-i18n="statPlatforms">Platform</span></div><div><strong id="studioManagerCount">9</strong><span data-i18n="statManagers">Paket yöneticisi</span></div><div><strong id="studioPresetCount">8</strong><span data-i18n="statProfiles">Kurulum profili</span></div></div>
     <section class="inventory-panel" id="inventoryPanel" hidden aria-labelledby="inventoryTitle"><h2 id="inventoryTitle"></h2><p id="inventoryDescription"></p><div class="inventory-controls"><label for="inventoryManager" id="inventoryLabel"></label><select id="inventoryManager"></select><button class="button-primary" id="inventoryScan" type="button" disabled></button></div><p id="inventoryStatus" role="status" aria-live="polite"></p><ul id="inventoryResults"></ul></section>
-    <section class="inventory-panel" id="updatePanel" hidden aria-labelledby="updateTitle"><h2 id="updateTitle"></h2><p id="updateDescription"></p><div class="inventory-controls"><label for="updateManager" id="updateLabel"></label><select id="updateManager"></select><button class="button-primary" id="updateScan" type="button" disabled></button></div><p id="updateStatus" role="status" aria-live="polite"></p><p id="updateChecked"></p><ul id="updateResults"></ul></section>
+    <section class="inventory-panel" id="updatePanel" hidden aria-labelledby="updateTitle"><h2 id="updateTitle"></h2><p id="updateDescription"></p><div class="inventory-controls"><label for="updateManager" id="updateLabel"></label><select id="updateManager"></select><button class="button-primary" id="updateScan" type="button" disabled></button></div><p id="updateStatus" role="status" aria-live="polite"></p><p id="updateChecked"></p><ul id="updateResults"></ul><button class="button-primary" id="updateApply" type="button" hidden disabled></button><p id="updateApplyStatus" role="status" aria-live="polite"></p></section>
     <section class="app-workspace" id="apps" aria-labelledby="catalogTitle">
       <div class="studio-section-heading"><p class="eyebrow">01 / DISCOVER</p><h2 id="catalogTitle" data-i18n="catalogTitle">Uygulama kataloğu</h2></div>
       <div class="workspace-toolbar">
@@ -83,7 +83,7 @@
           <nav class="category-tabs" id="categoryTabs" aria-label="Kategoriler"></nav>
           <div class="quick-picks" id="quickPicks"><span data-i18n="quick">Hızlı seçim:</span><button type="button" data-preset="daily" data-i18n="daily">Günlük</button><button type="button" data-preset="work" data-i18n="work">İş ve üretkenlik</button><button type="button" data-preset="developer" data-i18n="developer">Geliştirme</button><button type="button" data-preset="gaming" data-i18n="gaming">Oyun</button><button type="button" data-preset="design" data-i18n="design">Tasarım</button><button type="button" data-preset="student" data-i18n="student">Öğrenci</button><button type="button" data-preset="privacy" data-i18n="privacy">Gizlilik</button><button type="button" data-preset="creator" data-i18n="creator">İçerik üretimi</button></div>
           <div class="explorer-tools"><label><span data-i18n="managerTitle">Paket yöneticisi</span><select id="catalogManager"></select></label><label><span data-i18n="sortTitle">Sıralama</span><select id="catalogSort"><option value="default" data-i18n="sortDefault">Önerilen</option><option value="az">A–Z</option><option value="za">Z–A</option></select></label></div>
-          <div class="catalog" id="catalog"></div>
+          <section class="recommend-panel" id="recommendPanel" hidden aria-labelledby="recommendTitle"><h3 id="recommendTitle" data-i18n="recommendTitle">Akıllı çalışma ortamı</h3><p data-i18n="recommendNote">Amacını yaz; cihazında çalışan kural tabanlı öneriler oluştur.</p><label for="recommendQuery" data-i18n="recommendLabel">Çalışma amacın</label><input id="recommendQuery" maxlength="500" type="text" autocomplete="off"><button type="button" id="recommendButton" class="button-outline" data-i18n="recommendRun">Öneri oluştur</button><p id="recommendStatus" role="status"></p><ul id="recommendResults"></ul><button type="button" id="recommendApply" class="button-primary" hidden data-i18n="recommendAdd">Önerileri listeme ekle</button></section><div class="catalog" id="catalog"></div>
           <div class="empty-state" id="emptyState" hidden><h3 data-i18n="emptyTitle">Bir eşleşme bulamadık.</h3><p data-i18n="emptyCopy">Başka bir isim veya kategori deneyebilirsin.</p><button class="text-button" id="resetFilters" type="button" data-i18n="resetFilters">Filtreleri temizle</button></div>
         </div>
 

@@ -5,6 +5,11 @@ mod install;
 mod updates;
 
 #[tauri::command]
+async fn update_flatpak(app: tauri::AppHandle, ids: Vec<String>) -> Result<Vec<(String,String)>,String> {
+    tauri::async_runtime::spawn_blocking(move || install::update_flatpak(app,ids)).await.map_err(|_| "Update worker failed".to_string())?
+}
+
+#[tauri::command]
 fn update_managers() -> Vec<&'static str> { updates::managers() }
 
 #[tauri::command]
@@ -43,7 +48,7 @@ async fn scan_inventory(manager: String) -> Result<Vec<String>, String> {
 fn main() {
     tauri::Builder::default()
         .plugin(tauri_plugin_dialog::init())
-        .invoke_handler(tauri::generate_handler![inventory_managers, scan_inventory, native_install_available, install_flatpak, install_progress, native_install_managers, install_packages, update_managers, scan_updates])
+        .invoke_handler(tauri::generate_handler![inventory_managers, scan_inventory, native_install_available, install_flatpak, install_progress, native_install_managers, install_packages, update_managers, scan_updates, update_flatpak])
         .run(tauri::generate_context!())
         .expect("could not start AppAnvil Desktop");
 }
