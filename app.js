@@ -1,8 +1,11 @@
 import { APPS } from './data/catalog.mjs?v=4';
 import { PLATFORMS, isMobilePlatform, detectPlatform, filterApps, buildScript } from './data/model.mjs?v=2';
 
+import { presetIds, exportWorkspace, importWorkspace } from './data/workspace.mjs';
+
 const COPY = {
   tr: {
+    gaming:'Oyun',design:'Tasarım',student:'Öğrenci',privacy:'Gizlilik',creator:'İçerik üretimi',workspaceTitle:'Çalışma ortamı',workspaceNote:'Listeni yedekle veya başka cihazdan içe aktar.',exportWorkspace:'.anvil indir',importWorkspace:'İçe aktar',workspaceSaved:'Çalışma ortamı indirildi.',workspaceImported:'Çalışma ortamı listene eklendi.',workspaceError:'Dosya geçersiz veya katalogla uyumsuz.',
     skip:'Uygulamalara geç',portfolio:'Portfolyo ↗',eyebrow:'CESKACAN / DİJİTAL ARAÇLAR',title:'Seç. Kur. Başla.',
     introDesktop:'Uygulamalarını seç. Bilgisayarın için tek bir kurulum dosyası hazırla. Sade, hızlı ve sana göre.',
     introMobile:'Telefonuna uygun uygulamaları bul. Doğrudan resmî mağazadan aç, kolayca yükle.',
@@ -24,6 +27,7 @@ const COPY = {
     dialogNote:'Kurulum sürümleri, uygulamaların lisansları ve gerekli izinler paket kaynağına göre belirlenir. AppAnvil uygulama dosyalarını yeniden paketlemez.'
   },
   en: {
+    gaming:'Gaming',design:'Design',student:'Student',privacy:'Privacy',creator:'Content creation',workspaceTitle:'Workspace',workspaceNote:'Back up your selection or import it from another device.',exportWorkspace:'Export .anvil',importWorkspace:'Import',workspaceSaved:'Workspace downloaded.',workspaceImported:'Workspace merged into your selection.',workspaceError:'Invalid or incompatible workspace file.',
     skip:'Skip to apps',portfolio:'Portfolio ↗',eyebrow:'CESKACAN / DIGITAL TOOLS',title:'Pick. Install. Begin.',
     introDesktop:'Choose your apps. Prepare one setup file for your computer. Simple, quick and entirely yours.',
     introMobile:'Find apps for your phone. Open their official store pages and install with a tap.',
@@ -117,6 +121,7 @@ function renderSelection() {
   $('selectionList').innerHTML=apps.map(app=>`<li><img src="./${app.icon}" width="23" height="23" alt=""><span>${escape(app.name)}</span><button class="remove-app" type="button" data-remove="${app.id}" aria-label="${escape(app.name+' · '+t('remove'))}">×</button></li>`).join('');
   $('prepareButton').disabled=apps.length===0;
   $('clearButton').disabled=apps.length===0;
+  $('exportWorkspace').disabled=apps.length===0 || mobile();
   $('selectionPanel').hidden=mobile();
   $('mobileTray').hidden=mobile() || apps.length===0;
   $('quickPicks').hidden=mobile();
@@ -172,10 +177,28 @@ document.querySelectorAll('.platform-button').forEach(button=>{
 });
 $('quickPicks').addEventListener('click',event=>{
   const button=event.target.closest('[data-preset]');if(!button || mobile())return;
-  const browser=APPS.find(app=>['chrome','firefox'].includes(app.id) && app[state.platform])?.id;
-  const presets={daily:[browser,'7zip','vlc','spotify','whatsapp'],work:['slack','zoom','notion','libreoffice'],developer:['vscode','git','github-desktop','docker']};
-  presets[button.dataset.preset].forEach(id=>{if(APPS.some(app=>app.id===id && app[state.platform]))state.selected[state.platform].add(id);});
+  for(const id of presetIds(APPS,state.platform,button.dataset.preset))state.selected[state.platform].add(id);
   resetFilters();renderSelection();save();toast(t('presetApplied'));
+});
+$('exportWorkspace').addEventListener('click',()=>{
+  if(mobile() || !chosen().length)return;
+  const json=exportWorkspace(APPS,state.platform,chosen().map(app=>app.id));
+  const url=URL.createObjectURL(new Blob([json],{type:'application/json'}));
+  const link=document.createElement('a');link.href=url;link.download='appanvil-'+state.platform+'.anvil';
+  document.body.append(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(url),1500);
+  toast(t('workspaceSaved'));
+});
+$('importWorkspace').addEventListener('click',()=>$('workspaceFile').click());
+$('workspaceFile').addEventListener('change',async event=>{
+  const file=event.target.files?.[0];event.target.value='';
+  if(!file)return;
+  try {
+    if(file.size>65536)throw new Error('File too large');
+    const workspace=importWorkspace(APPS,await file.text());
+    for(const id of workspace.ids)state.selected[workspace.platform].add(id);
+    state.platform=workspace.platform;state.category='all';state.search='';$('searchInput').value='';
+    updatePlatform();toast(t('workspaceImported'));
+  } catch (_) {toast(t('workspaceError'));}
 });
 $('clearButton').addEventListener('click',()=>{state.selected[state.platform].clear();renderCatalog();renderSelection();save();});
 $('prepareButton').addEventListener('click',event=>openSetup(event.currentTarget));
