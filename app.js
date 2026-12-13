@@ -171,7 +171,7 @@ function toggleSelection(id,checked) {
   if(input){input.checked=checked;input.closest('.app-card').classList.toggle('is-selected',checked);}
   renderSelection();save();
 }
-function currentScript(){return generateSetup(APPS,state.platform,chosen().map(app=>app.id),setupManager);}
+function currentScript(){return generateSetup(APPS,state.platform,chosen().map(app=>app.id),state.platform==='macos'?'homebrew':setupManager);}
 function populateDialog() {
   const apps=chosen();
   const linux=state.platform==='linux',windows=state.platform==='windows';
