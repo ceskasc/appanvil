@@ -1,5 +1,13 @@
 # Changelog
 
+## 3.0.0-rc.3 — unreleased
+
+- Native Desktop AI requests with explicit confirmation and a real local Ollama CLI model smoke test.
+- CI installer installation/mount and actual WebView readiness gate on all three runner platforms.
+- Permanent unsigned preview assets attached only to a verified exact-commit source prerelease.
+- Rust lockfile proposal workflow with separate review branch; locked builds after resolution.
+- Digital signing/notarization and third-party application install/update smoke tests on real user devices remain pending.
+
 ## 3.0.0-rc.2 — unreleased
 
 - Optional Ollama CLI adapter with strict catalog-only structured responses, bounded output and no automatic execution.
