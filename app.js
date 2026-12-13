@@ -7,9 +7,12 @@ import { aptCompatibility, buildAptScript } from './data/apt.mjs';
 
 import { windowsCompatibility, buildWindowsScript } from './data/windows-managers.mjs';
 
+import { linuxCompatibility, buildLinuxScript } from './data/linux-managers.mjs';
+
 let setupManager='flatpak';
 const COPY = {
   tr: {
+    dnfIntro:'Fedora paketleri mevcut DNF kaynaklarından kurulur.',dnfSteps:['Fedora ve DNF kullandığını doğrula.','Terminal’de komutları inceleyip çalıştır.','Paket ve yönetici onaylarını değerlendir.'],pacmanIntro:'Arch Linux x86_64 paketleri. Kısmi sistem güncellemeleri desteklenmez.',pacmanSteps:['Önce sudo pacman -Syu ile sistemi tamamen güncelle.','Komutları incele ve Terminal’de çalıştır.','Güncel sistem onayını ve paket onaylarını değerlendir.'],snapIntro:'Snap önceden kurulu olmalı. Yalnızca stable kanalındaki normal kurulumlar desteklenir.',snapSteps:['Snap ve snapd’nin hazır olduğunu doğrula.','Komutları incele ve Terminal’de çalıştır.','Gerekli yönetici izinlerini değerlendir.'],
     scoopIntro:'Scoop önceden kurulu olmalı; gerekli Main ve Extras kaynaklarının resmî olduğundan emin ol. Topluluk paketleri kurulum betikleri çalıştırabilir.',chocolateyIntro:'Chocolatey CLI 2 veya sonrası önceden kurulu olmalı. Topluluk paketlerinin kurulum betiklerini ve izinlerini incele.',scoopSteps:['Scoop ve gerekli resmî kaynakları doğrula.','PowerShell’i normal kullanıcı olarak aç.','Komutları inceleyip çalıştır.'],chocolateySteps:['Chocolatey CLI 2 veya sonrasını doğrula.','Gerekli yönetici izinleriyle PowerShell’i aç.','Komutları ve paket onaylarını incele.'],windowsManagerNote:'Scoop ve Chocolatey seçenekleri yalnızca tüm seçilen uygulamalar destekleniyorsa etkinleşir.',
     managerTitle:'Paket yöneticisi',aptAvailable:'APT yalnızca Debian 13 için doğrulanmıştır. Mevcut paket kaynakların kullanılır.',aptUnavailable:'APT seçilen uygulamaların tamamını desteklemiyor. Flatpak kullanabilir veya seçimlerini değiştirebilirsin.',aptIntro:'Debian paketleri mevcut APT kaynaklarından kurulur. Yönetici yetkisi ve kurulum onayı gerekebilir.',aptSteps:['Debian 13 kullandığını ve APT’nin hazır olduğunu doğrula.','Komutları incele ve Terminal’de çalıştır.','Paket yöneticisinin istediği kurulum onaylarını değerlendir.'],
     gaming:'Oyun',design:'Tasarım',student:'Öğrenci',privacy:'Gizlilik',creator:'İçerik üretimi',workspaceTitle:'Çalışma ortamı',workspaceNote:'Listeni yedekle veya başka cihazdan içe aktar.',exportWorkspace:'.anvil indir',importWorkspace:'İçe aktar',workspaceSaved:'Çalışma ortamı indirildi.',workspaceImported:'Çalışma ortamı listene eklendi.',workspaceError:'Dosya geçersiz veya katalogla uyumsuz.',
@@ -34,6 +37,7 @@ const COPY = {
     dialogNote:'Kurulum sürümleri, uygulamaların lisansları ve gerekli izinler paket kaynağına göre belirlenir. AppAnvil uygulama dosyalarını yeniden paketlemez.'
   },
   en: {
+    dnfIntro:'Fedora packages use your existing DNF repositories.',dnfSteps:['Confirm you use Fedora with DNF.','Review and run the commands in Terminal.','Review package and administrator confirmations.'],pacmanIntro:'Arch Linux x86_64 packages. Partial system upgrades are unsupported.',pacmanSteps:['First fully update your system with sudo pacman -Syu.','Review and run the commands in Terminal.','Confirm your system is up to date and review package prompts.'],snapIntro:'Snap must already be installed. Only normal stable-channel installations are supported.',snapSteps:['Confirm Snap and snapd are ready.','Review and run the commands in Terminal.','Review required administrator permissions.'],
     scoopIntro:'Scoop must already be installed with the required official Main and Extras buckets. Community packages may execute installer scripts.',chocolateyIntro:'Chocolatey CLI 2 or newer must already be installed. Review community installer scripts and required permissions.',scoopSteps:['Verify Scoop and the required official buckets.','Open PowerShell as a normal user.','Review and run the commands.'],chocolateySteps:['Verify Chocolatey CLI 2 or newer.','Open PowerShell with the required administrator permissions.','Review the commands and package confirmations.'],windowsManagerNote:'Scoop and Chocolatey are enabled only when every selected app is supported.',
     managerTitle:'Package manager',aptAvailable:'APT mappings are verified for Debian 13 only. Your existing package sources are used.',aptUnavailable:'APT does not cover all selected apps. Use Flatpak or change your selection.',aptIntro:'Debian packages are installed from your existing APT sources. Administrator privileges and confirmation may be required.',aptSteps:['Confirm you use Debian 13 and have APT installed.','Review the commands and run them in Terminal.','Review any installation confirmations from the package manager.'],
     gaming:'Gaming',design:'Design',student:'Student',privacy:'Privacy',creator:'Content creation',workspaceTitle:'Workspace',workspaceNote:'Back up your selection or import it from another device.',exportWorkspace:'Export .anvil',importWorkspace:'Import',workspaceSaved:'Workspace downloaded.',workspaceImported:'Workspace merged into your selection.',workspaceError:'Invalid or incompatible workspace file.',
@@ -154,19 +158,19 @@ function toggleSelection(id,checked) {
   if(input){input.checked=checked;input.closest('.app-card').classList.toggle('is-selected',checked);}
   renderSelection();save();
 }
-function currentScript(){const ids=chosen().map(app=>app.id);if(state.platform==='linux'&&setupManager==='apt')return buildAptScript(APPS,ids);if(state.platform==='windows'&&['scoop','chocolatey'].includes(setupManager))return buildWindowsScript(APPS,setupManager,ids);return buildScript(APPS,state.platform,ids);}
+function currentScript(){const ids=chosen().map(app=>app.id);if(state.platform==='linux'&&setupManager==='apt')return buildAptScript(APPS,ids);if(state.platform==='linux'&&['dnf','pacman','snap'].includes(setupManager))return buildLinuxScript(APPS,setupManager,ids);if(state.platform==='windows'&&['scoop','chocolatey'].includes(setupManager))return buildWindowsScript(APPS,setupManager,ids);return buildScript(APPS,state.platform,ids);}
 function populateDialog() {
   const apps=chosen();
   const linux=state.platform==='linux',windows=state.platform==='windows';
   const ids=apps.map(app=>app.id);
   const compatible=linux&&aptCompatibility(APPS,ids);
-  const options=windows?[['winget','WinGet',true],['scoop','Scoop',windowsCompatibility(APPS,'scoop',ids)],['chocolatey','Chocolatey',windowsCompatibility(APPS,'chocolatey',ids)]]:[['flatpak','Flatpak',true],['apt','APT (Debian 13)',compatible]];
+  const options=windows?[['winget','WinGet',true],['scoop','Scoop',windowsCompatibility(APPS,'scoop',ids)],['chocolatey','Chocolatey',windowsCompatibility(APPS,'chocolatey',ids)]]:[['flatpak','Flatpak',true],['apt','APT (Debian 13)',compatible],['dnf','DNF (Fedora)',linuxCompatibility(APPS,'dnf',ids)],['pacman','Pacman (Arch x86_64)',linuxCompatibility(APPS,'pacman',ids)],['snap','Snap',linuxCompatibility(APPS,'snap',ids)]];
   if(!options.some(([value,,ok])=>value===setupManager&&ok))setupManager=options[0][0];
   $('packageManager').hidden=!(linux||windows);
   $('managerSelect').replaceChildren(...options.map(([value,label,ok])=>{const option=new Option(label,value);option.disabled=!ok;return option;}));
   $('managerSelect').value=setupManager;
   $('managerNote').textContent=windows?t('windowsManagerNote'):t(compatible?'aptAvailable':'aptUnavailable');
-  const alternate=['apt','scoop','chocolatey'].includes(setupManager);
+  const alternate=['apt','scoop','chocolatey','dnf','pacman','snap'].includes(setupManager);
   $('setupPlatform').textContent=PLATFORM_NAMES[state.platform]+' / '+apps.length+' '+t('available');
   $('setupIntro').textContent=t(alternate?setupManager+'Intro':'dialogIntro');
   $('setupSummary').innerHTML=apps.map(app=>`<img src="./${app.icon}" width="30" height="30" alt="${escape(app.name)}" title="${escape(app.name)}">`).join('');
@@ -234,7 +238,7 @@ $('downloadButton').addEventListener('click',()=>{
   const windows=state.platform==='windows';
   const blob=new Blob([windows?'\ufeff':'',script],{type:'text/plain;charset=utf-8'});
   const url=URL.createObjectURL(blob);const link=document.createElement('a');
-  link.href=url;link.download=`appanvil-${state.platform}${['apt','scoop','chocolatey'].includes(setupManager)?'-'+setupManager:''}-setup.${windows?'ps1':'sh'}`;
+  link.href=url;link.download=`appanvil-${state.platform}${['apt','scoop','chocolatey','dnf','pacman','snap'].includes(setupManager)?'-'+setupManager:''}-setup.${windows?'ps1':'sh'}`;
   document.body.append(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(url),1500);toast(t('downloadStarted'));
 });
 $('copyButton').addEventListener('click',async()=>{
