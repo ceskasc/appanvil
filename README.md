@@ -88,4 +88,20 @@ Filter the current platform by its available package managers, combine the filte
 
 ## Studio interface
 
-The responsive Studio layout presents a standalone AppAnvil brand, catalog statistics computed from the current data, a local-first setup workflow illustration, accessible platform and catalog controls, and the existing workspace/selection panels. The illustration is not an executable terminal or a released CLI. All interactions remain local to the browser.
+The responsive Studio layout presents a standalone AppAnvil brand, catalog statistics computed from the current data, a local-first setup workflow illustration, accessible platform and catalog controls, and the existing workspace/selection panels. The illustration is not an executable terminal. The separate CLI can be run locally from this repository. All interactions remain local to the browser.
+
+## AppAnvil CLI (initial release candidate)
+
+Requires Node.js 22.12 or newer. Run from the repository directory; no runtime npm dependencies are required. The CLI is not yet published as an npm package.
+
+```sh
+node cli/appanvil.mjs search git --platform windows --manager scoop
+node cli/appanvil.mjs info git
+node cli/appanvil.mjs profiles --platform linux
+node cli/appanvil.mjs workspace --platform windows --profile developer > developer.anvil
+node cli/appanvil.mjs validate developer.anvil
+node cli/appanvil.mjs script --file developer.anvil > setup.ps1
+node cli/appanvil.mjs script --platform linux --manager apt gimp vlc > setup.sh
+```
+
+The same commands can be run with `npm run --silent cli --` in place of `node cli/appanvil.mjs`. The CLI shares strict package selection and script generation with the web interface. It never executes a generated script, launches an installer or contacts a package manager. Errors go to stderr and return a non-zero exit status; successful workspace and script data go to stdout. The examples use a shell that preserves stdout encoding; on Windows use a suitable modern shell or review the saved file encoding before execution. Always inspect the generated script before running it. Native installation and a packaged desktop application remain future work.
