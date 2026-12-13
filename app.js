@@ -5,9 +5,12 @@ import { presetIds, exportWorkspace, importWorkspace } from './data/workspace.mj
 
 import { aptCompatibility, buildAptScript } from './data/apt.mjs';
 
+import { windowsCompatibility, buildWindowsScript } from './data/windows-managers.mjs';
+
 let setupManager='flatpak';
 const COPY = {
   tr: {
+    scoopIntro:'Scoop önceden kurulu olmalı; gerekli Main ve Extras kaynaklarının resmî olduğundan emin ol. Topluluk paketleri kurulum betikleri çalıştırabilir.',chocolateyIntro:'Chocolatey CLI 2 veya sonrası önceden kurulu olmalı. Topluluk paketlerinin kurulum betiklerini ve izinlerini incele.',scoopSteps:['Scoop ve gerekli resmî kaynakları doğrula.','PowerShell’i normal kullanıcı olarak aç.','Komutları inceleyip çalıştır.'],chocolateySteps:['Chocolatey CLI 2 veya sonrasını doğrula.','Gerekli yönetici izinleriyle PowerShell’i aç.','Komutları ve paket onaylarını incele.'],windowsManagerNote:'Scoop ve Chocolatey seçenekleri yalnızca tüm seçilen uygulamalar destekleniyorsa etkinleşir.',
     managerTitle:'Paket yöneticisi',aptAvailable:'APT yalnızca Debian 13 için doğrulanmıştır. Mevcut paket kaynakların kullanılır.',aptUnavailable:'APT seçilen uygulamaların tamamını desteklemiyor. Flatpak kullanabilir veya seçimlerini değiştirebilirsin.',aptIntro:'Debian paketleri mevcut APT kaynaklarından kurulur. Yönetici yetkisi ve kurulum onayı gerekebilir.',aptSteps:['Debian 13 kullandığını ve APT’nin hazır olduğunu doğrula.','Komutları incele ve Terminal’de çalıştır.','Paket yöneticisinin istediği kurulum onaylarını değerlendir.'],
     gaming:'Oyun',design:'Tasarım',student:'Öğrenci',privacy:'Gizlilik',creator:'İçerik üretimi',workspaceTitle:'Çalışma ortamı',workspaceNote:'Listeni yedekle veya başka cihazdan içe aktar.',exportWorkspace:'.anvil indir',importWorkspace:'İçe aktar',workspaceSaved:'Çalışma ortamı indirildi.',workspaceImported:'Çalışma ortamı listene eklendi.',workspaceError:'Dosya geçersiz veya katalogla uyumsuz.',
     skip:'Uygulamalara geç',portfolio:'Portfolyo ↗',eyebrow:'CESKACAN / DİJİTAL ARAÇLAR',title:'Seç. Kur. Başla.',
@@ -31,6 +34,7 @@ const COPY = {
     dialogNote:'Kurulum sürümleri, uygulamaların lisansları ve gerekli izinler paket kaynağına göre belirlenir. AppAnvil uygulama dosyalarını yeniden paketlemez.'
   },
   en: {
+    scoopIntro:'Scoop must already be installed with the required official Main and Extras buckets. Community packages may execute installer scripts.',chocolateyIntro:'Chocolatey CLI 2 or newer must already be installed. Review community installer scripts and required permissions.',scoopSteps:['Verify Scoop and the required official buckets.','Open PowerShell as a normal user.','Review and run the commands.'],chocolateySteps:['Verify Chocolatey CLI 2 or newer.','Open PowerShell with the required administrator permissions.','Review the commands and package confirmations.'],windowsManagerNote:'Scoop and Chocolatey are enabled only when every selected app is supported.',
     managerTitle:'Package manager',aptAvailable:'APT mappings are verified for Debian 13 only. Your existing package sources are used.',aptUnavailable:'APT does not cover all selected apps. Use Flatpak or change your selection.',aptIntro:'Debian packages are installed from your existing APT sources. Administrator privileges and confirmation may be required.',aptSteps:['Confirm you use Debian 13 and have APT installed.','Review the commands and run them in Terminal.','Review any installation confirmations from the package manager.'],
     gaming:'Gaming',design:'Design',student:'Student',privacy:'Privacy',creator:'Content creation',workspaceTitle:'Workspace',workspaceNote:'Back up your selection or import it from another device.',exportWorkspace:'Export .anvil',importWorkspace:'Import',workspaceSaved:'Workspace downloaded.',workspaceImported:'Workspace merged into your selection.',workspaceError:'Invalid or incompatible workspace file.',
     skip:'Skip to apps',portfolio:'Portfolio ↗',eyebrow:'CESKACAN / DIGITAL TOOLS',title:'Pick. Install. Begin.',
@@ -150,24 +154,29 @@ function toggleSelection(id,checked) {
   if(input){input.checked=checked;input.closest('.app-card').classList.toggle('is-selected',checked);}
   renderSelection();save();
 }
-function currentScript(){const ids=chosen().map(app=>app.id);return state.platform==='linux'&&setupManager==='apt'?buildAptScript(APPS,ids):buildScript(APPS,state.platform,ids);}
+function currentScript(){const ids=chosen().map(app=>app.id);if(state.platform==='linux'&&setupManager==='apt')return buildAptScript(APPS,ids);if(state.platform==='windows'&&['scoop','chocolatey'].includes(setupManager))return buildWindowsScript(APPS,setupManager,ids);return buildScript(APPS,state.platform,ids);}
 function populateDialog() {
   const apps=chosen();
-  const linux=state.platform==='linux';const compatible=linux&&aptCompatibility(APPS,apps.map(app=>app.id));
-  if(!compatible)setupManager='flatpak';
-  $('linuxManager').hidden=!linux;$('managerSelect').options[1].disabled=!compatible;$('managerSelect').value=setupManager;
-  $('managerNote').textContent=t(compatible?'aptAvailable':'aptUnavailable');
-  const apt=linux&&setupManager==='apt';
+  const linux=state.platform==='linux',windows=state.platform==='windows';
+  const ids=apps.map(app=>app.id);
+  const compatible=linux&&aptCompatibility(APPS,ids);
+  const options=windows?[['winget','WinGet',true],['scoop','Scoop',windowsCompatibility(APPS,'scoop',ids)],['chocolatey','Chocolatey',windowsCompatibility(APPS,'chocolatey',ids)]]:[['flatpak','Flatpak',true],['apt','APT (Debian 13)',compatible]];
+  if(!options.some(([value,,ok])=>value===setupManager&&ok))setupManager=options[0][0];
+  $('packageManager').hidden=!(linux||windows);
+  $('managerSelect').replaceChildren(...options.map(([value,label,ok])=>{const option=new Option(label,value);option.disabled=!ok;return option;}));
+  $('managerSelect').value=setupManager;
+  $('managerNote').textContent=windows?t('windowsManagerNote'):t(compatible?'aptAvailable':'aptUnavailable');
+  const alternate=['apt','scoop','chocolatey'].includes(setupManager);
   $('setupPlatform').textContent=PLATFORM_NAMES[state.platform]+' / '+apps.length+' '+t('available');
-  $('setupIntro').textContent=t(apt?'aptIntro':'dialogIntro');
+  $('setupIntro').textContent=t(alternate?setupManager+'Intro':'dialogIntro');
   $('setupSummary').innerHTML=apps.map(app=>`<img src="./${app.icon}" width="30" height="30" alt="${escape(app.name)}" title="${escape(app.name)}">`).join('');
-  $('setupSteps').innerHTML=t(apt?'aptSteps':state.platform+'Steps').map(step=>'<li>'+escape(step)+'</li>').join('');
+  $('setupSteps').innerHTML=t(alternate?setupManager+'Steps':state.platform+'Steps').map(step=>'<li>'+escape(step)+'</li>').join('');
   $('scriptPreview').textContent=currentScript();
   $('dialogNote').textContent=t('dialogNote');
 }
 function openSetup(trigger) {
   if(mobile() || !chosen().length)return;
-  setupManager='flatpak';dialogTrigger=trigger;populateDialog();$('setupDialog').showModal();
+  setupManager=state.platform==='windows'?'winget':'flatpak';dialogTrigger=trigger;populateDialog();$('setupDialog').showModal();
 }
 function resetFilters() {state.search='';state.category='all';$('searchInput').value='';renderCategories();renderCatalog();}
 
@@ -218,14 +227,14 @@ $('viewSelectionButton').addEventListener('click',()=>$('selectionPanel').scroll
 $('closeDialog').addEventListener('click',()=>$('setupDialog').close());
 $('setupDialog').addEventListener('click',event=>{if(event.target!==$('setupDialog'))return;const box=event.target.getBoundingClientRect();if(event.clientX<box.left||event.clientX>box.right||event.clientY<box.top||event.clientY>box.bottom)event.target.close();});
 $('setupDialog').addEventListener('close',()=>dialogTrigger?.focus());
-$('managerSelect').addEventListener('change',event=>{setupManager=event.target.value==='apt'?'apt':'flatpak';populateDialog();});
+$('managerSelect').addEventListener('change',event=>{setupManager=event.target.value;populateDialog();});
 $('downloadButton').addEventListener('click',()=>{
   if(!chosen().length || mobile())return;
   const script=currentScript();
   const windows=state.platform==='windows';
   const blob=new Blob([windows?'\ufeff':'',script],{type:'text/plain;charset=utf-8'});
   const url=URL.createObjectURL(blob);const link=document.createElement('a');
-  link.href=url;link.download=`appanvil-${state.platform}${state.platform==='linux'&&setupManager==='apt'?'-apt':''}-setup.${windows?'ps1':'sh'}`;
+  link.href=url;link.download=`appanvil-${state.platform}${['apt','scoop','chocolatey'].includes(setupManager)?'-'+setupManager:''}-setup.${windows?'ps1':'sh'}`;
   document.body.append(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(url),1500);toast(t('downloadStarted'));
 });
 $('copyButton').addEventListener('click',async()=>{
