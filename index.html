@@ -29,8 +29,8 @@
   <link rel="preload" as="font" type="font/woff" href="./assets/dm-sans.woff" crossorigin>
   <link rel="preload" as="font" type="font/woff" href="./assets/space-grotesk.woff" crossorigin>
   <script src="./theme.js"></script>
-  <link rel="stylesheet" href="./styles.css?v=4">
-  <script type="module" src="./app.js?v=8"></script>
+  <link rel="stylesheet" href="./styles.css?v=5">
+  <script type="module" src="./app.js?v=9"></script>
 </head>
 <body>
   <a class="skip-link" href="#apps" data-i18n="skip">Uygulamalara geç</a>
@@ -82,6 +82,7 @@
         <div class="catalog-column" id="catalogPanel" role="tabpanel" aria-label="Uygulamalar">
           <nav class="category-tabs" id="categoryTabs" aria-label="Kategoriler"></nav>
           <div class="quick-picks" id="quickPicks"><span data-i18n="quick">Hızlı seçim:</span><button type="button" data-preset="daily" data-i18n="daily">Günlük</button><button type="button" data-preset="work" data-i18n="work">İş ve üretkenlik</button><button type="button" data-preset="developer" data-i18n="developer">Geliştirme</button><button type="button" data-preset="gaming" data-i18n="gaming">Oyun</button><button type="button" data-preset="design" data-i18n="design">Tasarım</button><button type="button" data-preset="student" data-i18n="student">Öğrenci</button><button type="button" data-preset="privacy" data-i18n="privacy">Gizlilik</button><button type="button" data-preset="creator" data-i18n="creator">İçerik üretimi</button></div>
+          <div class="explorer-tools"><label><span data-i18n="managerTitle">Paket yöneticisi</span><select id="catalogManager"></select></label><label><span data-i18n="sortTitle">Sıralama</span><select id="catalogSort"><option value="default" data-i18n="sortDefault">Önerilen</option><option value="az">A–Z</option><option value="za">Z–A</option></select></label></div>
           <div class="catalog" id="catalog"></div>
           <div class="empty-state" id="emptyState" hidden><h3 data-i18n="emptyTitle">Bir eşleşme bulamadık.</h3><p data-i18n="emptyCopy">Başka bir isim veya kategori deneyebilirsin.</p><button class="text-button" id="resetFilters" type="button" data-i18n="resetFilters">Filtreleri temizle</button></div>
         </div>
@@ -120,6 +121,7 @@
     <details class="script-details"><summary data-i18n="showScript">Komutları incele</summary><pre id="scriptPreview" tabindex="0"></pre></details>
     <p class="dialog-note" id="dialogNote"></p>
   </dialog>
+  <dialog class="setup-dialog" id="appDetails" aria-labelledby="detailName"><div class="dialog-header"><div><p class="eyebrow" data-i18n="detailTitle">Uygulama detayları</p><h2 id="detailName"></h2></div><button class="icon-button close-button" id="closeDetails" type="button" aria-label="Kapat">×</button></div><p id="detailDescription"></p><div id="detailPackages"></div><p class="dialog-note" data-i18n="detailNote">Katalog eşleştirmeleri canlı sürüm veya lisans garantisi değildir.</p></dialog>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 </body>
 </html>
