@@ -39,3 +39,5 @@
 .queue-preview{margin-top:14px;padding:12px;border:1px solid var(--line);border-radius:10px}.queue-preview summary{cursor:pointer;min-height:36px;font-weight:650}.queue-preview p{color:var(--muted);font-size:12px}.queue-preview ol{margin:8px 0 0;padding-left:22px}.queue-preview li{padding:6px 0}.queue-preview code{display:block;color:var(--muted);font-size:11px;overflow-wrap:anywhere}
 
 #nativeInstallPanel{margin-top:12px;padding:12px;border:1px solid var(--line);border-radius:10px}#nativeInstallStatus{margin-top:8px;color:var(--muted);font-size:12px}#nativeInstallResults{padding-left:18px;font-size:12px}#nativeInstallResults li{padding:4px 0}
+
+#nativeHistory{margin-top:12px;border-top:1px solid var(--line);padding-top:10px}#nativeHistory summary{cursor:pointer;font-size:13px;font-weight:600}#nativeHistoryList{max-height:180px;overflow:auto;padding:10px 18px;font-size:12px}#nativeClear{min-height:36px;font-size:12px}

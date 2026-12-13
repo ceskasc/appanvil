@@ -29,8 +29,8 @@
   <link rel="preload" as="font" type="font/woff" href="./assets/dm-sans.woff" crossorigin>
   <link rel="preload" as="font" type="font/woff" href="./assets/space-grotesk.woff" crossorigin>
   <script src="./theme.js"></script>
-  <link rel="stylesheet" href="./styles.css?v=7">
-  <script type="module" src="./app.js?v=14"></script>
+  <link rel="stylesheet" href="./styles.css?v=8">
+  <script type="module" src="./app.js?v=15"></script>
 </head>
 <body>
   <a class="skip-link" href="#apps" data-i18n="skip">Uygulamalara geç</a>
@@ -118,7 +118,7 @@
     <details class="queue-preview"><summary data-i18n="queueTitle">Kurulum planı</summary><p data-i18n="queueNote">Sıradaki paketler. Bu önizleme kurulum başlatmaz.</p><ol id="queueItems"></ol></details>
     <ol class="setup-steps" id="setupSteps"></ol>
     <div class="dialog-actions"><button class="button-primary" id="downloadButton" type="button" data-i18n="download">Dosyayı indir ↓</button><button class="button-outline" id="copyButton" type="button" data-i18n="copyCommands">Komutları kopyala</button></div>
-    <div id="nativeInstallPanel" hidden><button class="button-outline" id="nativeInstall" type="button" data-i18n="nativeInstall">Bu cihazda kur (deneysel)</button><p id="nativeInstallStatus" role="status" aria-live="polite"></p><ul id="nativeInstallResults"></ul></div><details class="script-details"><summary data-i18n="showScript">Komutları incele</summary><pre id="scriptPreview" tabindex="0"></pre></details>
+    <div id="nativeInstallPanel" hidden><button class="button-outline" id="nativeInstall" type="button" data-i18n="nativeInstall">Bu cihazda kur (deneysel)</button><p id="nativeInstallStatus" role="status" aria-live="polite"></p><ul id="nativeInstallResults"></ul><details id="nativeHistory" hidden><summary data-i18n="nativeHistory">Bu oturumun kurulum geçmişi</summary><ul id="nativeHistoryList"></ul><button type="button" class="button-outline" id="nativeClear" data-i18n="nativeClear">Geçmişi temizle</button></details></div><details class="script-details"><summary data-i18n="showScript">Komutları incele</summary><pre id="scriptPreview" tabindex="0"></pre></details>
     <p class="dialog-note" id="dialogNote"></p>
   </dialog>
   <dialog class="setup-dialog" id="appDetails" aria-labelledby="detailName"><div class="dialog-header"><div><p class="eyebrow" data-i18n="detailTitle">Uygulama detayları</p><h2 id="detailName"></h2></div><button class="icon-button close-button" id="closeDetails" type="button" aria-label="Kapat">×</button></div><p id="detailDescription"></p><div id="detailPackages"></div><p class="dialog-note" data-i18n="detailNote">Katalog eşleştirmeleri canlı sürüm veya lisans garantisi değildir.</p></dialog>

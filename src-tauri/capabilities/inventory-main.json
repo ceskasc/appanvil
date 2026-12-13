@@ -9,6 +9,7 @@
     "allow-inventory-managers",
     "allow-scan-inventory",
     "allow-native-install-available",
-    "allow-install-flatpak"
+    "allow-install-flatpak",
+    "allow-install-progress"
   ]
 }
