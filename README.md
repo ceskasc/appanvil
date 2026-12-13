@@ -168,3 +168,7 @@ The curated gallery offers four reviewable example workspaces. Users can submit 
 ## Release provenance
 
 The public build metadata is generated at `api/v1/build.json`. The source-prerelease workflow verifies the exact public commit, version and catalog before creating an explicitly marked prerelease. Desktop installer previews are separately built as unsigned NSIS, DMG and DEB artifacts. Do not treat them as signed or production-ready.
+
+### Native Desktop AI
+
+The optional Desktop control sends an explicitly confirmed workspace goal to the fixed loopback Ollama endpoint. Rust constructs the catalog prompt from build-generated trusted metadata, refuses redirects and proxies, limits the response, and validates at most 12 compatible unique catalog IDs. The frontend validates again and requires explicit selection import. Use a trusted local service and installed local model. No automatic installation occurs. Browser builds remain network-free. The dedicated local-model CI workflow downloads a small model and exercises the CLI adapter; desktop model dialogs still require interactive testing.
