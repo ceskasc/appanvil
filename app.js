@@ -24,6 +24,7 @@ let nativeManagers=[],nativeBusy=false;
 const nativeHistory=[];
 const COPY = {
   tr: {
+    localAiNote:'İsteğe bağlı: güvenilir yerel Ollama modelini kullan. Yerel servis uzak bir sağlayıcıya yönlendirebilir.',localAiModel:'Yerel model adı',localAiRun:'AI önerisi oluştur',localAiBusy:'Model yanıtı bekleniyor…',localAiError:'Model önerisi alınamadı. Ollama ve model kurulumunu kontrol et.',
     communityTitle:'Topluluk çalışma ortamları',communityNote:'Editör onaylı örnek listeleri incele. Kendi çalışma ortamını GitHub üzerinden öner. Öneriler herkese açıktır.',communitySubmit:'Çalışma ortamı öner',communityReview:'Listeyi incele',
     shareWorkspace:'Bağlantı oluştur',shareNote:'Bağlantı platformu ve seçili uygulama kimliklerini içerir. Bağlantıyı gören herkes listeyi okuyabilir.',copyShare:'Bağlantıyı kopyala',sharedTitle:'Paylaşılan çalışma ortamı',sharedAccept:'Listeme ekle',sharedDismiss:'Vazgeç',sharedError:'Paylaşılan çalışma ortamı geçersiz.',sharedCopied:'Bağlantı kopyalandı.',
     recommendTitle:'Akıllı çalışma ortamı',recommendNote:'Amacını yaz; yerel, kural tabanlı öneriler oluştur. Yapay zekâ modeli kullanılmaz.',recommendLabel:'Çalışma amacın',recommendRun:'Öneri oluştur',recommendAdd:'Önerileri listeme ekle',recommendEmpty:'Eşleşme bulunamadı. Yazılım, oyun, tasarım veya ofis gibi kelimeler dene.',recommendFound:'Önerilen uygulamalar:',
@@ -56,6 +57,7 @@ const COPY = {
     dialogNote:'Kurulum sürümleri, uygulamaların lisansları ve gerekli izinler paket kaynağına göre belirlenir. AppAnvil uygulama dosyalarını yeniden paketlemez.'
   },
   en: {
+    localAiNote:'Optional: use a trusted local Ollama model. A local service may forward requests to a remote provider.',localAiModel:'Local model name',localAiRun:'Generate AI suggestions',localAiBusy:'Waiting for model response…',localAiError:'Model suggestion failed. Check Ollama and the model installation.',
     communityTitle:'Community workspaces',communityNote:'Explore curated workspaces and propose your own via GitHub. Submissions are public.',communitySubmit:'Submit a workspace',communityReview:'Review workspace',
     shareWorkspace:'Create share link',shareNote:'The link contains the platform and selected application IDs. Anyone with the link can read the selection.',copyShare:'Copy link',sharedTitle:'Shared workspace',sharedAccept:'Add to my selection',sharedDismiss:'Dismiss',sharedError:'Invalid shared workspace.',sharedCopied:'Link copied.',
     recommendTitle:'Smart workspace',recommendNote:'Describe your goal for local, rule-based suggestions. No AI model is used.',recommendLabel:'Your workspace goal',recommendRun:'Generate suggestions',recommendAdd:'Add suggestions to selection',recommendEmpty:'No match. Try coding, gaming, design or office.',recommendFound:'Recommended applications:',
@@ -225,9 +227,9 @@ function openSetup(trigger) {
 }
 function resetFilters() {state.search='';state.category='all';state.manager='all';state.sort='default';$('searchInput').value='';renderCategories();renderCatalog();}
 
-let suggestedIds=[];
+let suggestedIds=[],recommendEpoch=0,aiBusy=false;
 function clearRecommendations(){
- suggestedIds=[];$('recommendResults').replaceChildren();$('recommendStatus').textContent='';$('recommendApply').hidden=true;
+ recommendEpoch++;suggestedIds=[];$('recommendResults').replaceChildren();$('recommendStatus').textContent='';$('recommendApply').hidden=true;
 }
 $('recommendQuery').addEventListener('input',clearRecommendations);
 $('recommendButton').addEventListener('click',()=>{
@@ -239,6 +241,23 @@ $('recommendButton').addEventListener('click',()=>{
   const li=document.createElement('li');li.textContent=APPS.find(a=>a.id===id).name;return li;
  }));
  $('recommendApply').hidden=!suggestedIds.length;
+});
+$('localAiModel').addEventListener('input',clearRecommendations);
+$('localAiRun').addEventListener('click',async()=>{
+ if(mobile()||aiBusy||typeof nativeInvoke!=='function')return;
+ clearRecommendations();
+ const goal=$('recommendQuery').value,model=$('localAiModel').value.trim(),platform=state.platform,epoch=recommendEpoch;
+ if(!goal.trim()||!model){$('recommendStatus').textContent=t('localAiError');return;}
+ aiBusy=true;$('localAiRun').disabled=true;$('recommendStatus').textContent=t('localAiBusy');
+ try{
+  const ids=await nativeInvoke('suggest_local_ai',{platform,goal,model});
+  if(epoch!==recommendEpoch||state.platform!==platform)return;
+  if(!Array.isArray(ids)||ids.length>12)throw Error('Invalid model response');
+  suggestedIds=importWorkspace(APPS,exportWorkspace(APPS,platform,ids)).ids;
+  $('recommendResults').replaceChildren(...suggestedIds.map(id=>{const li=document.createElement('li');li.textContent=APPS.find(a=>a.id===id).name;return li;}));
+  $('recommendStatus').textContent=t('recommendFound')+' '+suggestedIds.length;$('recommendApply').hidden=false;
+ }catch{if(epoch===recommendEpoch)$('recommendStatus').textContent=t('localAiError');}
+ finally{aiBusy=false;$('localAiRun').disabled=false;}
 });
 $('recommendApply').addEventListener('click',()=>{
  if(mobile())return;
@@ -353,6 +372,7 @@ $('setupDialog').addEventListener('click',event=>{if(nativeBusy||event.target!==
 $('setupDialog').addEventListener('close',()=>dialogTrigger?.focus());
 $('managerSelect').addEventListener('change',event=>{setupManager=event.target.value;$('nativeInstallStatus').textContent='';$('nativeInstallResults').replaceChildren();populateDialog();});
 const nativeInvoke=window.__TAURI__?.core?.invoke;
+$('localAiControls').hidden=typeof nativeInvoke!=='function';
 const nativeLabels={installed:'nativeInstalled','already-installed':'nativeSkipped',failed:'nativeFailed',cancelled:'nativeCancelled',pending:'nativePending',running:'nativeRunning'};
 function renderNativeRows(items,rows){
  const byId=new Map(items.map(item=>[item.packageId,item.name]));
