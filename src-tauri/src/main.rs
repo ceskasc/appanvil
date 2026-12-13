@@ -4,6 +4,9 @@ mod inventory;
 mod install;
 
 #[tauri::command]
+fn install_progress() -> (bool, Vec<(String,String)>) { install::progress() }
+
+#[tauri::command]
 fn native_install_available() -> bool { install::available() }
 
 #[tauri::command]
@@ -23,7 +26,7 @@ async fn scan_inventory(manager: String) -> Result<Vec<String>, String> {
 fn main() {
     tauri::Builder::default()
         .plugin(tauri_plugin_dialog::init())
-        .invoke_handler(tauri::generate_handler![inventory_managers, scan_inventory, native_install_available, install_flatpak])
+        .invoke_handler(tauri::generate_handler![inventory_managers, scan_inventory, native_install_available, install_flatpak, install_progress])
         .run(tauri::generate_context!())
         .expect("could not start AppAnvil Desktop");
 }
