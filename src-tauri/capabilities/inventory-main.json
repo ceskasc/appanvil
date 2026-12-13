@@ -1,0 +1,12 @@
+{
+  "identifier": "inventory-main",
+  "description": "Local main window may query package inventories only.",
+  "local": true,
+  "windows": [
+    "main"
+  ],
+  "permissions": [
+    "allow-inventory-managers",
+    "allow-scan-inventory"
+  ]
+}
