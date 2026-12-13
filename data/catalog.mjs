@@ -2702,5 +2702,229 @@ export const APPS = [
       "id": "ente-auth"
     },
     "linux": "io.ente.auth"
+  },
+  {
+    "id": "jq",
+    "name": "jq",
+    "category": "developer",
+    "description": {
+      "tr": "Komut satırında JSON işleme",
+      "en": "Command-line JSON processing"
+    },
+    "icon": "assets/apps/terminal-tool.svg",
+    "macos": {
+      "kind": "formula",
+      "id": "jq"
+    }
+  },
+  {
+    "id": "ripgrep",
+    "name": "ripgrep",
+    "category": "developer",
+    "description": {
+      "tr": "Hızlı kaynak kodu arama",
+      "en": "Fast recursive source-code search"
+    },
+    "icon": "assets/apps/terminal-tool.svg",
+    "macos": {
+      "kind": "formula",
+      "id": "ripgrep"
+    }
+  },
+  {
+    "id": "fzf",
+    "name": "fzf",
+    "category": "utilities",
+    "description": {
+      "tr": "Etkileşimli bulanık arama",
+      "en": "Interactive fuzzy finder"
+    },
+    "icon": "assets/apps/terminal-tool.svg",
+    "macos": {
+      "kind": "formula",
+      "id": "fzf"
+    }
+  },
+  {
+    "id": "fd",
+    "name": "fd",
+    "category": "utilities",
+    "description": {
+      "tr": "Hızlı dosya bulma",
+      "en": "Fast file finder"
+    },
+    "icon": "assets/apps/terminal-tool.svg",
+    "macos": {
+      "kind": "formula",
+      "id": "fd"
+    }
+  },
+  {
+    "id": "bat",
+    "name": "bat",
+    "category": "developer",
+    "description": {
+      "tr": "Sözdizimi vurgulu dosya görüntüleme",
+      "en": "File viewer with syntax highlighting"
+    },
+    "icon": "assets/apps/terminal-tool.svg",
+    "macos": {
+      "kind": "formula",
+      "id": "bat"
+    }
+  },
+  {
+    "id": "neovim",
+    "name": "Neovim",
+    "category": "developer",
+    "description": {
+      "tr": "Genişletilebilir terminal metin editörü",
+      "en": "Extensible terminal text editor"
+    },
+    "icon": "assets/apps/terminal-tool.svg",
+    "macos": {
+      "kind": "formula",
+      "id": "neovim"
+    }
+  },
+  {
+    "id": "ffmpeg",
+    "name": "FFmpeg",
+    "category": "media",
+    "description": {
+      "tr": "Ses ve video dönüştürme araçları",
+      "en": "Audio and video processing tools"
+    },
+    "icon": "assets/apps/terminal-tool.svg",
+    "macos": {
+      "kind": "formula",
+      "id": "ffmpeg"
+    }
+  },
+  {
+    "id": "rclone",
+    "name": "Rclone",
+    "category": "cloud",
+    "description": {
+      "tr": "Bulut depolama eşitleme",
+      "en": "Cloud storage synchronization"
+    },
+    "icon": "assets/apps/terminal-tool.svg",
+    "macos": {
+      "kind": "formula",
+      "id": "rclone"
+    }
+  },
+  {
+    "id": "restic",
+    "name": "Restic",
+    "category": "utilities",
+    "description": {
+      "tr": "Şifreli dosya yedekleme",
+      "en": "Encrypted file backups"
+    },
+    "icon": "assets/apps/terminal-tool.svg",
+    "macos": {
+      "kind": "formula",
+      "id": "restic"
+    }
+  },
+  {
+    "id": "starship",
+    "name": "Starship",
+    "category": "developer",
+    "description": {
+      "tr": "Özelleştirilebilir terminal istemi",
+      "en": "Customizable cross-shell prompt"
+    },
+    "icon": "assets/apps/terminal-tool.svg",
+    "macos": {
+      "kind": "formula",
+      "id": "starship"
+    }
+  },
+  {
+    "id": "uv",
+    "name": "uv",
+    "category": "developer",
+    "description": {
+      "tr": "Python paket ve ortam yönetimi",
+      "en": "Python package and environment management"
+    },
+    "icon": "assets/apps/terminal-tool.svg",
+    "macos": {
+      "kind": "formula",
+      "id": "uv"
+    }
+  },
+  {
+    "id": "deno",
+    "name": "Deno",
+    "category": "developer",
+    "description": {
+      "tr": "JavaScript ve TypeScript çalışma ortamı",
+      "en": "JavaScript and TypeScript runtime"
+    },
+    "icon": "assets/apps/terminal-tool.svg",
+    "macos": {
+      "kind": "formula",
+      "id": "deno"
+    }
+  },
+  {
+    "id": "bun",
+    "name": "Bun",
+    "category": "developer",
+    "description": {
+      "tr": "JavaScript çalışma ortamı ve paket araçları",
+      "en": "JavaScript runtime and package tooling"
+    },
+    "icon": "assets/apps/terminal-tool.svg",
+    "macos": {
+      "kind": "formula",
+      "id": "bun"
+    }
+  },
+  {
+    "id": "go",
+    "name": "Go",
+    "category": "developer",
+    "description": {
+      "tr": "Go programlama dili ve derleyici",
+      "en": "Go programming language and compiler"
+    },
+    "icon": "assets/apps/terminal-tool.svg",
+    "macos": {
+      "kind": "formula",
+      "id": "go"
+    }
+  },
+  {
+    "id": "zoxide",
+    "name": "zoxide",
+    "category": "utilities",
+    "description": {
+      "tr": "Akıllı dizin gezinme",
+      "en": "Smarter directory navigation"
+    },
+    "icon": "assets/apps/terminal-tool.svg",
+    "macos": {
+      "kind": "formula",
+      "id": "zoxide"
+    }
+  },
+  {
+    "id": "eza",
+    "name": "eza",
+    "category": "utilities",
+    "description": {
+      "tr": "Modern dizin listeleme",
+      "en": "Modern directory listing"
+    },
+    "icon": "assets/apps/terminal-tool.svg",
+    "macos": {
+      "kind": "formula",
+      "id": "eza"
+    }
   }
 ];

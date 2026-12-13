@@ -2642,5 +2642,277 @@
         "reason": "No current Homebrew cask."
       }
     }
+  },
+  {
+    "id": "jq",
+    "name": "jq",
+    "verifiedAt": "2026-12-13",
+    "platforms": {
+      "macos": {
+        "id": "jq",
+        "kind": "formula",
+        "source": "https://github.com/Homebrew/homebrew-core/blob/main/Formula/j/jq.rb",
+        "manifestBlobSha": "00f6488b26c2b450c3e436070430e5b384a74f44",
+        "disabled": false,
+        "homepage": "https://jqlang.github.io/jq/",
+        "validation": "Upstream Homebrew formula retrieved; no disable! or deprecate! directive found. Installation not tested."
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "ripgrep",
+    "name": "ripgrep",
+    "verifiedAt": "2026-12-13",
+    "platforms": {
+      "macos": {
+        "id": "ripgrep",
+        "kind": "formula",
+        "source": "https://github.com/Homebrew/homebrew-core/blob/main/Formula/r/ripgrep.rb",
+        "manifestBlobSha": "d4180ba23aa1e8d414266fa752cd001ae20e8741",
+        "disabled": false,
+        "homepage": "https://github.com/BurntSushi/ripgrep",
+        "validation": "Upstream Homebrew formula retrieved; no disable! or deprecate! directive found. Installation not tested."
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "fzf",
+    "name": "fzf",
+    "verifiedAt": "2026-12-13",
+    "platforms": {
+      "macos": {
+        "id": "fzf",
+        "kind": "formula",
+        "source": "https://github.com/Homebrew/homebrew-core/blob/main/Formula/f/fzf.rb",
+        "manifestBlobSha": "c746936f3882ac010a5b09667c0ee8b3e30a557a",
+        "disabled": false,
+        "homepage": "https://junegunn.github.io/fzf/",
+        "validation": "Upstream Homebrew formula retrieved; no disable! or deprecate! directive found. Installation not tested."
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "fd",
+    "name": "fd",
+    "verifiedAt": "2026-12-13",
+    "platforms": {
+      "macos": {
+        "id": "fd",
+        "kind": "formula",
+        "source": "https://github.com/Homebrew/homebrew-core/blob/main/Formula/f/fd.rb",
+        "manifestBlobSha": "c5f2de14c88e9fe9fd1e17e4c4eccca8a5215aac",
+        "disabled": false,
+        "homepage": "https://github.com/sharkdp/fd",
+        "validation": "Upstream Homebrew formula retrieved; no disable! or deprecate! directive found. Installation not tested."
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "bat",
+    "name": "bat",
+    "verifiedAt": "2026-12-13",
+    "platforms": {
+      "macos": {
+        "id": "bat",
+        "kind": "formula",
+        "source": "https://github.com/Homebrew/homebrew-core/blob/main/Formula/b/bat.rb",
+        "manifestBlobSha": "7126c2f4a13dc9f95c036febb7bdcb2292631db9",
+        "disabled": false,
+        "homepage": "https://github.com/sharkdp/bat",
+        "validation": "Upstream Homebrew formula retrieved; no disable! or deprecate! directive found. Installation not tested."
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "neovim",
+    "name": "Neovim",
+    "verifiedAt": "2026-12-13",
+    "platforms": {
+      "macos": {
+        "id": "neovim",
+        "kind": "formula",
+        "source": "https://github.com/Homebrew/homebrew-core/blob/main/Formula/n/neovim.rb",
+        "manifestBlobSha": "15f6548839e9bf6bc3c0f7a20953ee2490c8e7a2",
+        "disabled": false,
+        "homepage": "https://neovim.io/",
+        "validation": "Upstream Homebrew formula retrieved; no disable! or deprecate! directive found. Installation not tested."
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "ffmpeg",
+    "name": "FFmpeg",
+    "verifiedAt": "2026-12-13",
+    "platforms": {
+      "macos": {
+        "id": "ffmpeg",
+        "kind": "formula",
+        "source": "https://github.com/Homebrew/homebrew-core/blob/main/Formula/f/ffmpeg.rb",
+        "manifestBlobSha": "217a83f5e0a1d84a9a7c674d116f1e52d139f10c",
+        "disabled": false,
+        "homepage": "https://ffmpeg.org/",
+        "validation": "Upstream Homebrew formula retrieved; no disable! or deprecate! directive found. Installation not tested."
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "rclone",
+    "name": "Rclone",
+    "verifiedAt": "2026-12-13",
+    "platforms": {
+      "macos": {
+        "id": "rclone",
+        "kind": "formula",
+        "source": "https://github.com/Homebrew/homebrew-core/blob/main/Formula/r/rclone.rb",
+        "manifestBlobSha": "a633fb14922b44e904139e760eab9b90e3e17f55",
+        "disabled": false,
+        "homepage": "https://rclone.org/",
+        "validation": "Upstream Homebrew formula retrieved; no disable! or deprecate! directive found. Installation not tested."
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "restic",
+    "name": "Restic",
+    "verifiedAt": "2026-12-13",
+    "platforms": {
+      "macos": {
+        "id": "restic",
+        "kind": "formula",
+        "source": "https://github.com/Homebrew/homebrew-core/blob/main/Formula/r/restic.rb",
+        "manifestBlobSha": "7b2d93bc4c02ffa6f849dda001172f119a9a46b9",
+        "disabled": false,
+        "homepage": "https://restic.net/",
+        "validation": "Upstream Homebrew formula retrieved; no disable! or deprecate! directive found. Installation not tested."
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "starship",
+    "name": "Starship",
+    "verifiedAt": "2026-12-13",
+    "platforms": {
+      "macos": {
+        "id": "starship",
+        "kind": "formula",
+        "source": "https://github.com/Homebrew/homebrew-core/blob/main/Formula/s/starship.rb",
+        "manifestBlobSha": "11404532db61c4ffc7b401ac1bfca867214cdd22",
+        "disabled": false,
+        "homepage": "https://starship.rs/",
+        "validation": "Upstream Homebrew formula retrieved; no disable! or deprecate! directive found. Installation not tested."
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "uv",
+    "name": "uv",
+    "verifiedAt": "2026-12-13",
+    "platforms": {
+      "macos": {
+        "id": "uv",
+        "kind": "formula",
+        "source": "https://github.com/Homebrew/homebrew-core/blob/main/Formula/u/uv.rb",
+        "manifestBlobSha": "fb1690198227e573a6f6c922eefb0b9140746c88",
+        "disabled": false,
+        "homepage": "https://docs.astral.sh/uv/",
+        "validation": "Upstream Homebrew formula retrieved; no disable! or deprecate! directive found. Installation not tested."
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "deno",
+    "name": "Deno",
+    "verifiedAt": "2026-12-13",
+    "platforms": {
+      "macos": {
+        "id": "deno",
+        "kind": "formula",
+        "source": "https://github.com/Homebrew/homebrew-core/blob/main/Formula/d/deno.rb",
+        "manifestBlobSha": "ff63826b7ffc7328fcc5f1e77dd711af7e53af6b",
+        "disabled": false,
+        "homepage": "https://deno.com/",
+        "validation": "Upstream Homebrew formula retrieved; no disable! or deprecate! directive found. Installation not tested."
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "bun",
+    "name": "Bun",
+    "verifiedAt": "2026-12-13",
+    "platforms": {
+      "macos": {
+        "id": "bun",
+        "kind": "formula",
+        "source": "https://github.com/Homebrew/homebrew-core/blob/main/Formula/b/bun.rb",
+        "manifestBlobSha": "8657c50186844449642abb76d7316fa6a2422454",
+        "disabled": false,
+        "homepage": "https://bun.com/",
+        "validation": "Upstream Homebrew formula retrieved; no disable! or deprecate! directive found. Installation not tested."
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "go",
+    "name": "Go",
+    "verifiedAt": "2026-12-13",
+    "platforms": {
+      "macos": {
+        "id": "go",
+        "kind": "formula",
+        "source": "https://github.com/Homebrew/homebrew-core/blob/main/Formula/g/go.rb",
+        "manifestBlobSha": "9cd75756e39b82ddfe992714c6ed24d542fe4a7a",
+        "disabled": false,
+        "homepage": "https://go.dev/",
+        "validation": "Upstream Homebrew formula retrieved; no disable! or deprecate! directive found. Installation not tested."
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "zoxide",
+    "name": "zoxide",
+    "verifiedAt": "2026-12-13",
+    "platforms": {
+      "macos": {
+        "id": "zoxide",
+        "kind": "formula",
+        "source": "https://github.com/Homebrew/homebrew-core/blob/main/Formula/z/zoxide.rb",
+        "manifestBlobSha": "bbb200365aa647da4671352f72fc0a46a164ce41",
+        "disabled": false,
+        "homepage": "https://github.com/ajeetdsouza/zoxide",
+        "validation": "Upstream Homebrew formula retrieved; no disable! or deprecate! directive found. Installation not tested."
+      }
+    },
+    "excluded": {}
+  },
+  {
+    "id": "eza",
+    "name": "eza",
+    "verifiedAt": "2026-12-13",
+    "platforms": {
+      "macos": {
+        "id": "eza",
+        "kind": "formula",
+        "source": "https://github.com/Homebrew/homebrew-core/blob/main/Formula/e/eza.rb",
+        "manifestBlobSha": "22606a32ce4ac9a17b731784994a154a536ed617",
+        "disabled": false,
+        "homepage": "https://eza.rocks",
+        "validation": "Upstream Homebrew formula retrieved; no disable! or deprecate! directive found. Installation not tested."
+      }
+    },
+    "excluded": {}
   }
 ]

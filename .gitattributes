@@ -1,0 +1,3 @@
+# Keep hashed icon bytes identical on every operating system.
+assets/apps/*.svg text eol=lf
+assets/apps/*.png binary

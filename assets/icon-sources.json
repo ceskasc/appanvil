@@ -2914,5 +2914,261 @@
     "bytes": 6935,
     "sha256": "321ef9284492b7f42d16838cfcbb367f456c5a08bff0ec066dcf89ccdd5eea69",
     "attribution": "Original application artwork. All trademarks and copyrights belong to the respective publisher. Displayed solely to identify the application."
+  },
+  {
+    "id": "jq",
+    "name": "jq",
+    "file": "assets/apps/terminal-tool.svg",
+    "source": "original AppAnvil artwork",
+    "evidence": "assets/apps/terminal-tool.svg",
+    "publisher": "AppAnvil",
+    "verifiedAt": "2026-12-13",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 269,
+    "sha256": "5bd9b6aa5ca8e99478ed158b33af0957c3786506a2fedd565e243ce747e4bc93",
+    "attribution": "Original generic terminal category icon, not a vendor logo. MIT."
+  },
+  {
+    "id": "ripgrep",
+    "name": "ripgrep",
+    "file": "assets/apps/terminal-tool.svg",
+    "source": "original AppAnvil artwork",
+    "evidence": "assets/apps/terminal-tool.svg",
+    "publisher": "AppAnvil",
+    "verifiedAt": "2026-12-13",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 269,
+    "sha256": "5bd9b6aa5ca8e99478ed158b33af0957c3786506a2fedd565e243ce747e4bc93",
+    "attribution": "Original generic terminal category icon, not a vendor logo. MIT."
+  },
+  {
+    "id": "fzf",
+    "name": "fzf",
+    "file": "assets/apps/terminal-tool.svg",
+    "source": "original AppAnvil artwork",
+    "evidence": "assets/apps/terminal-tool.svg",
+    "publisher": "AppAnvil",
+    "verifiedAt": "2026-12-13",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 269,
+    "sha256": "5bd9b6aa5ca8e99478ed158b33af0957c3786506a2fedd565e243ce747e4bc93",
+    "attribution": "Original generic terminal category icon, not a vendor logo. MIT."
+  },
+  {
+    "id": "fd",
+    "name": "fd",
+    "file": "assets/apps/terminal-tool.svg",
+    "source": "original AppAnvil artwork",
+    "evidence": "assets/apps/terminal-tool.svg",
+    "publisher": "AppAnvil",
+    "verifiedAt": "2026-12-13",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 269,
+    "sha256": "5bd9b6aa5ca8e99478ed158b33af0957c3786506a2fedd565e243ce747e4bc93",
+    "attribution": "Original generic terminal category icon, not a vendor logo. MIT."
+  },
+  {
+    "id": "bat",
+    "name": "bat",
+    "file": "assets/apps/terminal-tool.svg",
+    "source": "original AppAnvil artwork",
+    "evidence": "assets/apps/terminal-tool.svg",
+    "publisher": "AppAnvil",
+    "verifiedAt": "2026-12-13",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 269,
+    "sha256": "5bd9b6aa5ca8e99478ed158b33af0957c3786506a2fedd565e243ce747e4bc93",
+    "attribution": "Original generic terminal category icon, not a vendor logo. MIT."
+  },
+  {
+    "id": "neovim",
+    "name": "Neovim",
+    "file": "assets/apps/terminal-tool.svg",
+    "source": "original AppAnvil artwork",
+    "evidence": "assets/apps/terminal-tool.svg",
+    "publisher": "AppAnvil",
+    "verifiedAt": "2026-12-13",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 269,
+    "sha256": "5bd9b6aa5ca8e99478ed158b33af0957c3786506a2fedd565e243ce747e4bc93",
+    "attribution": "Original generic terminal category icon, not a vendor logo. MIT."
+  },
+  {
+    "id": "ffmpeg",
+    "name": "FFmpeg",
+    "file": "assets/apps/terminal-tool.svg",
+    "source": "original AppAnvil artwork",
+    "evidence": "assets/apps/terminal-tool.svg",
+    "publisher": "AppAnvil",
+    "verifiedAt": "2026-12-13",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 269,
+    "sha256": "5bd9b6aa5ca8e99478ed158b33af0957c3786506a2fedd565e243ce747e4bc93",
+    "attribution": "Original generic terminal category icon, not a vendor logo. MIT."
+  },
+  {
+    "id": "rclone",
+    "name": "Rclone",
+    "file": "assets/apps/terminal-tool.svg",
+    "source": "original AppAnvil artwork",
+    "evidence": "assets/apps/terminal-tool.svg",
+    "publisher": "AppAnvil",
+    "verifiedAt": "2026-12-13",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 269,
+    "sha256": "5bd9b6aa5ca8e99478ed158b33af0957c3786506a2fedd565e243ce747e4bc93",
+    "attribution": "Original generic terminal category icon, not a vendor logo. MIT."
+  },
+  {
+    "id": "restic",
+    "name": "Restic",
+    "file": "assets/apps/terminal-tool.svg",
+    "source": "original AppAnvil artwork",
+    "evidence": "assets/apps/terminal-tool.svg",
+    "publisher": "AppAnvil",
+    "verifiedAt": "2026-12-13",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 269,
+    "sha256": "5bd9b6aa5ca8e99478ed158b33af0957c3786506a2fedd565e243ce747e4bc93",
+    "attribution": "Original generic terminal category icon, not a vendor logo. MIT."
+  },
+  {
+    "id": "starship",
+    "name": "Starship",
+    "file": "assets/apps/terminal-tool.svg",
+    "source": "original AppAnvil artwork",
+    "evidence": "assets/apps/terminal-tool.svg",
+    "publisher": "AppAnvil",
+    "verifiedAt": "2026-12-13",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 269,
+    "sha256": "5bd9b6aa5ca8e99478ed158b33af0957c3786506a2fedd565e243ce747e4bc93",
+    "attribution": "Original generic terminal category icon, not a vendor logo. MIT."
+  },
+  {
+    "id": "uv",
+    "name": "uv",
+    "file": "assets/apps/terminal-tool.svg",
+    "source": "original AppAnvil artwork",
+    "evidence": "assets/apps/terminal-tool.svg",
+    "publisher": "AppAnvil",
+    "verifiedAt": "2026-12-13",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 269,
+    "sha256": "5bd9b6aa5ca8e99478ed158b33af0957c3786506a2fedd565e243ce747e4bc93",
+    "attribution": "Original generic terminal category icon, not a vendor logo. MIT."
+  },
+  {
+    "id": "deno",
+    "name": "Deno",
+    "file": "assets/apps/terminal-tool.svg",
+    "source": "original AppAnvil artwork",
+    "evidence": "assets/apps/terminal-tool.svg",
+    "publisher": "AppAnvil",
+    "verifiedAt": "2026-12-13",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 269,
+    "sha256": "5bd9b6aa5ca8e99478ed158b33af0957c3786506a2fedd565e243ce747e4bc93",
+    "attribution": "Original generic terminal category icon, not a vendor logo. MIT."
+  },
+  {
+    "id": "bun",
+    "name": "Bun",
+    "file": "assets/apps/terminal-tool.svg",
+    "source": "original AppAnvil artwork",
+    "evidence": "assets/apps/terminal-tool.svg",
+    "publisher": "AppAnvil",
+    "verifiedAt": "2026-12-13",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 269,
+    "sha256": "5bd9b6aa5ca8e99478ed158b33af0957c3786506a2fedd565e243ce747e4bc93",
+    "attribution": "Original generic terminal category icon, not a vendor logo. MIT."
+  },
+  {
+    "id": "go",
+    "name": "Go",
+    "file": "assets/apps/terminal-tool.svg",
+    "source": "original AppAnvil artwork",
+    "evidence": "assets/apps/terminal-tool.svg",
+    "publisher": "AppAnvil",
+    "verifiedAt": "2026-12-13",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 269,
+    "sha256": "5bd9b6aa5ca8e99478ed158b33af0957c3786506a2fedd565e243ce747e4bc93",
+    "attribution": "Original generic terminal category icon, not a vendor logo. MIT."
+  },
+  {
+    "id": "zoxide",
+    "name": "zoxide",
+    "file": "assets/apps/terminal-tool.svg",
+    "source": "original AppAnvil artwork",
+    "evidence": "assets/apps/terminal-tool.svg",
+    "publisher": "AppAnvil",
+    "verifiedAt": "2026-12-13",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 269,
+    "sha256": "5bd9b6aa5ca8e99478ed158b33af0957c3786506a2fedd565e243ce747e4bc93",
+    "attribution": "Original generic terminal category icon, not a vendor logo. MIT."
+  },
+  {
+    "id": "eza",
+    "name": "eza",
+    "file": "assets/apps/terminal-tool.svg",
+    "source": "original AppAnvil artwork",
+    "evidence": "assets/apps/terminal-tool.svg",
+    "publisher": "AppAnvil",
+    "verifiedAt": "2026-12-13",
+    "dimensions": [
+      128,
+      128
+    ],
+    "bytes": 269,
+    "sha256": "5bd9b6aa5ca8e99478ed158b33af0957c3786506a2fedd565e243ce747e4bc93",
+    "attribution": "Original generic terminal category icon, not a vendor logo. MIT."
   }
 ]
