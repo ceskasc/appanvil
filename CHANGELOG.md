@@ -1,5 +1,13 @@
 # Changelog
 
+## 3.0.0-rc.2 — unreleased
+
+- Optional Ollama CLI adapter with strict catalog-only structured responses, bounded output and no automatic execution.
+- Curated public workspace gallery and GitHub issue-based submissions with maintainer review.
+- Native installer preview workflow (NSIS/DMG/DEB), deterministic bundle icons, and Linux WebView startup smoke gate.
+- Exact public build provenance and gated source-prerelease publishing.
+- Signing, native install/update smoke tests, locked Rust builds and real-model testing remain pending.
+
 ## 3.0.0-rc.1 — release candidate (unreleased)
 
 ### Added
