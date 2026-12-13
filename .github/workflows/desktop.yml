@@ -26,9 +26,13 @@ jobs:
         if: runner.os == 'Linux'
         run: sudo apt-get update && sudo apt-get install -y libwebkit2gtk-4.1-dev libayatana-appindicator3-dev librsvg2-dev libssl-dev build-essential xvfb xauth
       - name: Test Rust inventory parsers
-        run: cargo test --manifest-path src-tauri/Cargo.toml
+        shell: bash
+        run: |
+          args=()
+          if [[ -f src-tauri/Cargo.lock ]]; then args+=(--locked); fi
+          cargo test --manifest-path src-tauri/Cargo.toml "${args[@]}"
       - name: Compile desktop preview
-        run: cargo build --manifest-path src-tauri/Cargo.toml --release
+        run: cargo build --manifest-path src-tauri/Cargo.toml --release --locked
       - name: Linux native WebView startup smoke test
         if: runner.os == 'Linux'
         run: |

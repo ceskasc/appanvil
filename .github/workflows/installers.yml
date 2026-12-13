@@ -3,6 +3,9 @@ on:
   pull_request:
     branches: [main]
     paths: ['src-tauri/**','scripts/**','data/**','app.js','index.html','styles.css','inventory-ui.js','updates-ui.js','.github/workflows/installers.yml','package*.json']
+  push:
+    branches: [main]
+    paths: ['package.json']
   workflow_dispatch:
 permissions:
   contents: read
@@ -31,14 +34,52 @@ jobs:
       - run: npm ci --ignore-scripts --no-audit --no-fund
       - name: Linux bundle prerequisites
         if: runner.os == 'Linux'
-        run: sudo apt-get update && sudo apt-get install -y libwebkit2gtk-4.1-dev libayatana-appindicator3-dev librsvg2-dev libssl-dev build-essential
+        run: sudo apt-get update && sudo apt-get install -y libwebkit2gtk-4.1-dev libayatana-appindicator3-dev librsvg2-dev libssl-dev build-essential xvfb xauth
       - name: Build unsigned installer preview
         run: npm exec --yes --package=@tauri-apps/cli@2.8.4 -- tauri build --bundles ${{ matrix.bundle }}
       - name: Checksum bundled installer
         run: node scripts/package-installers.mjs ${{ matrix.extension }}
+      - name: Install or mount preview and test real WebView
+        run: node scripts/smoke-installer.mjs
       - uses: actions/upload-artifact@v4
         with:
           name: appanvil-unsigned-installer-${{ matrix.os }}
           path: installer-preview/
           if-no-files-found: error
           retention-days: 14
+
+  publish-preview:
+    needs: bundle
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: appanvil-unsigned-installer-*
+          path: preview-artifacts
+      - name: Verify preview artifact hashes and prepare permanent ZIPs
+        run: python3 scripts/prepare-release-assets.py
+      - name: Attach previews only to the verified source prerelease
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          version="$(node -p 'JSON.parse(require("fs").readFileSync("package.json")).version')"
+          [[ "$version" =~ ^3\.0\.0-rc\.[0-9]+$ ]]
+          tag="v$version"
+          found=false
+          for attempt in $(seq 1 20); do
+            if gh release view "$tag" --repo "$GITHUB_REPOSITORY" --json isPrerelease,isDraft --jq '.isPrerelease and (.isDraft|not)' 2>/dev/null | grep -Fx true; then
+              found=true
+              break
+            fi
+            sleep 15
+          done
+          [[ "$found" == true ]]
+          test "$(gh api "repos/$GITHUB_REPOSITORY/git/ref/tags/$tag" --jq .object.sha)" = "$GITHUB_SHA"
+          gh release upload "$tag" release-assets/*.zip --repo "$GITHUB_REPOSITORY"

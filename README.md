@@ -1,6 +1,6 @@
 # AppAnvil
 
-**3.0.0-rc.2 — release candidate (release checks required).** The Desktop binary remains a separate unsigned 0.1.0 preview. See [CHANGELOG.md](CHANGELOG.md) and [release checklist](RELEASE_CHECKLIST.md).
+**3.0.0-rc.3 — release candidate (release checks required).** The Desktop binary remains a separate unsigned 0.1.0 preview. See [CHANGELOG.md](CHANGELOG.md) and [release checklist](RELEASE_CHECKLIST.md).
 
 AppAnvil is an open-source, cross-platform application catalog and reviewable setup-script generator for Windows, macOS and Linux, with official store links for Android and iOS. It aims to make repeatable workstation setup easier without hosting third-party installers. The browser and CLI generate plans and scripts; the separate Desktop preview can request confirmed native package operations. All fonts and application icons are hosted locally; new terminal tools use original AppAnvil category artwork. The interface supports Turkish/English, light/dark themes, keyboard navigation, search, categories and saved desktop selections.
 
@@ -172,3 +172,5 @@ The public build metadata is generated at `api/v1/build.json`. The source-prerel
 ### Native Desktop AI
 
 The optional Desktop control sends an explicitly confirmed workspace goal to the fixed loopback Ollama endpoint. Rust constructs the catalog prompt from build-generated trusted metadata, refuses redirects and proxies, limits the response, and validates at most 12 compatible unique catalog IDs. The frontend validates again and requires explicit selection import. Use a trusted local service and installed local model. No automatic installation occurs. Browser builds remain network-free. The dedicated local-model CI workflow downloads a small model and exercises the CLI adapter; desktop model dialogs still require interactive testing.
+
+Installer release assets are explicitly unsigned development previews. CI installs or mounts each generated package on its disposable runner, launches the actual executable and checks a fresh WebView IPC marker before upload. A source-prerelease must exist at the exact build commit before preview ZIPs are attached. This is not a substitute for signed distribution or physical-device package-manager testing.

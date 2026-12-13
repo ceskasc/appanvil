@@ -1,0 +1,54 @@
+name: Propose Rust dependency lockfile
+on:
+  push:
+    branches: [main]
+    paths: ['src-tauri/Cargo.toml','.github/workflows/rust-lock.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  resolve:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: cargo generate-lockfile --manifest-path src-tauri/Cargo.toml
+      - run: cargo metadata --locked --no-deps --format-version 1 --manifest-path src-tauri/Cargo.toml
+      - uses: actions/upload-artifact@v4
+        with:
+          name: resolved-cargo-lock
+          path: src-tauri/Cargo.lock
+          if-no-files-found: error
+  propose:
+    needs: resolve
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@v4
+        with:
+          name: resolved-cargo-lock
+          path: src-tauri
+      - name: Propose lockfile on a separate review branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          git add -- src-tauri/Cargo.lock
+          if git diff --cached --quiet; then
+            echo "Lockfile already current."
+            exit 0
+          fi
+          branch="maintenance/cargo-lock-${GITHUB_SHA:0:12}"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -c "$branch"
+          git commit -m "build: lock Rust dependencies for review"
+          gh auth setup-git
+          git push origin "HEAD:refs/heads/$branch"
+          echo "Review lockfile branch $branch; do not merge without CI."
