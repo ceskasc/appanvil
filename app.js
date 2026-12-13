@@ -1,7 +1,7 @@
 import { APPS } from './data/catalog.mjs?v=4';
 import { PLATFORMS, isMobilePlatform, detectPlatform, filterApps, buildScript } from './data/model.mjs?v=2';
 
-import { presetIds, exportWorkspace, importWorkspace } from './data/workspace.mjs';
+import { PRESETS, presetIds, exportWorkspace, importWorkspace } from './data/workspace.mjs';
 
 import { aptCompatibility, buildAptScript } from './data/apt.mjs';
 
@@ -14,12 +14,13 @@ import {MANAGERS,MANAGER_NAMES,packageDetails,refineCatalog} from './data/explor
 let setupManager='flatpak';
 const COPY = {
   tr: {
+    previewSelect:'Uygulamalarını seç',previewReview:'Kurulum planını incele',previewRun:'Kendi cihazında çalıştır',browseApps:'Kataloğu keşfet',sourceCode:'Kaynak kodu ↗',statApps:'Uygulama',statPlatforms:'Platform',statManagers:'Paket yöneticisi',statProfiles:'Kurulum profili',
     sortTitle:'Sıralama',sortDefault:'Önerilen',allManagers:'Tüm kaynaklar',detailTitle:'Uygulama detayları',details:'Detaylar',detailSource:'Paket kaynağını aç',detailNote:'Katalog eşleştirmeleri güncel sürüm veya lisans garantisi değildir.',
     dnfIntro:'Fedora paketleri mevcut DNF kaynaklarından kurulur.',dnfSteps:['Fedora ve DNF kullandığını doğrula.','Terminal’de komutları inceleyip çalıştır.','Paket ve yönetici onaylarını değerlendir.'],pacmanIntro:'Arch Linux x86_64 paketleri. Kısmi sistem güncellemeleri desteklenmez.',pacmanSteps:['Önce sudo pacman -Syu ile sistemi tamamen güncelle.','Komutları incele ve Terminal’de çalıştır.','Güncel sistem onayını ve paket onaylarını değerlendir.'],snapIntro:'Snap önceden kurulu olmalı. Yalnızca stable kanalındaki normal kurulumlar desteklenir.',snapSteps:['Snap ve snapd’nin hazır olduğunu doğrula.','Komutları incele ve Terminal’de çalıştır.','Gerekli yönetici izinlerini değerlendir.'],
     scoopIntro:'Scoop önceden kurulu olmalı; gerekli Main ve Extras kaynaklarının resmî olduğundan emin ol. Topluluk paketleri kurulum betikleri çalıştırabilir.',chocolateyIntro:'Chocolatey CLI 2 veya sonrası önceden kurulu olmalı. Topluluk paketlerinin kurulum betiklerini ve izinlerini incele.',scoopSteps:['Scoop ve gerekli resmî kaynakları doğrula.','PowerShell’i normal kullanıcı olarak aç.','Komutları inceleyip çalıştır.'],chocolateySteps:['Chocolatey CLI 2 veya sonrasını doğrula.','Gerekli yönetici izinleriyle PowerShell’i aç.','Komutları ve paket onaylarını incele.'],windowsManagerNote:'Scoop ve Chocolatey seçenekleri yalnızca tüm seçilen uygulamalar destekleniyorsa etkinleşir.',
     managerTitle:'Paket yöneticisi',aptAvailable:'APT yalnızca Debian 13 için doğrulanmıştır. Mevcut paket kaynakların kullanılır.',aptUnavailable:'APT seçilen uygulamaların tamamını desteklemiyor. Flatpak kullanabilir veya seçimlerini değiştirebilirsin.',aptIntro:'Debian paketleri mevcut APT kaynaklarından kurulur. Yönetici yetkisi ve kurulum onayı gerekebilir.',aptSteps:['Debian 13 kullandığını ve APT’nin hazır olduğunu doğrula.','Komutları incele ve Terminal’de çalıştır.','Paket yöneticisinin istediği kurulum onaylarını değerlendir.'],
     gaming:'Oyun',design:'Tasarım',student:'Öğrenci',privacy:'Gizlilik',creator:'İçerik üretimi',workspaceTitle:'Çalışma ortamı',workspaceNote:'Listeni yedekle veya başka cihazdan içe aktar.',exportWorkspace:'.anvil indir',importWorkspace:'İçe aktar',workspaceSaved:'Çalışma ortamı indirildi.',workspaceImported:'Çalışma ortamı listene eklendi.',workspaceError:'Dosya geçersiz veya katalogla uyumsuz.',
-    skip:'Uygulamalara geç',portfolio:'Portfolyo ↗',eyebrow:'CESKACAN / DİJİTAL ARAÇLAR',title:'Seç. Kur. Başla.',
+    skip:'Uygulamalara geç',portfolio:'Portfolyo ↗',eyebrow:'CESKACAN / DİJİTAL ARAÇLAR',title:'Çalışma ortamın, senin kuralların.',
     introDesktop:'Uygulamalarını seç. Bilgisayarın için tek bir kurulum dosyası hazırla. Sade, hızlı ve sana göre.',
     introMobile:'Telefonuna uygun uygulamaları bul. Doğrudan resmî mağazadan aç, kolayca yükle.',
     catalogTitle:'Uygulama kataloğu',platform:'Platform',search:'Uygulama ara',searchPlaceholder:'Uygulama ara…',
@@ -40,12 +41,13 @@ const COPY = {
     dialogNote:'Kurulum sürümleri, uygulamaların lisansları ve gerekli izinler paket kaynağına göre belirlenir. AppAnvil uygulama dosyalarını yeniden paketlemez.'
   },
   en: {
+    previewSelect:'Select your apps',previewReview:'Review your setup plan',previewRun:'Run on your device',browseApps:'Explore catalog',sourceCode:'Source code ↗',statApps:'Applications',statPlatforms:'Platforms',statManagers:'Package managers',statProfiles:'Setup profiles',
     sortTitle:'Sort',sortDefault:'Recommended',allManagers:'All sources',detailTitle:'Application details',details:'Details',detailSource:'Open package source',detailNote:'Catalog mappings do not guarantee current versions or licensing.',
     dnfIntro:'Fedora packages use your existing DNF repositories.',dnfSteps:['Confirm you use Fedora with DNF.','Review and run the commands in Terminal.','Review package and administrator confirmations.'],pacmanIntro:'Arch Linux x86_64 packages. Partial system upgrades are unsupported.',pacmanSteps:['First fully update your system with sudo pacman -Syu.','Review and run the commands in Terminal.','Confirm your system is up to date and review package prompts.'],snapIntro:'Snap must already be installed. Only normal stable-channel installations are supported.',snapSteps:['Confirm Snap and snapd are ready.','Review and run the commands in Terminal.','Review required administrator permissions.'],
     scoopIntro:'Scoop must already be installed with the required official Main and Extras buckets. Community packages may execute installer scripts.',chocolateyIntro:'Chocolatey CLI 2 or newer must already be installed. Review community installer scripts and required permissions.',scoopSteps:['Verify Scoop and the required official buckets.','Open PowerShell as a normal user.','Review and run the commands.'],chocolateySteps:['Verify Chocolatey CLI 2 or newer.','Open PowerShell with the required administrator permissions.','Review the commands and package confirmations.'],windowsManagerNote:'Scoop and Chocolatey are enabled only when every selected app is supported.',
     managerTitle:'Package manager',aptAvailable:'APT mappings are verified for Debian 13 only. Your existing package sources are used.',aptUnavailable:'APT does not cover all selected apps. Use Flatpak or change your selection.',aptIntro:'Debian packages are installed from your existing APT sources. Administrator privileges and confirmation may be required.',aptSteps:['Confirm you use Debian 13 and have APT installed.','Review the commands and run them in Terminal.','Review any installation confirmations from the package manager.'],
     gaming:'Gaming',design:'Design',student:'Student',privacy:'Privacy',creator:'Content creation',workspaceTitle:'Workspace',workspaceNote:'Back up your selection or import it from another device.',exportWorkspace:'Export .anvil',importWorkspace:'Import',workspaceSaved:'Workspace downloaded.',workspaceImported:'Workspace merged into your selection.',workspaceError:'Invalid or incompatible workspace file.',
-    skip:'Skip to apps',portfolio:'Portfolio ↗',eyebrow:'CESKACAN / DIGITAL TOOLS',title:'Pick. Install. Begin.',
+    skip:'Skip to apps',portfolio:'Portfolio ↗',eyebrow:'CESKACAN / DIGITAL TOOLS',title:'Your workspace. Your rules.',
     introDesktop:'Choose your apps. Prepare one setup file for your computer. Simple, quick and entirely yours.',
     introMobile:'Find apps for your phone. Open their official store pages and install with a tap.',
     catalogTitle:'Application catalog',platform:'Platform',search:'Search apps',searchPlaceholder:'Search apps…',quick:'Quick picks:',daily:'Everyday',work:'Work & productivity',developer:'Development',emptyTitle:'No matches this time.',emptyCopy:'Try another name or category.',resetFilters:'Clear filters',
@@ -108,6 +110,7 @@ function renderCopy() {
   $('categoryTabs').setAttribute('aria-label',t('categories'));
   $('howSteps').innerHTML=t(mobile()?'mobileHow':'desktopHow').map(([title,copy],index)=>`<li><span>0${index+1}</span><h3>${escape(title)}</h3><p>${escape(copy)}</p></li>`).join('');
   $('faqBody').innerHTML=t('faq').map(([title,copy])=>`<div><h3>${escape(title)}</h3><p>${escape(copy)}</p></div>`).join('');
+  $('studioAppCount').textContent=APPS.length;$('studioPlatformCount').textContent=PLATFORMS.length;$('studioManagerCount').textContent=['windows','macos','linux'].reduce((n,p)=>n+MANAGERS[p].length,0);$('studioPresetCount').textContent=Object.keys(PRESETS).length;
   updateThemeLabel();
 }
 function renderCategories() {
