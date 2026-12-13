@@ -4,10 +4,10 @@ use tauri_plugin_dialog::{DialogExt,MessageDialogButtons};
 const ALLOWED: &str = include_str!("../generated/flatpak-ids.txt");
 const WINGET: &str = include_str!("../generated/winget-ids.txt");
 const BREW: &str = include_str!("../generated/homebrew-ids.txt");
-fn allowed(manager:&str)->Option<&'static str>{
+pub(crate) fn allowed(manager:&str)->Option<&'static str>{
     match manager {"flatpak"=>Some(ALLOWED),"winget"=>Some(WINGET),"homebrew"=>Some(BREW),_=>None}
 }
-fn executable(manager:&str)->Option<std::path::PathBuf>{
+pub(crate) fn executable(manager:&str)->Option<std::path::PathBuf>{
     use std::path::PathBuf;
     match (std::env::consts::OS,manager){
         ("linux","flatpak")=>Some(PathBuf::from("/usr/bin/flatpak")),
@@ -41,7 +41,7 @@ fn trusted_remote(text:&str)->bool{
         !options.contains("no-gpg-verify") && !options.contains("disabled")
     })
 }
-fn check_remote()->Result<(),String>{
+pub(crate) fn check_remote()->Result<(),String>{
     let text=crate::inventory::run("/usr/bin/flatpak".into(), &["--user","remotes","--columns=name,url,options"])?;
     if !trusted_remote(&text){return Err("Expected enabled user Flathub remote with signature verification".into());}
     Ok(())
