@@ -22,9 +22,10 @@ export function planSetup(apps,platform,ids,manager){
 }
 
 export function generateSetup(apps,platform,ids,manager){
- const {manager:selectedManager}=planSetup(apps,platform,ids,manager);
- if(selectedManager==='apt')return buildAptScript(apps,ids);
- if(['scoop','chocolatey'].includes(selectedManager))return buildWindowsScript(apps,selectedManager,ids);
- if(['dnf','pacman','snap'].includes(selectedManager))return buildLinuxScript(apps,selectedManager,ids);
- return buildScript(apps,platform,ids);
+ const {manager:selectedManager,items}=planSetup(apps,platform,ids,manager);
+ const orderedIds=items.map(item=>item.appId);
+ if(selectedManager==='apt')return buildAptScript(apps,orderedIds);
+ if(['scoop','chocolatey'].includes(selectedManager))return buildWindowsScript(apps,selectedManager,orderedIds);
+ if(['dnf','pacman','snap'].includes(selectedManager))return buildLinuxScript(apps,selectedManager,orderedIds);
+ return buildScript(apps,platform,orderedIds);
 }
