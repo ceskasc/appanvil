@@ -20,7 +20,7 @@ for(const app of APPS){
  assert(app.name&&app.description?.tr&&app.description?.en,'Missing localized metadata: '+app.id);
  assert(['windows','macos','linux','android','ios'].some(p=>app[p]),'No platform: '+app.id);
  const icon=iconIndex.get(app.id);
- assert(icon?.file===app.icon&&/^assets\/apps\/[a-z0-9-]+\.png$/.test(app.icon),'Invalid icon record: '+app.id);
+ assert(icon?.file===app.icon&&/^assets\/apps\/[a-z0-9-]+\.(?:png|svg)$/.test(app.icon),'Invalid icon record: '+app.id);
  const bytes=await readFile(resolve(root,app.icon));
  assert(bytes.length===icon.bytes&&createHash('sha256').update(bytes).digest('hex')===icon.sha256,'Icon integrity mismatch: '+app.id);
  for(const platform of ['android','ios']){
