@@ -29,8 +29,8 @@
   <link rel="preload" as="font" type="font/woff" href="./assets/dm-sans.woff" crossorigin>
   <link rel="preload" as="font" type="font/woff" href="./assets/space-grotesk.woff" crossorigin>
   <script src="./theme.js"></script>
-  <link rel="stylesheet" href="./styles.css?v=5">
-  <script type="module" src="./app.js?v=9"></script>
+  <link rel="stylesheet" href="./styles.css?v=6">
+  <script type="module" src="./app.js?v=10"></script>
 </head>
 <body>
   <a class="skip-link" href="#apps" data-i18n="skip">Uygulamalara geç</a>
@@ -38,10 +38,10 @@
     <div class="header-inner shell">
       <a class="brand" href="https://ceskacan.com/" aria-label="Sadık Can Çeşka — portfolyo">
         <img src="./assets/cc-logo.png" width="30" height="30" alt="">
-        <span>ceskacan<span class="brand-dot">.</span></span><span class="brand-product">AppAnvil</span>
+        <span>AppAnvil<span class="brand-dot">.</span></span><span class="brand-product">STUDIO</span>
       </a>
       <div class="header-actions">
-        <a class="portfolio-link" href="https://ceskacan.com/" data-i18n="portfolio">Portfolyo ↗</a>
+        <a class="studio-github" href="https://github.com/ceskasc/appanvil" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a class="portfolio-link" href="https://ceskacan.com/" data-i18n="portfolio">Portfolyo ↗</a>
         <button class="icon-button" id="themeButton" type="button" aria-label="Koyu temaya geç" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.1 15.5A8.4 8.4 0 0 1 8.5 3.9a8.4 8.4 0 1 0 11.6 11.6Z"/></svg></button>
         <button class="language-button" id="languageButton" type="button" aria-label="Switch to English">EN</button>
       </div>
@@ -53,16 +53,14 @@
       <div class="intro-content">
         <p class="eyebrow"><span>AA</span><span data-i18n="eyebrow">CESKACAN / DİJİTAL ARAÇLAR</span></p>
         <h1 id="pageTitle" data-i18n="title">Seç. Kur. Başla.</h1>
-        <p class="intro-copy" id="introCopy">Bilgisayarında uygulamalarını birlikte kur. Telefonunda, doğrudan resmî mağazadan aç.</p>
+        <p class="intro-copy" id="introCopy">Bilgisayarında uygulamalarını birlikte kur. Telefonunda, doğrudan resmî mağazadan aç.</p><div class="intro-actions"><a href="#apps" class="button-primary" data-i18n="browseApps">Kataloğu keşfet</a><a href="https://github.com/ceskasc/appanvil" class="button-outline" target="_blank" rel="noopener noreferrer" data-i18n="sourceCode">Kaynak kodu ↗</a></div>
       </div>
-      <picture class="intro-art" aria-hidden="true">
-        <source media="(prefers-reduced-motion: reduce)" srcset="./assets/scene/coding-couple-still.webp">
-        <img src="./assets/scene/coding-couple.gif" width="437" height="399" alt="" decoding="async" fetchpriority="high">
-      </picture>
+      <div class="studio-preview" aria-hidden="true"><div class="preview-top"><span></span><span></span><span></span><small>appanvil / workspace</small></div><div class="preview-body"><div class="preview-kicker">WORKSPACE ENGINE</div><div class="preview-command"><b>$</b> appanvil<span> / local</span></div><div class="preview-line"><span>01</span> <span data-i18n="previewSelect">Uygulamalarını seç</span><strong>✓</strong></div><div class="preview-line"><span>02</span> <span data-i18n="previewReview">Kurulum planını incele</span><strong>✓</strong></div><div class="preview-line"><span>03</span> <span data-i18n="previewRun">Kendi cihazında çalıştır</span><strong>↗</strong></div><div class="preview-bottom">MIT / OPEN SOURCE <span>● LOCAL FIRST</span></div></div></div>
     </section>
 
+    <div class="studio-stats" aria-label="AppAnvil"><div><strong id="studioAppCount">179</strong><span data-i18n="statApps">Uygulama</span></div><div><strong id="studioPlatformCount">5</strong><span data-i18n="statPlatforms">Platform</span></div><div><strong id="studioManagerCount">9</strong><span data-i18n="statManagers">Paket yöneticisi</span></div><div><strong id="studioPresetCount">8</strong><span data-i18n="statProfiles">Kurulum profili</span></div></div>
     <section class="app-workspace" id="apps" aria-labelledby="catalogTitle">
-      <h2 class="sr-only" id="catalogTitle" data-i18n="catalogTitle">Uygulama kataloğu</h2>
+      <div class="studio-section-heading"><p class="eyebrow">01 / DISCOVER</p><h2 id="catalogTitle" data-i18n="catalogTitle">Uygulama kataloğu</h2></div>
       <div class="workspace-toolbar">
         <div class="platform-controls">
           <div class="platform-tabs" role="tablist" aria-label="Platform">
