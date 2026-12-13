@@ -1,3 +1,4 @@
+import './audit-catalog.mjs';
 import {mkdir,rm,cp,readFile,writeFile,stat} from 'node:fs/promises';
 import {resolve} from 'node:path';
 import {APPS} from '../data/catalog.mjs';
