@@ -81,3 +81,7 @@ DNF supports five Fedora catalog entries, Pacman supports four Arch Linux x86_64
 ## Catalog quality gate
 
 Every build runs `node scripts/audit-catalog.mjs`. It validates unique IDs, bilingual metadata, icon file SHA-256 hashes and byte lengths, mobile-store evidence, recorded desktop package mappings, alternate manager source URLs and catalog coverage. The report lists legacy desktop entries without separate package evidence; it does not claim to check upstream availability live. Scoop now supports 26 existing catalog applications, including Firefox, Brave, PowerShell, Krita, LibreOffice, OBS Studio and Zotero. New unique application entries still require verified package evidence and appropriately licensed artwork.
+
+## Catalog explorer
+
+Filter the current platform by its available package managers, combine the filter with search and categories, and sort alphabetically in either direction. Each catalog card opens an accessible details dialog showing descriptions, platform support, exact package identifiers and links to upstream package or app-store sources. This metadata is catalog-derived, not live version or licensing data. Filtering does not remove saved selections.
