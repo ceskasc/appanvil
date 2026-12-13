@@ -5,6 +5,7 @@ import {APPS} from '../data/catalog.mjs';
 import {PLATFORMS,filterApps} from '../data/model.mjs';
 import {MANAGERS,packageDetails,refineCatalog} from '../data/explorer.mjs';
 import {DESKTOP_PLATFORMS,PRESETS,presetIds,exportWorkspace,importWorkspace} from '../data/workspace.mjs';
+import {suggestWithModel} from '../data/ai-local.mjs';
 import {generateSetup,planSetup} from '../data/setup.mjs';
 
 const HELP=`AppAnvil CLI — local-first workspace tools
@@ -19,13 +20,14 @@ Usage:
   npm run --silent cli -- script --file <file.anvil> [--manager <manager>]
   npm run --silent cli -- plan --platform <desktop-platform> [--manager <manager>] <app-id> ...
   npm run --silent cli -- plan --file <file.anvil> [--manager <manager>]
+  npm run --silent cli -- ai --platform <desktop-platform> --model <local-model> <goal>
   npm run --silent cli -- help
 
 Desktop: windows, macos, linux. Search also supports android and ios.
 Workspace and script write to stdout; redirect to a file if needed.
 No command installs applications or executes generated scripts.`;
 
-const options={platform:{type:'string'},manager:{type:'string'},profile:{type:'string'},file:{type:'string'},json:{type:'boolean'}};
+const options={platform:{type:'string'},manager:{type:'string'},profile:{type:'string'},file:{type:'string'},json:{type:'boolean'},model:{type:'string'}};
 const fail=message=>{throw new Error(message);};
 const output=value=>process.stdout.write(typeof value==='string'?value+'\n':JSON.stringify(value,null,2)+'\n');
 function permit(values,keys){for(const k of Object.keys(values))if(!keys.includes(k))fail('Option --'+k+' is not valid for this command.');}
@@ -72,6 +74,12 @@ async function main(argv){
    if(values.profile!==undefined&&positionals.length)fail('Use either a profile or application IDs.');
    const ids=values.profile===undefined?positionals:presetIds(APPS,platform,values.profile);
    process.stdout.write(exportWorkspace(APPS,platform,ids));return;
+  }
+  case 'ai':{
+   permit(values,['platform','model']);
+   const platform=platformOf(values.platform,true);
+   const result=await suggestWithModel(APPS,platform,one(positionals),values.model);
+   process.stdout.write(exportWorkspace(APPS,platform,result.ids));return;
   }
   case 'validate':{
    permit(values,[]);const workspace=await readWorkspace(one(positionals));output(workspace);return;
