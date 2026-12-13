@@ -14,14 +14,18 @@ cargo tauri dev
 cargo tauri build --no-bundle
 ```
 
-This initial preview compiles an executable rather than an installer. Native downloads, clipboard behavior and store links require real WebView smoke tests on each OS before release. The app is a planner, not a package-manager executor. It cannot install, update or uninstall software. Its optional inventory scan reads package-manager records and only shows matching catalog entries.
+This initial preview compiles an executable rather than an installer. Native downloads, clipboard behavior and store links require real WebView smoke tests on each OS before release. The app is a planner, not a package-manager executor. An experimental Linux Flatpak user-scope installer is available; it cannot update or uninstall software. Its optional inventory scan reads package-manager records and only shows matching catalog entries.
 
 No code signing or notarization is configured. Do not distribute the preview binaries as a stable release. Commit a resolved Cargo.lock after the first successful build before producing reproducible release artifacts.
 
 ## Security boundary
 
-Only local built assets are loaded; IPC is restricted to the local main window and two inventory commands. The browser build retains its original no-connection CSP. Installer execution is explicitly out of scope. Future native operations must validate exact package IDs against the trusted catalog on the Rust side, use argument arrays rather than shell interpolation, and require explicit user confirmation.
+Only local built assets are loaded; IPC is restricted to the local main window, read-only inventory and the explicitly confirmed Flatpak installer. The browser build retains its original no-connection CSP. General-purpose installer execution is out of scope. Future native operations must validate exact package IDs against the trusted catalog on the Rust side, use argument arrays rather than shell interpolation, and require explicit user confirmation.
 
 ## Inventory scope
 
 Scan explicitly from the desktop UI. Linux providers: Flatpak, dpkg/APT, RPM/DNF, Pacman and Snap. macOS: Homebrew at standard installation paths. Windows: Chocolatey CLI 2+ at the standard ProgramData path. Providers may be unavailable. WinGet and Scoop inventory, custom manager locations and applications installed outside these managers are not yet covered. Queries use fixed executable paths and fixed argument arrays, no shell, no elevated privileges, a per-process timeout and bounded output. Results are not uploaded or persisted. A matching package record is not proof of application health. Rust parser tests and frontend matching tests are included; native end-to-end scans still need verification.
+
+## Experimental Flatpak installation
+
+Linux only, standard `/usr/bin/flatpak`, 1–10 catalog-mapped application IDs, current-user scope. The Rust side rejects unknown and duplicate IDs using a build-generated allowlist. A native system dialog lists exact IDs and requests confirmation before any install runs. The configured user Flathub remote must already exist; no remote is added or modified, no sudo or signature bypass is used. The queue is sequential and reports per-package results after completion. Keep the window open; live progress, interruption, updates and other native package managers are not implemented. Native installation smoke tests are required before release.
