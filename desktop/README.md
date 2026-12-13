@@ -65,3 +65,7 @@ Keep private keys and tokens out of this repository. Do not distribute unsigned 
 ## Native local model integration
 
 The local main window can request a native-confirmed Ollama suggestion via fixed HTTP loopback. No general network API or arbitrary endpoint is exposed. The backend builds a structured catalog-only request, rejects cloud model names and redirects, disables proxy discovery, bounds the response and validates the returned IDs. A local service may nevertheless forward data, so use only a trusted locally configured model. The browser does not expose this IPC control. Manual model and permission-prompt smoke tests remain required.
+
+## Installer release gate (RC3)
+
+The installer workflow tests the actual NSIS installation on Windows, DMG mount and copied app on macOS, and DEB installation on Linux. Each binary must write a fresh readiness marker through the local WebView smoke IPC. The test uses only disposable CI runner directories and CI-only environment flags. The publish job independently verifies SHA-256 and commit provenance, then attaches labeled unsigned ZIPs to the matching verified source prerelease. No code signing certificate, notarization credentials or physical-device tests are assumed. The Rust dependency workflow proposes a generated Cargo.lock on a separate branch for review rather than modifying main automatically.
