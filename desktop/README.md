@@ -1,6 +1,6 @@
 # AppAnvil Desktop 0.1.0 — development preview
 
-A Tauri 2 wrapper around the audited, built AppAnvil Studio catalog. No remote frontend, account, analytics, shell plugin, broad filesystem permission or native installation command is included.
+A Tauri 2 wrapper around the audited, built AppAnvil Studio catalog. No remote frontend, account, analytics, shell plugin, broad filesystem permission or native installation command is included. The local main window is granted two narrowly scoped read-only inventory commands.
 
 ## Local build
 
@@ -8,16 +8,20 @@ Install Node.js 22.12+, Rust stable, and the platform prerequisites in the [Taur
 
 ```sh
 npm ci
-npm run build
+npm run build:desktop
 cargo install tauri-cli --version "^2" --locked
 cargo tauri dev
 cargo tauri build --no-bundle
 ```
 
-This initial preview compiles an executable rather than an installer. Native downloads, clipboard behavior and store links require real WebView smoke tests on each OS before release. The app is a planner, not a package-manager executor. It cannot install, update, uninstall or inventory software yet.
+This initial preview compiles an executable rather than an installer. Native downloads, clipboard behavior and store links require real WebView smoke tests on each OS before release. The app is a planner, not a package-manager executor. It cannot install, update or uninstall software. Its optional inventory scan reads package-manager records and only shows matching catalog entries.
 
 No code signing or notarization is configured. Do not distribute the preview binaries as a stable release. Commit a resolved Cargo.lock after the first successful build before producing reproducible release artifacts.
 
 ## Security boundary
 
-Only local built assets are loaded; IPC capabilities are empty and no privileged commands are exposed. Installer execution is explicitly out of scope. Future native operations must validate exact package IDs against the trusted catalog on the Rust side, use argument arrays rather than shell interpolation, and require explicit user confirmation.
+Only local built assets are loaded; IPC is restricted to the local main window and two inventory commands. The browser build retains its original no-connection CSP. Installer execution is explicitly out of scope. Future native operations must validate exact package IDs against the trusted catalog on the Rust side, use argument arrays rather than shell interpolation, and require explicit user confirmation.
+
+## Inventory scope
+
+Scan explicitly from the desktop UI. Linux providers: Flatpak, dpkg/APT, RPM/DNF, Pacman and Snap. macOS: Homebrew at standard installation paths. Windows: Chocolatey CLI 2+ at the standard ProgramData path. Providers may be unavailable. WinGet and Scoop inventory, custom manager locations and applications installed outside these managers are not yet covered. Queries use fixed executable paths and fixed argument arrays, no shell, no elevated privileges, a per-process timeout and bounded output. Results are not uploaded or persisted. A matching package record is not proof of application health. Rust parser tests and frontend matching tests are included; native end-to-end scans still need verification.
