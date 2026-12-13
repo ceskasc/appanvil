@@ -2,6 +2,7 @@ import './audit-catalog.mjs';
 import {mkdir,rm,cp,readFile,writeFile,stat} from 'node:fs/promises';
 import {resolve} from 'node:path';
 import {APPS} from '../data/catalog.mjs';
+import {catalogDocument} from '../data/catalog-api.mjs';
 
 const root=resolve(import.meta.dirname,'..');
 for(const app of APPS){
@@ -20,5 +21,7 @@ await mkdir(resolve(root,'dist'),{recursive:true});
 for(const file of ['index.html','styles.css','app.js','theme.js','favicon.svg','robots.txt','sitemap.xml','google9e69b66fd0980f27.html','404.html','assets','data']){
   await cp(resolve(root,file),resolve(root,'dist',file),{recursive:true});
 }
+await mkdir(resolve(root,'dist/api/v1'),{recursive:true});
+await writeFile(resolve(root,'dist/api/v1/catalog.json'),JSON.stringify(catalogDocument(APPS),null,2)+'\n');
 await writeFile(resolve(root,'dist/.nojekyll'),'');
 console.log(`Built AppAnvil: ${APPS.length} applications, local assets and five platforms.`);
