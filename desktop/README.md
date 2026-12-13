@@ -9,6 +9,7 @@ Install Node.js 22.12+, Rust stable, and the platform prerequisites in the [Taur
 ```sh
 npm ci
 npm run build
+node scripts/desktop-icons.mjs
 cargo install tauri-cli --version "^2" --locked
 cargo tauri dev
 cargo tauri build --no-bundle
