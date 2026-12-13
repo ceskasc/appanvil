@@ -1,0 +1,10 @@
+import assert from 'node:assert/strict';
+import {spawnSync} from 'node:child_process';
+import {APPS} from '../data/catalog.mjs';
+import {importWorkspace} from '../data/workspace.mjs';
+const result=spawnSync(process.execPath,['cli/appanvil.mjs','ai','--platform','windows','--model','qwen2.5:0.5b','Choose Git and a code editor for programming.'],{encoding:'utf8',timeout:150000,maxBuffer:65536});
+assert.equal(result.status,0,result.stderr||String(result.error||''));
+const workspace=importWorkspace(APPS,result.stdout);
+assert.equal(workspace.platform,'windows');
+assert.ok(workspace.ids.length>=1&&workspace.ids.length<=12);
+console.log('Real local model returned a valid reviewable workspace: '+workspace.ids.join(', '));
