@@ -61,3 +61,7 @@ No account or telemetry is used. Selection and display preferences are saved onl
 - Audit third-party icon permissions and replace assets where redistribution rights are unclear.
 
 The project does not collect telemetry, so no user counts or adoption metrics are claimed here. Contributions and reproducible bug reports are welcome.
+
+## Workspace Builder
+
+Eight curated desktop profiles (Everyday, Work, Development, Gaming, Design, Student, Privacy and Content Creation) add only catalog entries supported by the selected platform. Export a selection to a versioned `.anvil` JSON file and import it on another device. Imports merge into the saved selection, switch to the file's desktop platform and reject unknown, duplicate or incompatible IDs, unexpected fields, unsupported versions and files over 64 KiB. Files contain catalog IDs only; importing does not execute any command. Mobile store browsing remains unchanged.
