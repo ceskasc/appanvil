@@ -5,8 +5,8 @@
   "identifier": "com.ceskacan.appanvil",
   "build": {
     "frontendDist": "../dist",
-    "beforeBuildCommand": "npm run build",
-    "beforeDevCommand": "npm run build"
+    "beforeBuildCommand": "npm run build && node scripts/desktop-icons.mjs",
+    "beforeDevCommand": "npm run build && node scripts/desktop-icons.mjs"
   },
   "app": {
     "windows": [
