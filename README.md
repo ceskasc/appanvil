@@ -1,6 +1,8 @@
 # AppAnvil
 
-AppAnvil is an open-source, cross-platform application catalog and reviewable setup-script generator for Windows, macOS and Linux, with official store links for Android and iOS. It aims to make repeatable workstation setup easier without hosting installers or executing commands on users' devices. All fonts and application icons are hosted locally; new terminal tools use original AppAnvil category artwork. The interface supports Turkish/English, light/dark themes, keyboard navigation, search, categories and saved desktop selections.
+**3.0.0-rc.1 — release candidate (source branch; release checks required).** The Desktop binary remains a separate unsigned 0.1.0 preview. See [CHANGELOG.md](CHANGELOG.md) and [release checklist](RELEASE_CHECKLIST.md).
+
+AppAnvil is an open-source, cross-platform application catalog and reviewable setup-script generator for Windows, macOS and Linux, with official store links for Android and iOS. It aims to make repeatable workstation setup easier without hosting third-party installers. The browser and CLI generate plans and scripts; the separate Desktop preview can request confirmed native package operations. All fonts and application icons are hosted locally; new terminal tools use original AppAnvil category artwork. The interface supports Turkish/English, light/dark themes, keyboard navigation, search, categories and saved desktop selections.
 
 ## Platforms
 
@@ -25,7 +27,7 @@ AppAnvil does not host, proxy, repackage or automatically execute third-party in
 - `assets/icon-sources.json`: vendor/official store artwork or original AppAnvil category icons, source evidence and file hashes for all 254 applications.
 - `data/mobile-sources.json`: direct store URLs, verified publisher identities, app identifiers and evidence for 87 mobile applications.
 - `data/package-sources.json`: official WinGet, Homebrew and Flathub evidence for the added desktop packages; disabled and end-of-life entries are excluded.
-- All application names and logos belong to their respective owners and are displayed to identify those applications. No letter or unrelated icon substitutes are used.
+- Third-party names and logos belong to their respective owners. New entries can use original generic category icons, not vendor marks. See THIRD_PARTY.md.
 - DM Sans and Space Grotesk font license files are included in `assets/`.
 
 ## Development and checks
@@ -104,15 +106,15 @@ node cli/appanvil.mjs script --file developer.anvil > setup.ps1
 node cli/appanvil.mjs script --platform linux --manager apt gimp vlc > setup.sh
 ```
 
-The same commands can be run with `npm run --silent cli --` in place of `node cli/appanvil.mjs`. The CLI shares strict package selection and script generation with the web interface. It never executes a generated script, launches an installer or contacts a package manager. Errors go to stderr and return a non-zero exit status; successful workspace and script data go to stdout. The examples use a shell that preserves stdout encoding; on Windows use a suitable modern shell or review the saved file encoding before execution. Always inspect the generated script before running it. Native installation and a packaged desktop application remain future work.
+The same commands can be run with `npm run --silent cli --` in place of `node cli/appanvil.mjs`. The CLI shares strict package selection and script generation with the web interface. It never executes a generated script, launches an installer or contacts a package manager. Errors go to stderr and return a non-zero exit status; successful workspace and script data go to stdout. The examples use a shell that preserves stdout encoding; on Windows use a suitable modern shell or review the saved file encoding before execution. Always inspect the generated script before running it. Native installation is an experimental feature of the separate Desktop preview; this CLI never executes installations.
 
 ## Static catalog API (v1)
 
-Each production build generates `api/v1/catalog.json` containing schema version, application and platform counts, manager names/IDs (IDs in the manager lists), desktop profile selections, bilingual descriptions and package-source links. `iconPath` values are relative to the deployed site root. The file is a versioned, read-only catalog snapshot, not a live package registry or backend service. No account, API key or server-side processing is required. The expected published URL after deployment is `https://ceskasc.github.io/appanvil/api/v1/catalog.json`.
+Each production build generates `api/v1/catalog.json` containing schema version, application and platform counts, manager IDs, desktop profile selections, bilingual descriptions and package-source links. `iconPath` values are relative to the deployed site root. The file is a versioned, read-only catalog snapshot, not a live package registry or backend service. No account, API key or server-side processing is required. The expected published URL after deployment is `https://ceskasc.github.io/appanvil/api/v1/catalog.json`.
 
 ## AppAnvil Desktop (development preview)
 
-A minimal Tauri 2 / Rust desktop wrapper is available in `src-tauri/`. It embeds the same local Studio assets and deliberately exposes no native installation or broad filesystem commands. An explicit read-only inventory preview is available for supported package managers. See [desktop build and security notes](desktop/README.md). The desktop CI workflow targets Linux, Windows and macOS and uploads unsigned development executables only after successful builds. This is not a stable installer release. Inventory is catalog-matched and does not claim to detect all software.
+A minimal Tauri 2 / Rust desktop wrapper is available in `src-tauri/`. It embeds the same local Studio assets and exposes narrowly scoped native package operations requiring explicit confirmation, without a general shell or broad filesystem capability. An explicit read-only inventory preview is available for supported package managers. See [desktop build and security notes](desktop/README.md). The desktop CI workflow targets Linux, Windows and macOS and uploads unsigned development executables only after successful builds. This is not a stable installer release. Inventory is catalog-matched and does not claim to detect all software.
 
 ## Dry-run installation plan
 
